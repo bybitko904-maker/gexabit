@@ -1,0 +1,2346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151416">
+<title>GexaBit — Crypto exchange</title>
+<meta name="description" content="GexaBit is a global cryptocurrency exchange. Buy, sell and hold digital assets with zero spot trading fees.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gexabit.com/">
+<meta property="og:title" content="GexaBit — Crypto exchange">
+<meta property="og:description" content="Buy, sell and hold digital assets with zero spot trading fees.">
+<link rel="canonical" href="https://gexabit.com/">
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700;750;800&display=swap');
+:root{--bg:#151416;--bg2:#1b1a1c;--panel:#242326;--panel2:#2d2c2f;--line:#38373a;--text:#f6f6f6;--muted:#a5a3a7;--green:#02c076;--green2:#a4f4a4;--red:#f6465d;--orange:#ff783e;--shadow:0 22px 70px #0007;--radius:16px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select,textarea{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}button{cursor:pointer;color:inherit}a{color:inherit;text-decoration:none}.muted{color:var(--muted)}.green{color:var(--green)}.red{color:var(--red)}.wrap{width:min(1240px,calc(100% - 48px));margin:auto}.topbar{height:66px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;padding:0 32px;gap:34px;background:#151416;position:sticky;top:0;z-index:20;backdrop-filter:blur(18px)}.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:800;letter-spacing:-1.2px;white-space:nowrap}.brandmark{width:24px;height:24px;color:#a5f5a5;display:grid;place-items:center;font-size:25px;font-weight:900;transform:rotate(-10deg)}.mainnav{display:flex;align-items:center;gap:clamp(16px,2.5vw,42px);font-size:17px;font-weight:700;white-space:nowrap}.mainnav a,.mainnav button{transition:color .2s}.mainnav a:hover,.mainnav button:hover{color:var(--green)}.fee{font-size:12px;color:var(--green);margin-left:3px}.nav-tools{position:relative}.nav-tools>button{border:0;background:none;font-weight:700;font-size:17px;padding:8px 0}.tools-menu{position:absolute;top:42px;left:-14px;min-width:200px;padding:8px;background:#29282a;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);display:none}.tools-menu.show{display:grid;animation:pop .18s ease}.tools-menu button{text-align:left;background:none;border:0;padding:10px;border-radius:8px;font-weight:600;color:var(--muted);transition:all .2s}.tools-menu button:hover{background:#ffffff10;color:#fff}.authlinks{margin-left:auto;display:flex;align-items:center;gap:14px;font-weight:650;white-space:nowrap}.login{background:none;border:0}.signup{border:1px solid #eee;border-radius:30px;padding:8px 19px;background:transparent;font-weight:700}.signup:hover{background:#fff;color:#151416}.navbal{font-weight:700;color:var(--green);margin-right:6px}.burger{display:none;background:none;border:0;font-size:24px}.hero{min-height:650px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding:52px 0 42px;position:relative}.hero:before{content:"";position:absolute;inset:0 0 10% 10%;background:radial-gradient(ellipse at 65% 25%,#ffffff16,transparent 50%);pointer-events:none}.hero-copy{position:relative;z-index:1;padding-left:0}.hero h1{font-size:clamp(42px,4.4vw,66px);line-height:1.26;letter-spacing:-2.8px;margin:0 0 42px;font-weight:750}.hero h1 span{color:#e9f9ee}.hero p{font-size:22px;color:#aaa8ac;margin:0 0 42px}.join{display:flex;align-items:center;background:#29282a;border:1px solid #ffffff14;border-radius:40px;padding:6px;width:min(490px,100%);height:52px}.join input{min-width:0;flex:1;background:transparent;border:0;outline:0;color:#fff;padding:0 22px;font-weight:600}.join button{height:38px;border-radius:30px;border:0;background:#fff;color:#19181a;padding:0 18px;font-weight:700;white-space:nowrap;transition:.2s}.join button:hover{transform:translateY(-1px);box-shadow:0 5px 18px #fff3}.hero-art{height:470px;display:grid;place-items:center;position:relative;perspective:900px}.gift{width:370px;height:350px;position:relative;filter:drop-shadow(0 28px 38px #0009);animation:float 5s ease-in-out infinite}.gift-box{position:absolute;bottom:12px;left:31px;width:308px;height:205px;border:4px solid #b9d7d2;border-radius:18px 18px 34px 34px;background:linear-gradient(135deg,#c6e2dc33,#ffffff08 42%,#7ca99a22);box-shadow:inset 0 0 30px #d8fff522,0 0 24px #9bf5bd1c;transform:rotateX(-7deg) rotateY(-8deg);overflow:hidden}.gift-box:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#d6f2e822 0 2%,transparent 2% 48%,#e3fff01c 49% 52%,transparent 53% 98%,#eaffff22 99%)}.moss{position:absolute;bottom:0;left:0;right:0;height:68px;background:radial-gradient(ellipse at 20% 90%,#77b92e 0 12%,transparent 30%),radial-gradient(ellipse at 70% 100%,#3f8b32 0 22%,transparent 45%),radial-gradient(ellipse at 40% 100%,#a6ca45 0 15%,transparent 35%);filter:blur(3px)}.coin3d{position:absolute;z-index:2;left:120px;top:122px;width:112px;height:112px;border-radius:50%;border:9px double #d9e9e6;background:linear-gradient(145deg,#a9c1bd,#4d6563 65%,#d9e9e6);box-shadow:inset 0 0 0 5px #718b86,0 9px 24px #0009;color:#e8f5ef;display:grid;place-items:center;font-size:64px;font-weight:500;text-shadow:0 3px 5px #40514d;transform:rotateX(8deg)}.lid{position:absolute;z-index:3;left:24px;top:65px;width:326px;height:62px;border:4px solid #d3e5e2;border-radius:12px;background:linear-gradient(130deg,#cde5e433,#78999466,#eaffff22);transform:rotate(-7deg) skewY(-3deg);box-shadow:0 13px 25px #0008}.ribbon{position:absolute;z-index:4;left:163px;top:10px;width:44px;height:100px;border:9px solid #cce5e1;border-radius:50% 50% 12px 12px;transform:rotate(22deg);filter:drop-shadow(0 3px 3px #0008)}.ribbon:after{content:"";position:absolute;width:50px;height:72px;border:9px solid #cce5e1;border-radius:50% 50% 12px 12px;left:22px;top:2px;transform:rotate(75deg)}.hero-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:0 0 82px}.hcard{min-height:144px;background:#242326;border-radius:6px;padding:30px 24px;position:relative;overflow:hidden;transition:transform .25s,background .25s}.hcard:hover{transform:translateY(-5px);background:#2d2c2f}.hcard b{font-size:18px}.hcard p{color:#b0adb1;margin:7px 0 0;font-size:14px;max-width:220px}.hcard .art{position:absolute;right:18px;bottom:8px;font-size:64px;opacity:.8;filter:drop-shadow(0 6px 12px #0008)}.section{padding:50px 0 72px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}.section h2{font-size:30px;letter-spacing:-1px;margin:0}.section-head p{color:var(--muted);margin:5px 0 0}.market-card{background:#222124;border:1px solid #ffffff0b;border-radius:14px;padding:20px 24px;overflow:hidden}.market-table{width:100%;border-collapse:collapse;min-width:700px}.market-table th{text-align:left;color:#9c999e;font-size:12px;font-weight:600;padding:12px 10px;border-bottom:1px solid #ffffff16}.market-table td{padding:16px 10px;border-bottom:1px solid #ffffff0d;font-size:14px}.market-table tr:last-child td{border:0}.coinname{display:flex;align-items:center;gap:12px;font-weight:700}.coinicon{width:34px;height:34px;border-radius:50%;background:#333236;display:grid;place-items:center;font-weight:800}.coinname small{display:block;color:var(--muted);font-weight:500}.market-scroll{overflow:auto}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:80px;padding:30px 0 70px;max-width:1100px;margin:0 auto}
+.trust-item{text-align:center;padding:30px 20px;background:rgba(2,192,118,0.03);border:1px solid rgba(2,192,118,0.4);border-radius:16px;position:relative;z-index:2;box-shadow:0 0 15px rgba(2,192,118,0.1),inset 0 0 15px rgba(2,192,118,0.05);transition:all 0.3s ease}
+.trust-item:hover{transform:translateY(-5px);box-shadow:0 0 30px rgba(2,192,118,0.3),inset 0 0 30px rgba(2,192,118,0.1);border-color:var(--green)}
+.trust-icon{width:64px;height:64px;margin:0 auto 16px;display:grid;place-items:center;color:var(--green);font-size:42px}
+.trust-icon svg{width:48px;height:48px;stroke:currentColor;stroke-width:1.5;fill:none;filter:drop-shadow(0 0 8px rgba(2,192,118,0.5))}
+.trust-item b{display:block;font-size:17px;margin:10px 0;color:#fff}
+.trust-item p{color:var(--muted);font-size:14px;line-height:1.5;margin:0}
+.trust-item:not(:last-child)::after{content:'';position:absolute;top:50%;right:-80px;width:80px;height:2px;background-image:linear-gradient(90deg,var(--green) 50%,transparent 50%);background-size:10px 2px;box-shadow:0 0 10px var(--green);transform:translateY(-50%);z-index:1}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.qa{background:#222124;border:1px solid #ffffff0c;border-radius:12px;overflow:hidden;transition:background .2s,border-color .2s}.qa:hover{background:#262528}.qa.open{background:#262528;border-color:rgba(2,192,118,.25)}.qa .qbtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;text-align:left;background:none;border:0;padding:18px 20px;font-weight:650;cursor:pointer;color:inherit}.qa .arr{flex:none;font-size:12px;color:var(--muted);display:inline-block;line-height:1;transform-origin:50% 50%;transition:transform .35s cubic-bezier(.34,1.56,.64,1),color .2s}.qa.open .arr{transform:rotate(90deg);color:var(--green)}.qa .abody{max-height:0;overflow:hidden;transition:max-height .3s ease}.qa .abody p{color:var(--muted);font-size:14px;margin:0;padding:0 20px 18px}
+.footer{border-top:1px solid #ffffff12;padding:34px 0 50px;color:#8e8b90;font-size:13px}.footer-grid{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:28px}.footer b{color:#eee;display:block;margin-bottom:12px}.footer a{display:block;margin:7px 0}.risk{font-size:11px;line-height:1.7;margin-top:28px;color:#77747a;max-width:900px}
+.tools-header{display:flex;gap:40px;padding:30px 0 20px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.tools-tab{font-size:24px;font-weight:700;color:var(--muted);cursor:pointer;transition:.2s;position:relative}
+.tools-tab:hover{color:var(--text)}
+.tools-tab.active{color:var(--text)}
+.tools-tab.active::after{content:'';position:absolute;bottom:-21px;left:0;width:100%;height:2px;background:var(--text)}
+.screener-table{width:100%;border-collapse:collapse;font-size:14px}
+.screener-table th{text-align:right;color:var(--muted);font-size:12px;padding:15px 10px;border-bottom:1px solid var(--line);font-weight:600}
+.screener-table th:first-child,.screener-table td:first-child{text-align:left}
+.screener-table td{text-align:right;padding:15px 10px;border-bottom:1px solid var(--line)}
+.screener-table tr:hover{background:var(--panel2)}
+.screener-coin{display:flex;align-items:center;gap:12px;font-weight:700;text-align:left}
+.screener-coin img{width:24px;height:24px;border-radius:50%}
+.screener-coin span{display:block;font-size:11px;color:var(--muted);font-weight:500}
+.cross-rates-header{display:flex;align-items:center;gap:15px;margin-bottom:20px;font-size:18px;font-weight:700}
+.cross-rates-table{width:100%;border-collapse:collapse;font-size:13px}
+.cross-rates-table th,.cross-rates-table td{padding:12px 15px;border:1px solid var(--line);text-align:right;color:var(--text)}
+.cross-rates-table th{background:var(--panel2);color:var(--muted);font-weight:600}
+.cross-rates-table td:first-child,.cross-rates-table th:first-child{text-align:left;font-weight:700}
+.cross-rates-table .diag{background:var(--panel2);color:var(--muted)}
+.heatmap-wrapper{overflow-x:auto;padding-bottom:10px}
+.heatmap-content{min-width:950px}
+.heatmap-head{display:grid;grid-template-columns:100px repeat(15,1fr);gap:2px;margin-bottom:10px}
+.heatmap-row{display:grid;grid-template-columns:100px repeat(15,1fr);gap:2px;margin-bottom:2px}
+.heatmap-cell,.heatmap-header-cell,.heatmap-row-header{white-space:nowrap;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center;padding:10px 2px;border-radius:4px}
+.heatmap-row-header{justify-content:flex-start;padding-left:10px;background:var(--panel2);color:var(--muted)}
+.heatmap-header-cell{background:var(--panel2);color:var(--muted)}
+.workspace{display:none;min-height:calc(100vh - 66px)}.workspace.active{display:block;animation:fade .25s}.landing.hidden{display:none}.worktop{display:flex;align-items:center;justify-content:space-between;padding:22px 0 16px;gap:15px}.worktop h1{font-size:28px;margin:0}.workgrid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;padding-bottom:60px}.panel{background:#222124;border:1px solid #ffffff10;border-radius:14px;padding:18px;min-width:0}.panel-title{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:16px}.pairbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.pairbar select,.field input,.field select,.field textarea{background:#2e2d30;color:#fff;border:1px solid #464449;border-radius:9px;padding:10px 12px;outline:0}.pairbar select{font-weight:700}.pricebig{font-size:28px;font-weight:750;letter-spacing:-1px}.chart-wrap{height:350px;position:relative;margin-top:15px}.charttools{display:flex;gap:7px;flex-wrap:wrap}.charttools button{border:0;background:#333236;color:#aaa;border-radius:7px;padding:6px 9px;font-size:12px}.charttools button.active{background:#164c38;color:#9df0c9}.chartmeta{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:#aaa;margin-top:10px}.chartmeta b{color:#eee}.field{margin:12px 0}.field label{display:block;color:#aaa;font-size:12px;margin-bottom:7px}.field input,.field select,.field textarea{width:100%;font-size:15px}.two{display:grid;grid-template-columns:1fr 1fr;gap:9px}.actionbtn{width:100%;border:0;border-radius:9px;padding:13px;font-weight:750;margin-top:8px}.buy{background:var(--green);color:#092117}.sell{background:var(--red);color:white}.secondary{border:1px solid #555258;background:#302f32;border-radius:9px;padding:10px 14px}.notice{background:#322719;border:1px solid #74552e;color:#e9c78e;border-radius:11px;padding:15px;font-size:13px}.notice strong{display:block;color:#ffe1a9;margin-bottom:4px}.notice.ok{background:#123b2c;border-color:#2f6b4f;color:#a9f0cb}.notice.ok strong{color:#c8ffe3}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}.stat{background:#2b2a2d;border-radius:10px;padding:13px}.stat small{display:block;color:#aaa;font-size:11px}.stat b{font-size:15px}.assets-table{width:100%;border-collapse:collapse}.assets-table th,.assets-table td{text-align:left;padding:13px 8px;border-bottom:1px solid #ffffff12;font-size:13px}.assets-table th{color:#aaa;font-size:11px}.pagegrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding-bottom:55px}.pagegrid .panel{min-height:170px}.big-number{font-size:36px;font-weight:750;margin:12px 0}.depnet{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.depnet button{border:1px solid #555258;background:#302f32;border-radius:9px;padding:10px 14px;font-weight:650}.depnet button.active{border-color:var(--green);color:#c8ffe3;background:#16412f}.addrbox{display:flex;gap:8px;margin:8px 0 6px}.addrbox input{flex:1;font-family:ui-monospace,monospace;font-size:13px;color:#a4f4a4;border-color:#3f6d4d;background:#2e2d30}.qr{text-align:center;background:#fff;border-radius:10px;padding:10px;width:max-content;margin:14px auto;box-shadow:0 8px 24px #0008}.qr img{display:block}.hist-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 4px;border-bottom:1px solid #ffffff10;font-size:13px}.hist-item:last-child{border:0}.hist-item .st{font-size:11px;font-weight:800;letter-spacing:.5px;padding:4px 9px;border-radius:20px;white-space:nowrap}.st.done{background:#123b2c;color:#9df0c9}.st.proc{background:#3b3320;color:#ffe1a9}.st.rej{background:#3b2026;color:#ffb7c4}
+.quickrow{display:flex;gap:6px;margin-top:8px}
+.quickrow button{flex:1;border:1px solid var(--line);background:#302f32;border-radius:8px;padding:7px;font-size:12px;font-weight:650}
+.quickrow button:hover{border-color:var(--green);color:#c8ffe3}
+.toast{position:fixed;bottom:22px;right:22px;z-index:60;background:#252427;border:1px solid #4c4a4e;padding:13px 18px;border-radius:10px;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);transition:.2s;pointer-events:none;max-width:80vw}.toast.show{opacity:1;transform:translateY(0)}.modalback{position:fixed;inset:0;background:#000b;z-index:50;display:none;place-items:center;padding:18px}.modalback.show{display:grid}.modal{width:min(420px,100%);background:#242326;border:1px solid #4a484c;border-radius:17px;padding:24px;box-shadow:var(--shadow);max-height:90vh;overflow:auto}.modal h2{margin:0 0 8px}.modal input{width:100%;padding:12px;background:#171618;border:1px solid #4a484c;border-radius:9px;color:#fff;margin:8px 0 14px}.modal .actionbtn{margin-top:0}.modalclose{float:right;background:none;border:0;font-size:22px;color:#aaa}.support-fab{position:fixed;right:28px;bottom:25px;width:58px;height:58px;border-radius:50%;background:#fff;color:#151416;border:0;box-shadow:0 7px 25px #0007;font-size:25px;z-index:30;transition:transform .2s}.support-fab:hover{transform:scale(1.06)}.support-panel{position:fixed;right:28px;bottom:96px;width:min(365px,calc(100vw - 28px));background:#f8f8f8;color:#171717;border-radius:18px;box-shadow:0 20px 70px #0008;z-index:31;overflow:hidden;display:none}.support-panel.show{display:block;animation:pop .2s}.support-head{background:#02a86d;color:white;padding:23px;position:relative}.support-head h3{margin:0;font-size:23px}.support-head p{margin:3px 0 0;color:#d8fff0;font-size:13px}.support-body{padding:18px;color:#555}.support-body button{border:1px solid #ddd;background:#fff;border-radius:10px;padding:11px;width:100%;color:#222;margin-top:8px;text-align:left}.support-note{font-size:12px;color:#777;margin-top:12px}
+.suplang{display:flex;gap:5px;margin-top:11px}
+.suplang button{border:1px solid #ffffff55;background:#00000022;color:#eafff5;border-radius:20px;padding:4px 11px;font-size:11px;font-weight:800;letter-spacing:.6px;cursor:pointer;transition:.18s}
+.suplang button.on{background:#fff;color:#02a86d;border-color:#fff}
+.fabbadge{position:absolute;top:-2px;right:-2px;min-width:18px;height:18px;border-radius:9px;background:var(--red);color:#fff;font-size:10px;font-weight:800;display:none;place-items:center;padding:0 4px;box-shadow:0 0 0 2px #151416}
+.fabbadge.show{display:grid}
+.sup-body{display:flex;flex-direction:column;height:330px;background:#f2f2f2}
+.sup-log{flex:1;overflow:auto;padding:12px}
+.sup-msg{max-width:82%;padding:9px 12px;border-radius:14px;margin-bottom:8px;font-size:13px;line-height:1.45;word-break:break-word;white-space:pre-wrap}
+.sup-msg.me{background:#02a86d;color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.sup-msg.op{background:#fff;color:#222;border:1px solid #e4e4e4;border-bottom-left-radius:4px}
+.sup-time{font-size:10px;opacity:.65;margin-top:3px}
+.sup-foot{display:flex;gap:8px;padding:10px;border-top:1px solid #e2e2e2;background:#fff;align-items:flex-end}
+.sup-foot textarea{flex:1;resize:none;height:40px;border:1px solid #ddd;border-radius:10px;padding:9px;font-size:13px;outline:0;font-family:inherit;overflow-y:auto;scrollbar-width:none;-ms-overflow-style:none}
+.sup-foot textarea::-webkit-scrollbar{display:none;width:0;height:0}
+.sup-foot button{border:0;background:#02a86d;color:#fff;border-radius:10px;padding:0 15px;height:40px;font-weight:800;font-size:16px;line-height:1}
+.sup-foot button:hover{background:#019a63}
+.sup-guest{padding:10px 4px}
+.sup-guest input{width:100%;border:1px solid #ddd;border-radius:10px;padding:10px;font-size:13px;outline:0}
+.sup-guest button{margin-top:8px;width:100%;border:0;background:#02a86d;color:#fff;border-radius:10px;padding:10px;font-weight:800;text-align:center}
+.bellwrap{position:relative}
+.bell{background:none;border:0;font-size:19px;padding:6px;position:relative;line-height:1;opacity:.85;transition:opacity .2s,transform .2s}
+.bell:hover{opacity:1;transform:translateY(-1px)}
+.bellbadge{position:absolute;top:-1px;right:-1px;min-width:17px;height:17px;border-radius:9px;background:var(--red);color:#fff;font-size:10px;font-weight:800;display:none;place-items:center;padding:0 4px;box-shadow:0 0 0 2px #151416}
+.bellbadge.show{display:grid}
+.notif-panel{position:fixed;top:62px;right:24px;width:min(370px,calc(100vw - 28px));max-height:min(480px,70vh);background:#242326;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);z-index:40;display:none;overflow:hidden;flex-direction:column}
+.notif-panel.show{display:flex;animation:pop .18s}
+.notif-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);font-weight:700}
+.notif-head button{background:none;border:0;color:var(--muted);font-size:12px;font-weight:600}
+.notif-head button:hover{color:#fff}
+.notif-list{overflow:auto;padding:6px}
+.notif-item{display:flex;gap:10px;padding:11px;border-radius:10px;font-size:13px;align-items:flex-start}
+.notif-item:hover{background:#2c2b2e}
+.notif-item.unread{background:#1e3a2e}
+.notif-ico{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;background:#333236}
+.notif-ico.money{background:#123b2c;color:#9df0c9}
+.notif-ico.warn{background:#3b3320;color:#ffe1a9}
+.notif-ico.bad{background:#3b2026;color:#ffb7c4}
+.notif-ico.ref{background:#2a1f3b;color:#d3b8ff}
+.notif-body b{display:block;font-size:13px;margin-bottom:2px}
+.notif-body span{color:var(--muted);font-size:12px;line-height:1.45}
+.notif-time{color:#77747a;font-size:11px;margin-top:4px;display:block}
+.verifybar{display:none;background:#3b3320;border-bottom:1px solid #74552e;color:#ffe1a9;font-size:13px;padding:9px 32px;align-items:center;gap:12px;justify-content:center;flex-wrap:wrap}
+.verifybar.show{display:flex}
+.verifybar button{background:#ffe1a9;color:#2b2313;border:0;border-radius:20px;padding:5px 14px;font-weight:750;font-size:12px}
+.codebox{letter-spacing:9px;text-align:center;font-size:23px!important;font-weight:750;font-family:ui-monospace,monospace}
+.refbox{display:flex;gap:8px;align-items:center;background:#2e2d30;border:1px dashed #4f8a68;border-radius:10px;padding:11px 13px;margin:10px 0}
+.refbox input{flex:1;background:none;border:0;color:#a4f4a4;font-family:ui-monospace,monospace;font-size:14px;outline:0;min-width:0}
+.refstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+.refstat{background:#2b2a2d;border-radius:10px;padding:14px;text-align:center}
+.refstat b{display:block;font-size:22px;font-weight:750;color:#a4f4a4}
+.refstat small{color:var(--muted);font-size:11px}
+.flash-up,.flash-dn{border-radius:6px;padding:1px 6px;margin:0 -6px;display:inline-block}
+.flash-up{animation:flashUp .9s ease}.flash-dn{animation:flashDn .9s ease}
+@keyframes flashUp{0%{background:rgba(2,192,118,.30)}100%{background:transparent}}
+@keyframes flashDn{0%{background:rgba(246,70,93,.30)}100%{background:transparent}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.member-hero{display:flex;align-items:center;gap:20px;background:linear-gradient(135deg,rgba(2,192,118,.14),rgba(2,192,118,.04));border:1px solid rgba(2,192,118,.32);border-radius:20px;padding:26px 28px;margin-bottom:22px;animation:heroFade .55s cubic-bezier(.2,.9,.3,1.1)}
+.member-check{width:56px;height:56px;flex-shrink:0;border-radius:50%;background:linear-gradient(135deg,#02c076,#00a866);color:#041f12;font-size:30px;font-weight:800;display:grid;place-items:center;box-shadow:0 0 30px rgba(2,192,118,.5);animation:checkPop .65s cubic-bezier(.2,1.4,.4,1.2)}
+.member-greeting{font-size:26px;font-weight:750;letter-spacing:-.7px;line-height:1.2;color:#eafff5}
+.member-greeting span{background:linear-gradient(90deg,#a4f4a4,#02c076);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.member-sub{color:#b6c9c0;margin:8px 0 0;font-size:15px;line-height:1.5}
+.member-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn-primary-hero{border:0;border-radius:12px;padding:13px 24px;background:var(--green);color:#041f12;font-weight:750;font-size:15px;cursor:pointer;transition:all .18s}
+.btn-primary-hero:hover{background:#00d584;box-shadow:0 0 26px rgba(2,192,118,.4);transform:translateY(-1px)}
+.btn-ghost-hero{border:1px solid var(--line);border-radius:12px;padding:13px 22px;background:transparent;color:var(--text);font-weight:650;font-size:15px;cursor:pointer;transition:all .18s}
+.btn-ghost-hero:hover{border-color:#575559;background:var(--panel)}
+.member-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:22px;padding-top:18px;border-top:1px solid rgba(2,192,118,.2)}
+.member-stats .ms-l{color:#8fa5a0;font-size:12px;text-transform:uppercase;letter-spacing:.6px;font-weight:600}
+.member-stats .ms-v{color:#eafff5;font-size:20px;font-weight:750;letter-spacing:-.5px;margin-top:2px}
+@keyframes heroFade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes checkPop{0%{transform:scale(0) rotate(-180deg);opacity:0}60%{transform:scale(1.15) rotate(12deg)}100%{transform:scale(1) rotate(0);opacity:1}}
+@media(max-width:1050px){.topbar{gap:18px;padding:0 20px}.mainnav{gap:16px;font-size:14px}.hero{min-height:560px}.hero h1{font-size:52px}.hero-art{transform:scale(.86)}.workgrid{grid-template-columns:1fr 300px}}@media(max-width:800px){.topbar{height:62px}.burger{display:block;margin-left:auto}.mainnav{display:none;position:absolute;left:0;right:0;top:62px;background:#1d1c1f;padding:16px 22px 22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ffffff18}.mainnav.show{display:flex}.authlinks{margin-left:0;gap:10px}.authlinks .login{display:none}.signup{padding:7px 13px;font-size:13px}.hero{grid-template-columns:1fr;padding:60px 0 15px;gap:0}.hero-copy{padding-left:0}.hero h1{font-size:clamp(42px,8vw,58px);margin-bottom:25px}.hero p{font-size:17px;margin-bottom:25px}.hero-art{height:350px;transform:scale(.8);margin-top:-15px}.hero-cards{grid-template-columns:1fr;gap:12px;margin-bottom:35px}.hcard{min-height:112px;padding:23px}.trust{grid-template-columns:1fr;gap:20px}.trust-item:not(:last-child)::after{display:none}.faq{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.workgrid{grid-template-columns:1fr}.worktop{padding-top:17px}.pagegrid{grid-template-columns:1fr}.chart-wrap{height:280px}.member-hero{flex-direction:column;text-align:center;padding:22px}.member-greeting{font-size:22px}.verifybar{padding:9px 16px;text-align:center}.notif-panel{right:10px;left:10px;width:auto}.refstats{grid-template-columns:1fr 1fr}}@media(max-width:480px){.wrap{width:calc(100% - 30px)}.topbar{padding:0 14px;gap:9px}.brand{font-size:20px}.brandmark{width:20px}.signup{font-size:12px}.hero{padding-top:48px}.hero h1{letter-spacing:-2px}.join{height:50px}.join input{padding:0 13px;font-size:13px}.join button{padding:0 13px;font-size:12px}.hero-art{margin-left:-20px;margin-right:-20px;transform:scale(.72);height:285px}.section{padding:35px 0 45px}.section h2{font-size:25px}.market-card{padding:10px}.market-table{min-width:610px}.panel{padding:14px}.statrow{grid-template-columns:1fr 1fr}.chart-wrap{height:240px}.support-fab{right:16px;bottom:16px}.support-panel{right:14px;bottom:84px}.footer-grid{gap:20px}.footer-grid>div:first-child{grid-column:span 2}}
+.ordtag{font-size:10px;font-weight:800;letter-spacing:.4px;padding:3px 8px;border-radius:20px;white-space:nowrap}
+.ordtag.open{background:#3b3320;color:#ffe1a9}
+.ordtag.filled{background:#123b2c;color:#9df0c9}
+.ordtag.lim{background:#2a1f3b;color:#d3b8ff}
+.ordtag.mkt{background:#2b3139;color:#b7c0c9}
+.trm-ticker{overflow:hidden;background:#161a1e;border-top:1px solid #1e2329;border-bottom:1px solid #1e2329;padding:8px 0;font-size:11px;white-space:nowrap;margin-bottom:40px}
+.trm-ticker-track{display:flex;width:max-content;animation:tkScroll 46s linear infinite;will-change:transform}
+.trm-ticker:hover .trm-ticker-track{animation-play-state:paused}
+.tk-half{display:inline-flex;gap:26px;padding-right:26px}
+.tk-item{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.tk-item:hover b{color:#f0b90b}
+.tk-item b{font-weight:600;color:#eaecef}
+.tk-item .up{color:#0ecb81}
+.tk-item .dn{color:#f6465d}
+@keyframes tkScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.kyc-steps{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.kyc-step{font-size:12px;font-weight:650;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:6px 12px}
+.kyc-step.on{color:#c8ffe3;border-color:var(--green);background:#16412f}
+.kyc-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.kyc-datechip{display:inline-block;font-family:ui-monospace,monospace;font-size:19px;font-weight:750;color:#ffe1a9;background:#3b3320;border:1px dashed #74552e;border-radius:9px;padding:7px 14px;letter-spacing:1px;margin:4px 0}
+.kyc-drop{border:1px dashed #4f4a52;border-radius:12px;padding:20px 14px;text-align:center;cursor:pointer;transition:.2s;background:#2a292c}
+.kyc-drop:hover{border-color:var(--green);background:#2b3531}
+.kyc-drop.has{border-style:solid;border-color:var(--green);padding:8px}
+.kyc-drop img{max-width:100%;border-radius:8px;display:block;margin:0 auto 6px}
+.kyc-drop b{display:block;font-size:13px;margin-bottom:3px}
+.kyc-drop small{color:var(--muted);font-size:11px;display:block;line-height:1.4}
+.kyc-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.kyc-thumbs img{width:100%;border-radius:8px;display:block;border:1px solid var(--line)}
+.kyc-thumbs small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+@media(max-width:800px){.kyc-grid{grid-template-columns:1fr}}
+.cardhero{display:grid;grid-template-columns:1.02fr .98fr;gap:38px;align-items:center;padding:14px 0 30px}
+.ccard-wrap{display:grid;place-items:center;perspective:1200px;padding:30px 4px}
+.ccard{position:relative;width:min(430px,100%);aspect-ratio:1.586;border-radius:22px;padding:22px;display:flex;flex-direction:column;overflow:hidden;color:#eafff5;background:linear-gradient(135deg,#0e4531 0%,#0a1d17 46%,#123a2c 78%,#0b2c21 100%);border:1px solid rgba(164,244,164,.26);box-shadow:0 38px 80px #000b,inset 0 0 46px rgba(2,192,118,.14),inset 0 1px 0 #ffffff22;transform:rotateY(-15deg) rotateX(7deg) rotate(-1.5deg);transition:transform .55s cubic-bezier(.2,.9,.3,1.1)}
+.ccard:hover{transform:rotateY(-6deg) rotateX(2deg) rotate(0) translateY(-5px)}
+.ccard:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 12%,rgba(164,244,164,.20),transparent 46%),radial-gradient(circle at 8% 92%,rgba(2,192,118,.18),transparent 52%);pointer-events:none}
+.ccard-shine{position:absolute;inset:-45% -70%;background:linear-gradient(112deg,transparent 42%,rgba(255,255,255,.16) 50%,transparent 58%);animation:sheen 6s linear infinite;pointer-events:none}
+@keyframes sheen{0%{transform:translateX(-45%)}55%,100%{transform:translateX(58%)}}
+.ccard-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.ccard-brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:-.4px;font-size:16px;color:#f2fff8;text-shadow:0 1px 2px #0007}
+.ccard-brand i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#a4f4a4,#02c076);color:#062018;font-style:normal;font-weight:900;font-size:14px;transform:rotate(-9deg)}
+.ccard-soon{font-size:9px;font-weight:800;letter-spacing:1.4px;padding:5px 9px;border-radius:20px;color:#041f12;background:linear-gradient(90deg,#a4f4a4,#02c076);box-shadow:0 0 18px rgba(2,192,118,.55)}
+.ccard-mid{display:flex;justify-content:space-between;align-items:center;margin:auto 0;position:relative;z-index:2}
+.ccard-chip{width:46px;height:34px;border-radius:7px;background:linear-gradient(135deg,#e6f2da,#a8bf97 60%,#d8e7cb);box-shadow:inset 0 0 0 1px #ffffff66,0 2px 6px #0005;position:relative}
+.ccard-chip:before,.ccard-chip:after{content:"";position:absolute;left:8px;right:8px;height:1px;background:#6f8a63aa}
+.ccard-chip:before{top:11px}.ccard-chip:after{bottom:11px}
+.ccard-wave{display:flex;gap:4px;align-items:center}
+.ccard-wave span{display:block;width:9px;border:1.6px solid rgba(164,244,164,.7);border-radius:50%;border-left-color:transparent;border-top-color:transparent;border-bottom-color:transparent;transform:rotate(180deg)}
+.ccard-wave span:nth-child(1){height:9px}
+.ccard-wave span:nth-child(2){height:15px}
+.ccard-wave span:nth-child(3){height:21px}
+.ccard-num{font-family:ui-monospace,monospace;font-size:clamp(14px,3.6vw,19px);letter-spacing:2.4px;color:#f4fffa;text-shadow:0 2px 5px #0009;position:relative;z-index:2;margin-bottom:12px}
+.ccard-bot{display:flex;justify-content:space-between;align-items:flex-end;position:relative;z-index:2}
+.ccard-lbl{font-size:8px;letter-spacing:1.3px;color:#a9c6b8;line-height:1.5}
+.ccard-lbl b{display:block;font-size:14px;letter-spacing:0;color:#eafff5}
+.ccard-visa{font-size:19px;font-weight:800;font-style:italic;letter-spacing:-.5px;color:#f4fffa;text-shadow:0 2px 6px #0008}
+.card-copy h2{font-size:clamp(25px,3.4vw,34px);letter-spacing:-1.1px;line-height:1.18;margin:12px 0 14px}
+.card-copy p{color:var(--muted);font-size:15px;margin:0 0 16px;max-width:460px}
+.pill{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:750;letter-spacing:.8px;text-transform:uppercase;color:#c8ffe3;background:#16412f;border:1px solid #2f6b4f;border-radius:20px;padding:6px 13px}
+.pill:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+.progwrap{margin:6px 0 12px;max-width:420px}
+.proghead{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:7px;font-weight:600}
+.proghead b{color:#a4f4a4}
+.progbar{height:8px;border-radius:20px;background:#2b2a2d;overflow:hidden;border:1px solid #ffffff0d}
+.progbar i{display:block;height:100%;width:72%;border-radius:20px;background:linear-gradient(90deg,#02c076,#a4f4a4);box-shadow:0 0 16px rgba(2,192,118,.6);animation:prog 1.3s cubic-bezier(.2,.9,.3,1)}
+@keyframes prog{from{width:0}}
+.cardsteps{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+.cardsteps span{font-size:11px;font-weight:700;padding:6px 12px;border-radius:20px;border:1px solid var(--line);color:#8c8a8f}
+.cardsteps span.done{color:#9df0c9;border-color:#2f6b4f;background:#123b2c}
+.cardsteps span.on{color:#041f12;border-color:transparent;background:linear-gradient(90deg,#a4f4a4,#02c076)}
+.cardfeat{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-bottom:50px}
+.cf{background:#222124;border:1px solid #ffffff10;border-radius:14px;padding:16px 15px;transition:.22s}
+.cf:hover{background:#27262a;border-color:rgba(2,192,118,.3);transform:translateY(-3px)}
+.cf svg{width:21px;height:21px;stroke:var(--green);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:9px;filter:drop-shadow(0 0 6px rgba(2,192,118,.45))}
+.cf b{display:block;font-size:13px;margin-bottom:4px;color:#f2f2f2}
+.cf span{font-size:12px;color:var(--muted);line-height:1.45;display:block}
+@media(max-width:1000px){.cardfeat{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.cardhero{grid-template-columns:1fr;gap:14px;padding-top:4px}.ccard{transform:rotateY(-9deg) rotateX(5deg)}.card-copy{text-align:left}}
+.amlback{position:fixed;inset:0;background:#0b0607ee;backdrop-filter:blur(7px);z-index:85;display:none;overflow:auto;padding:18px}
+.amlback.show{display:block;animation:fade .2s}
+.amlbox{width:min(660px,100%);margin:16px auto 40px;background:linear-gradient(180deg,#2b1519,#180f11);border:1px solid #7b2b38;border-radius:18px;box-shadow:0 34px 90px #000d,0 0 50px rgba(246,70,93,.14);overflow:hidden}
+.amlhead{background:linear-gradient(135deg,#8c1f2e,#57131f);padding:20px 24px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.amlhead h2{margin:9px 0 0;font-size:23px;letter-spacing:-.7px;color:#fff;line-height:1.2}
+.amlbadge{display:inline-flex;gap:7px;align-items:center;font-size:10px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;background:#f6465d;color:#fff;border-radius:20px;padding:5px 11px}
+.amlbadge:before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s ease-in-out infinite}
+.amlclose{background:#00000038;border:0;color:#fff;width:32px;height:32px;border-radius:50%;font-size:18px;flex:none;line-height:1}
+.amlclose:hover{background:#00000066}
+.amlbody{padding:22px 24px}
+.amlbody p.lead{color:#e8dfe1;font-size:14px;line-height:1.65;margin:0 0 4px}
+.amlamount{background:#3b1018;border:1px dashed #8c3345;border-radius:14px;padding:15px;text-align:center;margin:16px 0}
+.amlamount b{display:block;font-size:27px;font-weight:800;color:#ffd9de;letter-spacing:-.7px}
+.amlamount small{color:#e5a4ae;font-size:12px;display:block}
+.amlsec{font-size:12px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:#ffb7c4;margin:18px 0 6px}
+.amlstep{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid #ffffff10;font-size:13px;color:#e8dfe1;line-height:1.55}
+.amlstep:last-of-type{border:0}
+.amlstep i{flex:none;width:21px;height:21px;border-radius:50%;background:#f6465d;color:#fff;font-style:normal;font-size:11px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+.amlstep b{color:#fff}
+.amllabel{font-size:11px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;color:#e5a4ae;margin:14px 0 6px}
+.amllabel span{color:#9b8a8e;font-weight:600;text-transform:none;letter-spacing:0}
+.amladdr{display:flex;gap:8px;background:#180f11;border:1px solid #6d2a37;border-radius:10px;padding:10px;margin:0 0 4px}
+.amladdr input{flex:1;background:none;border:0;color:#ffb7c4;font-family:ui-monospace,monospace;font-size:12px;outline:0;min-width:0}
+.amlcheck{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:9px 0;border-bottom:1px dashed #ffffff12;color:#cbb9bd}
+.amlcheck:last-of-type{border:0}
+.amlcheck em{font-style:normal;color:#ffe1a9;font-weight:800;font-size:10px;letter-spacing:.7px;text-transform:uppercase}
+.amlfoot{display:flex;gap:9px;flex-wrap:wrap;padding:16px 24px 22px;border-top:1px solid #ffffff10;background:#170e10}
+.amlbtn{border:0;border-radius:10px;padding:12px 20px;font-weight:750;font-size:14px;background:#f6465d;color:#fff;transition:.18s}
+.amlbtn:hover{background:#ff5c72}
+.amlbtn.ghost{background:transparent;border:1px solid #6d2a37;color:#e8dfe1}
+.amlbtn.ghost:hover{background:#2b1519}
+.amlref{font-size:11px;color:#9b8a8e;margin:14px 0 0}
+.amlref b{color:#ffb7c4;font-family:ui-monospace,monospace;letter-spacing:1px}
+@media(max-width:900px){
+ body{overflow-x:hidden}
+ .topbar{height:62px}
+ .burger{display:block;margin-left:auto;font-size:22px;padding:4px 6px}
+ .mainnav{display:none;position:absolute;left:0;right:0;top:62px;background:#1d1c1f;padding:12px 20px 26px;flex-direction:column;align-items:stretch;gap:0;font-size:16px;border-bottom:1px solid #ffffff18;max-height:calc(100vh - 62px);overflow:auto;box-shadow:0 24px 50px #000a}
+ .mainnav.show{display:flex}
+ .mainnav>a,.nav-tools>button{width:100%;text-align:left;padding:13px 2px;border-bottom:1px solid #ffffff0d;font-size:16px}
+ .nav-tools{width:100%}
+ .tools-menu{position:static;display:grid;grid-template-columns:1fr 1fr;gap:7px;min-width:0;padding:12px 0 6px;background:none;border:0;box-shadow:none;border-radius:0}
+ .tools-menu button{padding:11px 12px;background:#262528;border:1px solid #ffffff12;border-radius:10px;font-size:13px;color:#d8d6da;text-align:left}
+ .tools-menu button:hover{background:#302f33;color:#fff}
+ .authlinks{margin-left:auto;gap:8px}
+ .authlinks .login{display:inline-block;font-size:13px}
+ .section-head{flex-wrap:wrap;align-items:flex-start}
+ .section-head .secondary{font-size:13px;padding:8px 12px}
+ .tools-header{gap:20px;overflow-x:auto;padding-bottom:15px;margin-bottom:16px;scrollbar-width:none}
+ .tools-header::-webkit-scrollbar{display:none}
+ .tools-tab{font-size:16px;white-space:nowrap}
+ .tools-tab.active::after{bottom:-16px}
+ .heatmap-content{min-width:660px}
+ .heatmap-head,.heatmap-row{grid-template-columns:74px repeat(15,1fr)}
+ .heatmap-cell,.heatmap-header-cell,.heatmap-row-header{font-size:9px;padding:8px 1px}
+ .cross-rates-table th,.cross-rates-table td{padding:9px 8px;font-size:11px}
+ .worktop h1{font-size:23px}
+ .amlback{padding:0}
+ .amlbox{margin:0;border-radius:0;min-height:100%}
+ .amlhead h2{font-size:20px}
+ .amlbody,.amlfoot{padding-left:18px;padding-right:18px}
+}
+@media(max-width:760px){
+ .market-scroll{overflow:visible}
+ .market-card{padding:8px 14px}
+ .market-table{min-width:0;width:100%;display:block}
+ .market-table thead{display:none}
+ .market-table tbody{display:block}
+ .market-table tr{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:10px;align-items:center;padding:12px 2px;border-bottom:1px solid #ffffff10}
+ .market-table tr:last-child{border-bottom:0}
+ .market-table td{padding:0;border:0;font-size:14px;text-align:right;white-space:nowrap}
+ .market-table td:first-child{text-align:left;min-width:0}
+ .market-table td:nth-child(3),.market-table td:nth-child(6){display:none}
+ .coinname{gap:10px;font-size:14px}
+ .coinicon{width:28px;height:28px;font-size:13px}
+ .screener-table{font-size:13px}
+ .screener-table th,.screener-table td{padding:11px 7px}
+ .screener-table th:nth-child(5),.screener-table th:nth-child(6),.screener-table th:nth-child(7),.screener-table th:nth-child(8),
+ .screener-table td:nth-child(5),.screener-table td:nth-child(6),.screener-table td:nth-child(7),.screener-table td:nth-child(8){display:none}
+ .screener-coin img{width:20px;height:20px}
+ .statrow{grid-template-columns:1fr 1fr}
+ .big-number{font-size:30px}
+}
+@media(max-width:560px){
+ .market-table tr{grid-template-columns:minmax(0,1fr) auto auto}
+ .market-table td:nth-child(5){display:none}
+ .coinname small{display:none}
+ .cardfeat{grid-template-columns:1fr}
+ .ccard{padding:17px;border-radius:18px}
+ .ccard-num{letter-spacing:1.8px}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <a class="brand" href="#home" onclick="goHome();return false"><span class="brandmark">G</span><span>GexaBit</span></a>
+ <button class="burger" id="burger" aria-label="Open menu">☰</button>
+ <nav class="mainnav" id="mainnav">
+  <a href="#trade" onclick="openPage('trade');return false">BUY/SELL<span class="fee">0%</span></a><a href="#swap" onclick="openPage('swap');return false">Swap<span class="fee">1%</span></a><a href="#staking" onclick="openPage('staking');return false">Staking</a>
+  <div class="nav-tools">
+    <button id="toolsBtn">Tools⌄</button>
+    <div class="tools-menu" id="toolsMenu">
+      <button onclick="openTools('screener')">Market Screener</button>
+      <button onclick="openTools('cross-rates')">Cross Rates</button>
+      <button onclick="openTools('heat-map')">Currency Heat Map</button>
+      <button onclick="openPage('calculator')">Price calculator</button>
+      <button onclick="openPage('referral')">Referral program</button>
+      <button onclick="openPage('history')">Activity</button>
+      <button onclick="openPage('deposit')">Deposit</button>
+      <button onclick="openPage('withdraw')">Withdraw</button>
+      <button onclick="openPage('verify')">Verification</button>
+    </div>
+  </div>
+  <a href="#card" onclick="openPage('card');return false">Our card</a><a href="#markets" onclick="goHome();setTimeout(function(){var m=document.getElementById('markets');if(m)m.scrollIntoView()},100);return false">Markets <span class="green">♨</span></a><a href="#wallet" onclick="openPage('wallet');return false">Wallet</a>
+ </nav>
+ <div class="authlinks" id="authlinks"><button class="login" onclick="openModal('login')">Log In</button><button class="signup" onclick="openModal('register')">Sign up</button></div>
+</header>
+<div class="verifybar" id="verifybar"><span>📧 Confirm your email — withdrawals are locked until you do.</span><button onclick="startVerify()">Confirm email</button></div>
+<main class="landing" id="landing">
+ <div class="wrap">
+  <section class="hero" id="home">
+   <div class="hero-copy">
+    <h1><span>Lowest Trading Fees</span><br>Futures Trading Platform</h1>
+    <div id="heroGuest">
+      <p>Sign Up Now and Enjoy Zero Trading Fees!</p>
+      <form class="join" id="joinForm"><input type="email" id="joinEmail" placeholder="What's your email?" required aria-label="Email"><button type="submit">Create account</button></form>
+    </div>
+    <div id="heroMember" style="display:none">
+      <div class="member-hero">
+        <div class="member-check">✓</div>
+        <div>
+          <div class="member-greeting">Account created, <span id="heroName">friend</span>!</div>
+          <p class="member-sub" id="heroSub">Welcome to GexaBit. Your wallet is ready — top up your balance and start trading with zero fees.</p>
+        </div>
+      </div>
+      <div class="member-actions">
+        <button class="btn-primary-hero" id="heroDepBtn" onclick="openPage('deposit')">Deposit</button>
+        <button class="btn-ghost-hero" onclick="openPage('trade')">Trade</button>
+        <button class="btn-ghost-hero" onclick="openPage('referral')">Referral</button>
+      </div>
+      <div class="member-stats">
+        <div><div class="ms-l">Spot fee</div><div class="ms-v">0.00%</div></div>
+        <div><div class="ms-l">Support</div><div class="ms-v">24/7</div></div>
+      </div>
+    </div>
+   </div>
+   <div class="hero-art" aria-hidden="true"><div class="gift"><div class="gift-box"><div class="moss"></div></div><div class="coin3d">₿</div><div class="lid"></div><div class="ribbon"></div></div></div>
+  </section>
+  <section class="hero-cards"><a class="hcard" href="#verify" onclick="openPage('verify');return false"><b>GexaBit Verify</b><p>Complete KYC to keep your account and funds secure.</p><span class="art">🛡️</span></a><a class="hcard" href="#fees" onclick="openPage('trade');return false"><b>0 Fees</b><p>Trade with zero spot trading fees on all pairs.</p><span class="art">％</span></a><a class="hcard" href="#support" onclick="toggleSupport();return false"><b>24/7 Support</b><p>Live chat and answers in our Help Center.</p><span class="art">💬</span></a></section>
+  <section class="section">
+    <div class="section-head">
+      <div><h2>Start Trading in Just 3 Easy Steps</h2><p>Get started with the GexaBit interface.</p></div>
+    </div>
+    <div class="trust">
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <b>Step 1: Create Your Account</b><p>Register with your email and confirm the 6-digit code.</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20"/><path d="M6 15h4"/></svg></div>
+        <b>Step 2: Fund Your Wallet</b><p>Deposit BTC, ETH, SOL, LTC or USDT (TRC20 / ERC20).</p>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+        <b>Step 3: Start Trading</b><p>Access all markets with zero spot fees.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="markets"><div class="section-head"><div><h2>Market Trending</h2><p>Live cryptocurrency prices</p></div><button class="secondary" onclick="openPage('markets')">View all markets ↗</button></div><div class="market-card"><div class="market-scroll"><table class="market-table"><thead><tr><th>Currency</th><th>Price</th><th>24h Range</th><th>24H</th><th>7D</th><th>Market Cap</th></tr></thead><tbody id="marketRows"><tr><td colspan="6" class="muted">Loading live market data…</td></tr></tbody></table></div></div></section>
+  <section class="section"><div class="section-head"><div><h2>Why Choose GexaBit?</h2><p>A trusted venue for digital asset trading.</p></div></div><div class="hero-cards"><div class="hcard"><b>Licensed &amp; Regulated</b><p>GexaBit Ltd. operates under licence MRD-2024-0917 issued by the VFG Financial Services Authority. User funds are held 1:1 in segregated custody.</p></div><div class="hcard"><b>Competitive Trading Fees</b><p>Zero spot fees, transparent futures pricing and 1% instant swap.</p><span class="art">％</span></div><div class="hcard"><b>Referral Rewards</b><p>Invite friends and earn a percentage of their fees straight to your balance.</p><span class="art">🎁</span></div></div></section>
+  <section class="section"><div class="section-head"><div><h2>Frequently Asked Questions</h2><p>Answers from the GexaBit Help Centre.</p></div></div>
+  <div class="faq" id="faqWrap">
+   <div class="qa"><button class="qbtn" onclick="faqToggle(this)">How do I deposit cryptocurrency?<span class="arr">▸</span></button><div class="abody"><p>Open the Deposit page, choose the coin and network, and send funds to the shown address. Deposits are credited automatically after network confirmations — usually within 2 to 20 minutes.</p></div></div>
+   <div class="qa"><button class="qbtn" onclick="faqToggle(this)">Do I have to confirm my email?<span class="arr">▸</span></button><div class="abody"><p>Yes. A 6-digit code is sent to your email at sign-up and the account is created only after you enter it. Withdrawals stay locked until your email is confirmed.</p></div></div>
+   <div class="qa"><button class="qbtn" onclick="faqToggle(this)">How long do withdrawals take?<span class="arr">▸</span></button><div class="abody"><p>Withdrawal requests are processed within 30 minutes after a standard security review. You can track the status of every request on the Withdraw page.</p></div></div>
+   <div class="qa"><button class="qbtn" onclick="faqToggle(this)">Is GexaBit a licensed exchange?<span class="arr">▸</span></button><div class="abody"><p>Yes. GexaBit Ltd. operates under licence MRD-2024-0917 issued by the VFG Financial Services Authority. Customer assets are held 1:1 in segregated custody accounts.</p></div></div>
+   <div class="qa"><button class="qbtn" onclick="faqToggle(this)">How does the referral program work?<span class="arr">▸</span></button><div class="abody"><p>Share your personal link. When an invitee pays fees (1% swap, network fees on withdrawal), you are credited a percentage of those fees in USDT. Stats live on the Referral program page.</p></div></div>
+  </div>
+  </section>
+ </div>
+ <footer class="footer"><div class="wrap"><div class="footer-grid"><div><a class="brand" href="#home" onclick="goHome();return false"><span class="brandmark">G</span>GexaBit</a><p style="max-width:320px">GexaBit Ltd. — a global digital asset exchange. Established 2019 · 30M+ users · over $80B daily trading volume.</p></div><div><b>Product</b><a href="#markets" onclick="goHome();return false">Markets</a><a href="#trade" onclick="openPage('trade');return false">BUY/SELL</a><a href="#swap" onclick="openPage('swap');return false">Swap</a><a href="#referral" onclick="openPage('referral');return false">Referral</a><a onclick="openPage('card')">Card</a></div><div><b>Account</b><a onclick="openPage('wallet')">Wallet</a><a onclick="openPage('deposit')">Deposit</a><a onclick="openPage('withdraw')">Withdraw</a><a onclick="openPage('verify')">Verification</a></div><div><b>Information</b><a href="#faq" onclick="goHome();return false">FAQ</a><a onclick="toggleSupport()">Support</a><a href="#risk">Risk notice</a></div></div><p class="risk" id="risk">GexaBit Ltd. operates under licence MRD-2024-0917 issued by the VFG Financial Services Authority. Registered office: 4 Harbour Court, Road Town, Tortola. Digital assets are volatile and may involve risk of loss.</p><p>© 2026 GexaBit Ltd. All rights reserved.</p></div></footer>
+</main>
+<section class="workspace" id="workspace"><div class="wrap"><div class="worktop"><div><div class="muted" style="font-size:12px">GEXABIT / WORKSPACE</div><h1 id="pageTitle">BUY/SELL</h1></div><span class="muted" style="font-size:12px" id="workbadge">SPOT · LIVE MARKET PRICES</span></div><div id="pageContent"></div></div></section>
+<button class="support-fab" id="supportFab" onclick="toggleSupport()" aria-label="Open support">💬<span class="fabbadge" id="supBadge"></span></button>
+<div class="support-panel" id="supportPanel"><div class="support-head"><button onclick="toggleSupport()" style="float:right;background:none;border:0;color:white;font-size:22px">×</button><h3>GexaBit Support</h3><p id="supSub">We reply within a few minutes</p><div class="suplang" id="supLang"><button data-l="en" onclick="supSetLang('en')">EN</button><button data-l="ru" onclick="supSetLang('ru')">RU</button></div></div><div class="sup-body" id="supBody"></div></div>
+<div class="notif-panel" id="notifPanel">
+ <div class="notif-head"><span>Notifications</span><div><button onclick="clearNotifs()">Clear</button> <button onclick="closeNotifs()">×</button></div></div>
+ <div class="notif-list" id="notifList"></div>
+</div>
+<div class="modalback" id="modal"><div class="modal"><button class="modalclose" onclick="closeModal()">×</button><h2 id="modalTitle">Welcome to GexaBit</h2><p class="muted" id="modalDesc">Create your account to start trading.</p><div id="modalFields"><input id="mName" type="text" placeholder="Full name"><input id="mEmail" type="email" placeholder="Email address"><input id="mPass" type="password" placeholder="Password (min 8 characters)"></div><p class="muted" style="font-size:12px;margin:-6px 0 10px;display:none" id="mRefNote"></p><button class="actionbtn buy" id="modalBtn" onclick="submitModal()">Continue</button><p class="muted" style="font-size:11px;margin-bottom:0" id="modalNote">By creating an account you agree to the GexaBit Terms of Use.</p></div>
+</div>
+<div class="modalback" id="vmodal"><div class="modal"><button class="modalclose" onclick="closeVerify()">×</button><h2 id="vTitle">Confirm your email</h2><p class="muted" id="vDesc">Enter the 6-digit code from the email.</p><input id="vCode" class="codebox" inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="one-time-code"><button class="actionbtn buy" id="vSubmit" onclick="submitVerify()">Confirm</button><p class="muted" style="font-size:12px;margin:10px 0 0" id="vHint" aria-live="polite"></p><button class="secondary" style="width:100%;margin-top:8px" id="vResend" onclick="resendVerify()">Resend code</button></div>
+</div>
+<div class="amlback" id="amlModal"></div>
+<div class="toast" id="toastEl"></div>
+<script src="/socket.io/socket.io.js"></script>
+<script src="/sync.js"></script>
+<script>
+var CONFIG={
+ wallets:{
+  'USDT | TRC20':{address:'PUT_USDT_TRC20_ADDRESS',min:10,conf:'1 подтверждение сети'},
+  'USDT | ERC20':{address:'PUT_USDT_ERC20_ADDRESS',min:20,conf:'12 подтверждений сети'},
+  'BTC':{address:'PUT_BTC_ADDRESS',min:0.0001,conf:'2 подтверждения сети'},
+  'ETH':{address:'PUT_ETH_ADDRESS',min:0.005,conf:'12 подтверждений сети'},
+  'SOL':{address:'PUT_SOL_ADDRESS',min:0.01,conf:'~1 подтверждение (≈400ms)'},
+  'LTC':{address:'PUT_LTC_ADDRESS',min:0.001,conf:'6 подтверждений сети'}
+ },
+ telegram:{botToken:'PUT_BOT_TOKEN',chatId:'PUT_CHAT_ID'}
+};
+var WD_FEE={
+ 'USDT | TRC20':{fee:1,min:10},
+ 'USDT | ERC20':{fee:5,min:20},
+ 'BTC':{fee:0.0002,min:0.001},
+ 'ETH':{fee:0.001,min:0.01},
+ 'SOL':{fee:0.01,min:0.02},
+ 'LTC':{fee:0.001,min:0.002}
+};
+
+var APR={USDT:8.9,BTC:2.1};
+var DEFAULT_REF_PCT=5,SWAP_FEE=0.01,SWAP_MIN=1;
+var PRICE_MARKUP={};
+var PRICE_OVERRIDE={};
+var RAW_T={};
+var MARKUP_OFF={};
+var SHIFT={};
+try{JSON.parse(localStorage.getItem('gx_markup_off')||'[]').forEach(function(p){MARKUP_OFF[p]=1})}catch(e){}
+function saveMarkupOff(){try{localStorage.setItem('gx_markup_off',JSON.stringify(Object.keys(MARKUP_OFF)))}catch(e){}}
+function shiftOf(p){
+ p=String(p||'').toUpperCase();
+ var s=SHIFT[p];
+ if(!s&&p.slice(-4)==='USDT')s=SHIFT[p.slice(0,-4)];
+ return s||null;
+}
+var SHIFT_AT={},SHIFT_TIMER=0,SHIFT_T0={},SHIFT_SEEN={},SHIFT_ANIM_MS=1400;
+function shiftTarget(p){var s=shiftOf(p);return s&&s.pct?1+s.pct/100:1}
+/* якорь — НАЧАЛО окна. at приходит в ms, переводим в секунды и отступаем назад
+   на длину окна: в настоящий момент x=1, цена на целевом уровне, окно целиком в прошлом */
+function shiftAnchor(p,s){
+ var k=p+'|'+s.pct+'|'+s.sec;
+ if(SHIFT_AT[k])return SHIFT_AT[k];
+ var sec=Math.max(1,Number(s.sec)||0);
+ var at=Number(s.at)||0;
+ if(at>1e11)at=at/1000;
+ var a=at?(at-sec):(Date.now()/1000-sec);
+ SHIFT_AT[k]=a;
+ return a;
+}
+/* чистка якорей сдвигов, которых больше нет */
+function shiftAnchorGC(){
+ for(var k in SHIFT_AT){
+  var i=k.indexOf('|'),p=k.slice(0,i),rest=k.slice(i+1),s=SHIFT[p];
+  if(!s||(String(s.pct)+'|'+String(s.sec))!==rest)delete SHIFT_AT[k];
+ }
+ for(var k2 in SHIFT_T0){
+  var i2=k2.indexOf('|'),p2=k2.slice(0,i2),rest2=k2.slice(i2+1),s2=SHIFT[p2];
+  if(!s2||(String(s2.pct)+'|'+String(s2.sec))!==rest2)delete SHIFT_T0[k2];
+ }
+}
+function shiftEase(u){
+ if(u<=0)return 0;
+ if(u>1)u=1;
+ return 0.15*(u*u*(3-2*u))+0.85*u;
+}
+/* СДВИГ — ЭТО ПРОСТО МНОЖИТЕЛЬ НА РЕАЛЬНЫЙ ГРАФИК.
+   Форму свечей не трогаем, только тянем всё вверх/вниз на процент.
+   Переход от 1 к цели анимированный, чтобы не было ступеньки. */
+function shiftF(p){
+ p=String(p||'').toUpperCase();
+ var s=shiftOf(p);if(!s)return 1;
+ var pct=Number(s.pct)||0;
+ if(!pct)return 1;
+ var tgt=1+pct/100,k=p+'|'+pct+'|'+s.sec;
+ if(!SHIFT_T0[k])SHIFT_T0[k]=Date.now();
+ var u=(Date.now()-SHIFT_T0[k])/SHIFT_ANIM_MS;
+ if(u>=1)return tgt;
+ if(u<0)u=0;
+ return 1+(tgt-1)*(1-Math.pow(1-u,3));
+}
+function shiftAnimating(){
+ var now=Date.now();
+ for(var p in SHIFT){
+  var s=SHIFT[p];if(!s||!Number(s.pct))continue;
+  var t0=SHIFT_T0[p+'|'+s.pct+'|'+s.sec];
+  if(!t0||now-t0<SHIFT_ANIM_MS)return true;
+ }
+ return false;
+}
+function shiftKey(){
+ var s=shiftOf(currentPair);
+ return s?(s.pct+'|'+s.sec+'|'+Math.round(shiftAnchor(currentPair,s))):'0';
+}
+/* витрину не трогаем каждую секунду — только график и цену */
+function shiftPump(){
+ var any=false;
+ for(var p in SHIFT){if(SHIFT[p]&&Number(SHIFT[p].pct)){any=true;break}}
+ if(SHIFT_TIMER){clearTimeout(SHIFT_TIMER);SHIFT_TIMER=0}
+ if(!any)return;
+ if(currentPage)updatePagePrice();
+ SHIFT_TIMER=setTimeout(shiftPump,shiftAnimating()?70:1000);
+}
+function shiftStartPump(){shiftPump()}
+function lcHash01(str){
+ var h=2166136261;
+ for(var i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}
+ h^=h>>>13;h=Math.imul(h,1274126177);h^=h>>>16;
+ return (h>>>0)/4294967296;
+}
+function lcNoise1(x,seed){
+ var i=Math.floor(x),f=x-i;
+ var a=lcHash01(seed+'#'+i)*2-1,b=lcHash01(seed+'#'+(i+1))*2-1;
+ var s=f*f*(3-2*f);
+ return a+(b-a)*s;
+}
+function lcFbm(x,seed){
+ return lcNoise1(x,seed)*0.62+lcNoise1(x*2.13,seed+'1')*0.26+lcNoise1(x*4.37,seed+'2')*0.12;
+}
+function shiftShapeAt(time){return shiftF(currentPair)}
+function lcBarM(c,isLast){return shiftF(currentPair)}
+function fmtDur(s){
+ s=Math.round(Number(s)||0);
+ var d=Math.floor(s/86400);s-=d*86400;
+ var h=Math.floor(s/3600);s-=h*3600;
+ var m=Math.floor(s/60);s-=m*60;
+ var o=[];
+ if(d)o.push(d+'d');
+ if(h)o.push(h+'h');
+ if(m)o.push(m+'m');
+ if(s)o.push(s+'s');
+ return o.join(' ')||'0s';
+}
+function pairFactor(p){
+ p=String(p||'').toUpperCase();
+ var sym=(p.slice(-4)==='USDT')?p.slice(0,-4):p, pair=sym+'USDT';
+ if(MARKUP_OFF[pair])return 1;
+ var ov=Number(PRICE_OVERRIDE[pair]||PRICE_OVERRIDE[sym]);
+ if(ov>0){var rp=Number((RAW_T[sym]||{}).last);if(rp>0)return ov/rp;return 1}
+ return Number(PRICE_MARKUP[pair]||PRICE_MARKUP[sym]||1)||1;
+}
+function applyMarkup(sym,t){
+ var s=String(sym).toUpperCase();if(s.slice(-4)==='USDT')s=s.slice(0,-4);
+ var raw=Number(t.lastPrice)||0;
+ RAW_T[s]={last:raw,high:Number(t.highPrice)||0,low:Number(t.lowPrice)||0};
+ var f=pairFactor(s+'USDT')*shiftF(s+'USDT');
+ t.lastPrice=raw*f;
+ if(t.highPrice)t.highPrice=RAW_T[s].high*f;
+ if(t.lowPrice)t.lowPrice=RAW_T[s].low*f;
+ return t;
+}
+function rebuildTickers(){
+ for(var s in RAW_T){
+  var t=tickers[s+'USDT'],r=RAW_T[s];if(!t)continue;
+  var f=pairFactor(s+'USDT')*shiftF(s+'USDT');
+  t.lastPrice=r.last*f;
+  if(r.high)t.highPrice=r.high*f;
+  if(r.low)t.lowPrice=r.low*f;
+ }
+}
+function syncShift(){
+ SHIFT=(window.Sync&&window.Sync.state&&window.Sync.state.shift)||{};
+ shiftAnchorGC();
+ for(var sp in SHIFT){
+  var ss=SHIFT[sp];
+  if(!ss||!Number(ss.pct))continue;
+  var sk=sp+'|'+ss.pct+'|'+ss.sec,sig=ss.pct+'|'+ss.sec;
+  if(SHIFT_SEEN[sp]!==sig){SHIFT_T0[sk]=Date.now();SHIFT_SEEN[sp]=sig}
+  else if(!SHIFT_T0[sk])SHIFT_T0[sk]=Date.now();
+ }
+ for(var sp2 in SHIFT_SEEN){if(!SHIFT[sp2])delete SHIFT_SEEN[sp2]}
+ rebuildTickers();marketRows();
+ if(currentPage)updatePagePrice();
+ lcRepaint(true);refreshShiftTag();
+ shiftStartPump();shiftPump();
+}
+function refreshShiftTag(){
+ var el=document.getElementById('shiftTag');if(!el)return;
+ var s=shiftOf(currentPair);
+ if(!s){el.textContent='real';el.className='';return}
+ var pct=Number(s.pct)||0,sec=Number(s.sec)||0;
+ el.textContent=(pct>0?'+':'')+fmt(pct,2)+'% · '+fmtDur(sec);
+ el.className=pct>0?'green':'red';
+}
+function resetPrice(pair){
+ pair=String(pair||currentPair).toUpperCase();if(pair.slice(-4)!=='USDT')pair+='USDT';
+ delete PRICE_OVERRIDE[pair];delete SHIFT[pair];delete MARKUP_OFF[pair];saveMarkupOff();
+ shiftAnchorGC();SHIFT_T0={};SHIFT_SEEN={};
+ toast('Real price restored.');
+ rebuildTickers();marketRows();if(currentPage)updatePagePrice();lcRepaint(true);refreshShiftTag();
+ fetch('/api/price/reset',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({symbol:pair})})
+  .then(function(r){return r.json()})
+  .then(function(d){
+   if(!d||!d.ok||!d.data)return;
+   PRICE_OVERRIDE=d.data.prices||{};SHIFT=d.data.shift||{};
+   shiftAnchorGC();SHIFT_T0={};SHIFT_SEEN={};
+   rebuildTickers();marketRows();if(currentPage)updatePagePrice();lcRepaint(true);refreshShiftTag();
+  }).catch(function(){});
+}
+function resetPriceAll(){
+ PRICE_OVERRIDE={};SHIFT={};MARKUP_OFF={};saveMarkupOff();
+ SHIFT_AT={};SHIFT_T0={};SHIFT_SEEN={};
+ toast('All prices restored.');
+ rebuildTickers();marketRows();if(currentPage)updatePagePrice();lcRepaint(true);refreshShiftTag();
+ fetch('/api/price/reset',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({all:1})})
+  .then(function(r){return r.json()})
+  .then(function(d){
+   if(!d||!d.ok||!d.data)return;
+   PRICE_OVERRIDE=d.data.prices||{};SHIFT=d.data.shift||{};
+   shiftAnchorGC();SHIFT_T0={};SHIFT_SEEN={};
+   rebuildTickers();marketRows();if(currentPage)updatePagePrice();lcRepaint(true);refreshShiftTag();
+  }).catch(function(){});
+}
+
+var symbols=[['BTC','Bitcoin','BTCUSDT','₿'],['ETH','Ethereum','ETHUSDT','◆'],['BNB','BNB','BNBUSDT','◆'],['SOL','Solana','SOLUSDT','◎'],['XRP','XRP','XRPUSDT','✕'],['DOGE','Dogecoin','DOGEUSDT','Ð'],['ADA','Cardano','ADAUSDT','₳'],['LTC','Litecoin','LTCUSDT','Ł'],['SHIB','Shiba Inu','SHIBUSDT','S'],['GRAM','Gram','GRAMUSDT','G'],['BCH','Bitcoin Cash','BCHUSDT','B'],['ETC','Ethereum Classic','ETCUSDT','E'],['ZEC','Zcash','ZECUSDT','Z'],['DASH','Dash','DASHUSDT','D']];
+var BASE_PAIRS=['BTCUSDT','ETHUSDT','BNBUSDT','SOLUSDT','XRPUSDT','DOGEUSDT','ADAUSDT','LTCUSDT','SHIBUSDT','GRAMUSDT','BCHUSDT','ETCUSDT','ZECUSDT','DASHUSDT'];
+var BINANCE_LISTING={BTCUSDT:Date.UTC(2017,7,17),ETHUSDT:Date.UTC(2017,7,17),BNBUSDT:Date.UTC(2018,8,14),XRPUSDT:Date.UTC(2018,4,4),ADAUSDT:Date.UTC(2018,3,17),SOLUSDT:Date.UTC(2020,7,11),DOGEUSDT:Date.UTC(2019,6,5),LTCUSDT:Date.UTC(2017,7,17),SHIBUSDT:Date.UTC(2021,7,17),GRAMUSDT:Date.UTC(2026,6,2),BCHUSDT:Date.UTC(2019,10,1),ETCUSDT:Date.UTC(2019,10,1),ZECUSDT:Date.UTC(2019,10,1),DASHUSDT:Date.UTC(2019,10,1)};
+var LC_INIT_BATCH=300,LC_BATCH=300,LC_MAX_SAFE=20000;
+
+var tickers={},marketExtras={},currentPair='BTCUSDT',interval='15m',currentPage='',modalMode='register',depKey='',side='buy',prevPrices={},currentToolsTab='screener',fetching=false,admSel=null,pendingRef='',verifyMode='account';
+var TR={t1:0,t2:0};
+var ordType='market';
+var extraPairs=[];
+
+function fmt(n,d){d=(d===undefined)?2:d;return Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function numP(n){n=Number(n);if(!isFinite(n))return '—';if(n===0)return '0.00';if(Math.abs(n)>=1)return fmt(n,2);var d=Math.min(8,Math.max(2,Math.ceil(-Math.log10(Math.abs(n)))+3));return n.toFixed(d)}
+function fmtP(n){return '$'+numP(n)}
+function usd(n){n=Number(n);if(!isFinite(n))return '—';return '$'+fmt(n,2)}
+function fmtCoin(v){v=Number(v)||0;return v>=1?fmt(v,6):v.toFixed(8)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function pairInfo(){for(var i=0;i<symbols.length;i++){if(symbols[i][2]===currentPair)return symbols[i]}return symbols[0]}
+function priceOf(coin){return coin==='USDT'?1:(Number((tickers[coin+'USDT']||{}).lastPrice)||0)}
+function settings(){return db().settings||{}}
+function refPct(){var p=Number(settings().refPct);return isFinite(p)&&p>=0?p:DEFAULT_REF_PCT}
+function genRef(){var A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',s='';for(var i=0;i<8;i++)s+=A[Math.floor(Math.random()*A.length)];return s}
+
+function normalize(u){
+ u.bal=u.bal||{};u.notifs=u.notifs||[];u.hist=u.hist||[];u.deposits=u.deposits||[];
+ u.wd=u.wd||[];u.trades=u.trades||[];u.staked=u.staked||{};u.stakeSince=u.stakeSince||{};
+ u.orders=u.orders||[];u.positions=u.positions||[];u.posHist=u.posHist||[];
+ if(typeof u.verified!=='boolean')u.verified=false;
+ if(typeof u.refCount!=='number')u.refCount=0;
+ if(typeof u.refEarned!=='number')u.refEarned=0;
+ if(typeof u.feesPaid!=='number')u.feesPaid=0;
+ if(!u.refCode)u.refCode=genRef();
+ return u;
+}
+function newUser(name,email,pass){return normalize({name:name,email:email,pass:pass,bal:{USDT:0,BTC:0,ETH:0,SOL:0,LTC:0},holdings:{},staked:{},stakeSince:{},hist:[],deposits:[],wd:[],trades:[],notifs:[],orders:[],positions:[],posHist:[],kyc:false,frozen:false,verified:false,refBy:'',refCount:0,refEarned:0,feesPaid:0})}
+function toast(s){var el=document.getElementById('toastEl');el.textContent=s;el.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(function(){el.classList.remove('show')},3400)}
+window.onerror=function(m){try{toast('Error: '+m)}catch(e){}return false};
+async function tgNotify(text){try{if(CONFIG.telegram.botToken.indexOf('PUT')===0)return;await fetch('https://api.telegram.org/bot'+CONFIG.telegram.botToken+'/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:CONFIG.telegram.chatId,text:text})})}catch(e){}}
+function record(u,msg){u.hist=u.hist||[];u.hist.unshift({t:Date.now(),msg:msg});if(u.hist.length>200)u.hist.length=200}
+
+function guestId(){
+ var g=localStorage.getItem('gx_guest');
+ if(!g){g='guest_'+Math.random().toString(36).slice(2,10);localStorage.setItem('gx_guest',g)}
+ return g;
+}
+function chatId(){var u=getUser();return u?u.email:guestId()}
+function deviceNotifs(){try{return JSON.parse(localStorage.getItem('gx_notifs')||'[]')}catch(e){return[]}}
+function deviceSave(a){try{localStorage.setItem('gx_notifs',JSON.stringify(a.slice(0,80)))}catch(e){}}
+function devUnread(){return deviceNotifs().filter(function(n){return !n.read}).length}
+function deviceNotify(title,body,kind){
+ var a=deviceNotifs();
+ a.unshift({t:Date.now(),title:title,body:body,kind:kind||'info',read:false});
+ deviceSave(a);updateBadge();
+}
+function deviceClear(){deviceSave([])}
+function deviceMarkRead(){var a=deviceNotifs();a.forEach(function(n){n.read=true});deviceSave(a)}
+var MERGING=false;
+function mergeDeviceNotifs(u){
+ if(!u||MERGING)return;
+ var a=deviceNotifs();if(!a.length)return;
+ MERGING=true;
+ u.notifs=(u.notifs||[]).concat(a).sort(function(x,y){return y.t-x.t}).slice(0,80);
+ deviceClear();setUserRaw(u);MERGING=false;
+}
+
+function notify(u,title,body,kind){
+ if(!u){deviceNotify(title,body,kind);return}
+ u.notifs=u.notifs||[];
+ u.notifs.unshift({t:Date.now(),title:title,body:body,kind:kind||'info',read:false});
+ if(u.notifs.length>80)u.notifs.length=80;
+ setUserRaw(u);
+ var cur=getUser();
+ if(cur&&cur.email===u.email){refreshNav();renderNotifs()}
+ try{if('Notification' in window&&Notification.permission==='granted'&&document.hidden)new Notification(title,{body:body})}catch(e){}
+}
+function unreadCount(u){return (u&&u.notifs)?u.notifs.filter(function(n){return !n.read}).length:0}
+function askNotifPerm(){try{if('Notification' in window&&Notification.permission==='default')Notification.requestPermission()}catch(e){}}
+function renderNotifs(){
+ var list=document.getElementById('notifList');if(!list)return;
+ var u=getUser(),arr=u?u.notifs:deviceNotifs();
+ if(!arr.length){list.innerHTML='<p class="muted" style="padding:18px">Nothing here yet.</p>';return}
+ var icons={money:'⬇',warn:'⚠',bad:'⛔',ref:'🎁',info:'•'};
+ list.innerHTML=arr.map(function(n){
+  var ico=icons[n.kind]||'•';
+  return '<div class="notif-item'+(n.read?'':' unread')+'"><div class="notif-ico '+(n.kind||'')+'">'+ico+'</div><div class="notif-body"><b>'+esc(n.title)+'</b><span>'+esc(n.body)+'</span><span class="notif-time">'+new Date(n.t).toLocaleString()+'</span></div></div>';
+ }).join('');
+}
+function toggleNotifs(e){
+ if(e)e.stopPropagation();
+ var p=document.getElementById('notifPanel');
+ if(p.classList.contains('show')){closeNotifs();return}
+ p.classList.add('show');renderNotifs();
+ var u=getUser();
+ if(u&&unreadCount(u)>0){u.notifs.forEach(function(n){n.read=true});setUserRaw(u)}
+ else if(!u)deviceMarkRead();
+ updateBadge();
+}
+function closeNotifs(){document.getElementById('notifPanel').classList.remove('show')}
+function clearNotifs(){
+ var u=getUser();
+ if(!u){deviceClear();renderNotifs();updateBadge();return}
+ u.notifs=[];setUserRaw(u);renderNotifs();updateBadge();
+}
+function updateBadge(){
+ var b=document.getElementById('bellBadge');if(!b)return;
+ var u=getUser(),n=u?unreadCount(u):devUnread();
+ b.textContent=n>99?'99+':n;
+ b.classList.toggle('show',n>0);
+}
+document.addEventListener('click',function(e){
+ var p=document.getElementById('notifPanel'),w=document.getElementById('bellWrap');
+ if(p&&p.classList.contains('show')&&!p.contains(e.target)&&(!w||!w.contains(e.target)))closeNotifs();
+});
+
+var PENDING_KEY='gx_pending';
+function getPending(){
+ try{
+  var p=JSON.parse(localStorage.getItem(PENDING_KEY)||'null');
+  if(!p)return null;
+  if(Date.now()>Number(p.exp||0)+15*60*1000){localStorage.removeItem(PENDING_KEY);return null}
+  return p;
+ }catch(e){return null}
+}
+function setPending(p){try{localStorage.setItem(PENDING_KEY,JSON.stringify(p))}catch(e){}}
+function clearPending(){try{localStorage.removeItem(PENDING_KEY)}catch(e){}}
+
+/* ---------- EMAIL VERIFICATION (серверные коды) ---------- */
+var CODE_ERRORS={
+ bad_email:'Enter a valid email address.',
+ bad_code_format:'The code is 6 digits.',
+ cooldown:'A code was just sent — wait before requesting another.',
+ rate:'Too many requests. Try again later.',
+ wrong:'Wrong code.',
+ expired:'The code has expired — request a new one.',
+ attempts:'Too many attempts — request a new code.',
+ missing:'Request a code first.',
+ no_account:'No account with this email.',
+ already_registered:'This email is already registered — log in.',
+ server:'Could not send the email. Try again in a minute.',
+ network:'Network error — check your connection.'
+};
+var sendingCode=false,checkingCode=false;
+function maskEmail(e){var p=String(e).split('@');if(p.length<2)return e;var a=p[0];return a.slice(0,2)+'•'.repeat(Math.max(1,a.length-2))+'@'+p[1]}
+function setVHint(text){var el=document.getElementById('vHint');if(el)el.textContent=text}
+function verifyEmail(){if(verifyMode==='register'){var p=getPending();return p?p.email:''}var u=getUser();return u?u.email:''}
+function apiPost(url,body){
+ var ctl=new AbortController(),timer=setTimeout(function(){ctl.abort()},15000);
+ return fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:ctl.signal})
+  .then(function(r){return r.json().catch(function(){return{}}).then(function(d){return{ok:r.ok&&d.ok===true,status:r.status,data:d}})})
+  .catch(function(){return{ok:false,status:0,data:{error:'network'}}})
+  .finally(function(){clearTimeout(timer)});
+}
+function openVerifyModal(email,title,desc){
+ document.getElementById('vTitle').textContent=title;
+ document.getElementById('vDesc').textContent=desc+' '+maskEmail(email)+'.';
+ document.getElementById('vCode').value='';
+ setVHint('Sending…');
+ var b=document.getElementById('vResend');
+ if(b){clearInterval(window.resendTimer);b.disabled=true;b.textContent='Resend code'}
+ document.getElementById('vmodal').classList.add('show');
+ setTimeout(function(){document.getElementById('vCode').focus()},80);
+}
+function cooldownResend(sec){
+ var b=document.getElementById('vResend');if(!b)return;
+ sec=Math.max(1,Math.round(Number(sec)||60));
+ clearInterval(window.resendTimer);
+ b.disabled=true;b.textContent='Resend code ('+sec+')';
+ window.resendTimer=setInterval(function(){
+  sec--;
+  if(sec<=0){clearInterval(window.resendTimer);b.disabled=false;b.textContent='Resend code';return}
+  b.textContent='Resend code ('+sec+')';
+ },1000);
+}
+function sendWithFeedback(email,mode){
+ if(sendingCode)return Promise.resolve(false);
+ sendingCode=true;
+ setVHint('Sending…');
+ return apiPost('/api/auth/send-code',{email:email,mode:mode}).then(function(r){
+  sendingCode=false;
+  if(r.ok){setVHint('Code sent to '+maskEmail(email)+'. Valid for 10 minutes.');cooldownResend(r.data.retryAfter||60);return true}
+  if(r.data.retryAfter)cooldownResend(r.data.retryAfter);
+  setVHint(CODE_ERRORS[r.data.error]||CODE_ERRORS.server);
+  return false;
+ });
+}
+function beginRegisterVerify(){
+ var p=getPending();
+ if(!p){toast('Start the sign-up again.');openModal('register');return}
+ verifyMode='register';
+ openVerifyModal(p.email,'Confirm your email','Sign-up: code sent to');
+ sendWithFeedback(p.email,'register');
+}
+function openPendingVerify(){
+ var p=getPending();if(!p)return;
+ verifyMode='register';
+ openVerifyModal(p.email,'Confirm your email','Enter the code sent to');
+ setVHint('The code is valid for 10 minutes.');
+ cooldownResend(60);
+}
+function startVerify(){
+ var u=getUser();
+ if(!u){openModal('register');return}
+ if(u.verified){toast('Email already confirmed.');return}
+ verifyMode='account';
+ openVerifyModal(u.email,'Confirm your email','Code sent to');
+ sendWithFeedback(u.email,'account');
+}
+function resendVerify(){
+ var b=document.getElementById('vResend');
+ if(b&&b.disabled)return;
+ var email=verifyEmail();
+ if(!email){toast('Start again.');return}
+ sendWithFeedback(email,verifyMode);
+}
+function submitVerify(){
+ if(checkingCode)return;
+ var email=verifyEmail();
+ if(!email){toast('Sign-up session expired — start again.');return}
+ var code=document.getElementById('vCode').value.trim();
+ if(!/^\d{6}$/.test(code)){toast(CODE_ERRORS.bad_code_format);return}
+ checkingCode=true;
+ var btn=document.getElementById('vSubmit');
+ if(btn)btn.disabled=true;
+ setVHint('Checking…');
+ apiPost('/api/auth/verify-code',{email:email,code:code}).then(function(r){
+  checkingCode=false;
+  if(btn)btn.disabled=false;
+  if(!r.ok){
+   var msg=CODE_ERRORS[r.data.error]||CODE_ERRORS.server;
+   if(typeof r.data.left==='number'&&r.data.left>0)msg+=' Attempts left: '+r.data.left;
+   setVHint(msg);toast(msg);
+   return;
+  }
+  if(verifyMode==='register'){
+   var p=getPending();
+   if(!p){toast('Sign-up session expired — start again.');openModal('register');return}
+   finishRegister(p);
+   return;
+  }
+  var u=getUser();if(!u)return;
+  u.verified=true;
+  delete u.verifyCode;delete u.verifyExp;delete u.verifyTries;
+  setUserRaw(u);
+  notify(u,'Email confirmed','Your account is fully active and withdrawals are unlocked.','info');
+  closeVerify();refreshNav();
+  toast('Email confirmed.');
+  if(currentPage)renderPage();
+ });
+}
+function finishRegister(p){
+ var d=db();d.users=d.users||{};
+ if(d.users[p.email]){clearPending();closeVerify();toast('This email is already registered — please log in.');openModal('login');return}
+ migrateGuestData(p.email);
+ var u=newUser(p.name,p.email,p.pass);
+ u.verified=true;
+ var owner=findByRef(p.ref);
+ if(owner&&owner.email!==p.email)u.refBy=p.ref;
+ if(window.Sync&&Sync.setMe)Sync.setMe(p.email);
+ setUser(u);
+ clearPending();closeVerify();refreshNav();goHome();askNotifPerm();
+ notify(u,'Welcome to GexaBit','Account created and email confirmed. Top up your balance and start trading.','info');
+ toast('Account created. Welcome, '+(p.name||'').split(' ')[0]+'!');
+ if(u.refBy)confirmReferral(u);
+}
+function closeVerify(){document.getElementById('vmodal').classList.remove('show')}
+document.getElementById('vmodal').addEventListener('click',function(e){if(e.target.id==='vmodal')closeVerify()});
+document.getElementById('vCode').addEventListener('keydown',function(e){if(e.key==='Enter')submitVerify()});
+document.getElementById('vCode').addEventListener('input',function(){this.value=this.value.replace(/\D/g,'').slice(0,6)});
+
+function findByRef(code){
+ if(!code)return null;
+ var d=db(),us=d.users||{};
+ for(var em in us)if(us[em].refCode===code)return us[em];
+ return null;
+}
+function confirmReferral(u){
+ var ref=findByRef(u.refBy);
+ if(!ref||ref.email===u.email)return;
+ ref.refCount=(ref.refCount||0)+1;
+ record(ref,'Referral signed up: '+u.email);
+ notify(ref,'Referral activated','User '+maskEmail(u.email)+' signed up. You earn '+refPct()+'% of their fees.','ref');
+ setUserRaw(ref);
+}
+function migrateGuestData(email){
+ var g=localStorage.getItem('gx_guest'),d=db();
+ d.chats=d.chats||{};
+ var gc=g&&d.chats[g];
+ if(gc){
+  var uc=d.chats[email]||{thread:[],unreadUser:0,unreadAdmin:0,last:0};
+  uc.thread=(gc.thread||[]).concat(uc.thread||[]).sort(function(a,b){return a.t-b.t}).slice(-300);
+  uc.last=Math.max(uc.last||0,gc.last||0);
+  uc.unreadAdmin=(uc.unreadAdmin||0)+(gc.unreadAdmin||0);
+  uc.unreadUser=0;
+  d.chats[email]=uc;delete d.chats[g];saveDb();
+ }
+ var ge=localStorage.getItem('gx_guest_email');
+ if(ge&&ge!==email)localStorage.removeItem('gx_guest_email');
+}
+function payRefCommission(u,feeUsd){
+ if(!u.refBy||!feeUsd||feeUsd<=0)return;
+ var ref=findByRef(u.refBy);
+ if(!ref||ref.email===u.email)return;
+ var pct=refPct();if(pct<=0)return;
+ var bonus=feeUsd*pct/100;
+ ref.bal=ref.bal||{};
+ ref.bal.USDT=(ref.bal.USDT||0)+bonus;
+ ref.refEarned=(ref.refEarned||0)+bonus;
+ record(ref,'Referral commission: +'+fmt(bonus)+' USDT (from fees of '+u.email+')');
+ notify(ref,'Referral commission','+'+fmt(bonus)+' USDT from fees of '+maskEmail(u.email),'money');
+ setUserRaw(ref);
+ if(ref.email===(db().user))refreshNav();
+}
+function chargeFee(u,feeUsd,label){
+ if(!feeUsd||feeUsd<=0)return;
+ u.feesPaid=(u.feesPaid||0)+feeUsd;
+ payRefCommission(u,feeUsd);
+ record(u,'Fee ('+label+'): '+fmt(feeUsd)+' USDT');
+}
+function refLink(u){return location.origin+location.pathname+'?ref='+u.refCode}
+function refPageHtml(u){
+ var refs=[],d=db();
+ for(var em in (d.users||{}))if(d.users[em].refBy===u.refCode)refs.push(d.users[em]);
+ var rows=refs.length?refs.map(function(x){
+  return '<div class="hist-item"><span>'+maskEmail(x.email)+'<br><span class="muted" style="font-size:11px">'+(x.verified?'<span class="green">active</span>':'awaiting confirmation')+'</span></span><span class="st '+(x.verified?'done':'proc')+'">'+(x.verified?'ACTIVE':'PENDING')+'</span></div>';
+ }).join(''):'<p class="muted">Nobody invited yet.</p>';
+ return '<div class="pagegrid"><div class="panel"><div class="panel-title">Your link</div>'
+ +'<p class="muted" style="font-size:13px;margin-top:0">Send the link to a friend. You earn <b class="green">'+refPct()+'%</b> of the fees they pay: 1% on swaps and network fees on withdrawal. Rewards are credited in USDT to your balance.</p>'
+ +'<div class="refbox"><input readonly id="refLink" value="'+esc(refLink(u))+'"><button class="secondary" style="border:0" onclick="copyAddr(document.getElementById(\'refLink\').value)">Copy</button></div>'
+ +'<div class="refstats"><div class="refstat"><b>'+u.refCount+'</b><small>invited</small></div><div class="refstat"><b>'+fmt(u.refEarned)+'</b><small>USDT earned</small></div><div class="refstat"><b>'+refPct()+'%</b><small>rate</small></div></div>'
+ +'<p class="muted" style="font-size:12px;margin-bottom:0">Your code: <b style="color:#a4f4a4">'+esc(u.refCode)+'</b> · Total fees paid: '+fmt(u.feesPaid)+' USDT</p>'
+ +'</div><div class="panel"><div class="panel-title">Invited users</div>'+rows+'</div></div>';
+}
+function cardWaitlist(){
+ var u=getUser();
+ if(!u){toast('Log in to join the waitlist.');openModal('register');return}
+ if(u.cardWait){toast('You are already on the list.');return}
+ u.cardWait=true;setUser(u);
+ record(u,'Joined the GexaBit Card waitlist');
+ notify(u,'Waitlist joined','We will email you the moment the GexaBit Card opens.','info');
+ toast('You are on the list — we will email you at launch.');
+ renderPage();
+}
+
+function renderHero(){
+ var u=getUser(),g=document.getElementById('heroGuest'),m=document.getElementById('heroMember');
+ if(!g||!m)return;
+ if(u){
+  g.style.display='none';m.style.display='block';
+  var n=document.getElementById('heroName');if(n)n.textContent=(u.name||'friend').split(' ')[0];
+  var hasDeposited=!!(u.deposits&&u.deposits.length);
+  var sub=document.getElementById('heroSub'),depBtn=document.getElementById('heroDepBtn');
+  if(sub)sub.style.display=hasDeposited?'none':'block';
+  if(depBtn){depBtn.classList.toggle('btn-primary-hero',!hasDeposited);depBtn.classList.toggle('btn-ghost-hero',hasDeposited)}
+ }else{g.style.display='block';m.style.display='none'}
+}
+function refreshNav(){
+ var u=getUser(),al=document.getElementById('authlinks'),bar=document.getElementById('verifybar');
+ if(!al)return;
+ if(u){
+  mergeDeviceNotifs(u);
+  var usdt=(u.bal&&Number(u.bal.USDT))||0;
+  al.innerHTML='<span class="navbal">'+(usdt>0?('≈ '+fmt(usdt)+' USDT'):'')+'</span>'
+   +'<span class="bellwrap" id="bellWrap"><button class="bell" onclick="toggleNotifs(event)" aria-label="Notifications">🔔<span class="bellbadge" id="bellBadge"></span></button></span>'
+   +'<button class="login" onclick="openPage(\'wallet\')">'+esc((u.name||'Account').split(' ')[0])+'</button>'
+   +'<button class="signup" onclick="logout()">Log out</button>';
+  if(bar)bar.classList.toggle('show',!u.verified);
+ }else{
+  al.innerHTML='<span class="bellwrap" id="bellWrap"><button class="bell" onclick="toggleNotifs(event)" aria-label="Notifications">🔔<span class="bellbadge" id="bellBadge"></span></button></span>'
+   +'<button class="login" onclick="openModal(\'login\')">Log In</button><button class="signup" onclick="openModal(\'register\')">Sign up</button>';
+  if(bar)bar.classList.remove('show');
+ }
+ updateBadge();supBadge();renderHero();
+}
+function logout(){
+ closeNotifs();closeAml();
+ try{
+  if(window.Sync&&Sync.logout)Sync.logout();
+  else if(window.Sync)Sync.setMe(null);
+ }catch(e){try{if(window.Sync)Sync.setMe(null)}catch(e2){}}
+ refreshNav();goHome();toast('You are logged out.');
+}
+function openModal(mode){
+ if(mode==='register'&&getPending()){openPendingVerify();return}
+ modalMode=mode;
+ document.getElementById('mName').value='';document.getElementById('mEmail').value='';document.getElementById('mPass').value='';
+ var t=document.getElementById('modalTitle'),d=document.getElementById('modalDesc'),f=document.getElementById('mName'),rn=document.getElementById('mRefNote');
+ t.textContent=(mode==='register')?'Create your GexaBit account':'Log in to GexaBit';
+ d.textContent=(mode==='register')?'Sign-up: a code is sent to your email and the account is created once you enter it.':'Welcome back! Enter your credentials.';
+ f.style.display=(mode==='register')?'block':'none';
+ var ref=findByRef(pendingRef);
+ rn.style.display=(mode==='register'&&ref)?'block':'none';
+ if(ref)rn.textContent='🎁 Invitation from '+maskEmail(ref.email)+' — the referrer earns '+refPct()+'% of your fees.';
+ document.getElementById('modalBtn').textContent=(mode==='register')?'Get code':'Log In';
+ document.getElementById('modalNote').textContent=(mode==='register')?'By creating an account you agree to the GexaBit Terms of Use.':'Don\'t have an account? Close this and press Sign up.';
+ document.getElementById('modal').classList.add('show');
+ setTimeout(function(){document.getElementById(mode==='register'?'mName':'mEmail').focus()},60);
+}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function validEmail(e){return /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(e)}
+function submitModal(){
+ var btn=document.getElementById('modalBtn');
+ if(!window.db||!window.Sync){toast('Backend is not loaded — check /sync.js.');return}
+ var d=db(),em=document.getElementById('mEmail').value.trim().toLowerCase(),ps=document.getElementById('mPass').value;
+ if(!em||!ps){toast('Please fill in email and password.');return}
+ if(!validEmail(em)){toast('Enter a valid email address.');return}
+ if(modalMode==='register'){
+  var nm=document.getElementById('mName').value.trim();
+  if(!nm){toast('Please enter your name.');return}
+  if(ps.length<8){toast('Password must be at least 8 characters.');return}
+  d.users=d.users||{};
+  if(d.users[em]){toast('This email is already registered — please Log In.');return}
+  var ref=(pendingRef&&findByRef(pendingRef))?pendingRef:'';
+  setPending({name:nm,email:em,pass:ps,ref:ref,exp:Date.now()});
+  closeModal();
+  beginRegisterVerify();
+  return;
+ }
+ btn.disabled=true;
+ try{
+  Sync.login(em,ps).then(function(u){
+   btn.disabled=false;
+   closeModal();
+   if(u&&u.email)Sync.setMe(u.email);else Sync.setMe(em);
+   migrateGuestData((u&&u.email)||em);
+   refreshNav();askNotifPerm();
+   toast('Welcome back, '+((u&&u.name)||'').split(' ')[0]+'!');
+   openPage('wallet');
+  }).catch(function(e){
+   btn.disabled=false;
+   toast((e&&e.message)||'Invalid email or password.');
+  });
+ }catch(e){
+  btn.disabled=false;
+  toast('Login failed: '+((e&&e.message)||e));
+ }
+}
+document.getElementById('modal').addEventListener('click',function(e){if(e.target.id==='modal')closeModal()});
+document.getElementById('modal').addEventListener('keydown',function(e){if(e.key==='Enter')submitModal()});
+document.getElementById('joinForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ if(getUser()){openPage('deposit');return}
+ if(getPending()){openPendingVerify();return}
+ openModal('register');
+ document.getElementById('mEmail').value=document.getElementById('joinEmail').value;
+});
+document.getElementById('burger').onclick=function(){document.getElementById('mainnav').classList.toggle('show')};
+document.getElementById('toolsBtn').onclick=function(e){e.stopPropagation();document.getElementById('toolsMenu').classList.toggle('show')};
+document.addEventListener('click',function(e){
+ var menu=document.getElementById('toolsMenu'),btn=document.getElementById('toolsBtn');
+ if(menu&&menu.classList.contains('show')&&!menu.contains(e.target)&&e.target!==btn)menu.classList.remove('show');
+});
+document.addEventListener('keydown',function(e){
+ if(e.key==='Escape'){closeModal();closeVerify();closeNotifs();closeAml();document.getElementById('supportPanel').classList.remove('show')}
+ if(e.ctrlKey&&e.altKey&&(e.key==='a'||e.key==='A')){e.preventDefault();admOpen()}
+});
+document.getElementById('amlModal').addEventListener('click',function(e){if(e.target.id==='amlModal')closeAml()});
+function guard(){var u=getUser();if(!u){openModal('register');return null}return u}
+function guardTrade(){var u=guard();if(!u)return null;if(u.frozen){toast('Verification required — trading is on hold.');openPage('withdraw');return null}return u}
+function trStop(){clearInterval(TR.t1);clearInterval(TR.t2);TR.t1=TR.t2=0}
+function goHome(){trStop();document.getElementById('landing').classList.remove('hidden');document.getElementById('workspace').classList.remove('active');currentPage='';lcStop();renderHero();window.scrollTo({top:0,behavior:'smooth'})}
+function openPage(page){
+ document.getElementById('mainnav').classList.remove('show');
+ document.getElementById('toolsMenu').classList.remove('show');
+ closeNotifs();
+ document.getElementById('landing').classList.add('hidden');
+ document.getElementById('workspace').classList.add('active');
+ currentPage=page;lcStop();trStop();renderPage();maybeShowAml();window.scrollTo({top:0,behavior:'smooth'});
+}
+function openTools(tab){currentToolsTab=tab;openPage('tools')}
+function copyAddr(txt){try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){toast('Copied.')},function(){fallbackCopy(txt)});return}}catch(e){}fallbackCopy(txt)}
+function fallbackCopy(txt){var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast('Copied.')}catch(e){toast('Copy it manually.')}document.body.removeChild(ta)}
+
+function sha256Bytes(bytes){
+ var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+ function rr(x,n){return (x>>>n)|(x<<(32-n))}
+ var len=bytes.length,bitLen=len*8,rem=len+9,k=(64-(rem%64))%64,total=rem+k,m=new Uint8Array(total);
+ m.set(bytes);m[len]=0x80;
+ var hi=Math.floor(bitLen/0x100000000),lo=bitLen>>>0;
+ m[total-8]=(hi>>>24)&0xff;m[total-7]=(hi>>>16)&0xff;m[total-6]=(hi>>>8)&0xff;m[total-5]=hi&0xff;
+ m[total-4]=(lo>>>24)&0xff;m[total-3]=(lo>>>16)&0xff;m[total-2]=(lo>>>8)&0xff;m[total-1]=lo&0xff;
+ var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19],w=new Array(64);
+ for(var off=0;off<total;off+=64){
+  for(var t=0;t<16;t++)w[t]=(m[off+t*4]<<24)|(m[off+t*4+1]<<16)|(m[off+t*4+2]<<8)|m[off+t*4+3];
+  for(var t2=16;t2<64;t2++){var s0=rr(w[t2-15],7)^rr(w[t2-15],18)^(w[t2-15]>>>3);var s1=rr(w[t2-2],17)^rr(w[t2-2],19)^(w[t2-2]>>>10);w[t2]=(w[t2-16]+s0+w[t2-7]+s1)|0}
+  var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+  for(var i=0;i<64;i++){var S1=rr(e,6)^rr(e,11)^rr(e,25),ch=(e&f)^((~e)&g),t1=(h+S1+ch+K[i]+w[i])|0,S0=rr(a,2)^rr(a,13)^rr(a,22),mj=(a&b)^(a&c)^(b&c),t3=(S0+mj)|0;h=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t3)|0}
+  H[0]=(H[0]+a)|0;H[1]=(H[1]+b)|0;H[2]=(H[2]+c)|0;H[3]=(H[3]+d)|0;H[4]=(H[4]+e)|0;H[5]=(H[5]+f)|0;H[6]=(H[6]+g)|0;H[7]=(H[7]+h)|0;
+ }
+ var out=[];for(var q=0;q<8;q++){out.push((H[q]>>>24)&0xff);out.push((H[q]>>>16)&0xff);out.push((H[q]>>>8)&0xff);out.push(H[q]&0xff)}
+ return out;
+}
+function doubleSha256(b){return sha256Bytes(sha256Bytes(b))}
+function b58decode(s){var A='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz',n=0n;for(var i=0;i<s.length;i++){var idx=A.indexOf(s[i]);if(idx<0)return null;n=n*58n+BigInt(idx)}var lead=0;for(var k=0;k<s.length&&s[k]==='1';k++)lead++;var hex=n.toString(16);if(hex==='0')hex='';if(hex.length%2)hex='0'+hex;var bytes=[];for(var j=0;j<hex.length;j+=2)bytes.push(parseInt(hex.substr(j,2),16));for(var m=0;m<lead;m++)bytes.unshift(0);if(bytes.length===0)bytes=[0];return bytes}
+function base58CheckPayload(a){var bytes=b58decode(a);if(!bytes||bytes.length<5)return null;var p=bytes.slice(0,-4),cs=bytes.slice(-4),h=doubleSha256(p);for(var i=0;i<4;i++)if(h[i]!==cs[i])return null;return p}
+var B32C='qpzry9x8gf2tvdw0s3jn54khce6mua7l',B32G=[0x3b6a57b2,0x26508e6d,0x1ea119fa,0x3d4233dd,0x2a1462b3];
+function b32poly(v){var c=1;for(var p=0;p<v.length;p++){var t=c>>25;c=((c&0x1ffffff)<<5)^v[p];for(var i=0;i<5;i++)if((t>>i)&1)c^=B32G[i]}return c}
+function b32hrp(h){var r=[];for(var i=0;i<h.length;i++)r.push(h.charCodeAt(i)>>5);r.push(0);for(var j=0;j<h.length;j++)r.push(h.charCodeAt(j)&31);return r}
+function validateBech32(addr,allowed){addr=addr.toLowerCase();var pos=addr.lastIndexOf('1');if(pos<1||pos+7>addr.length)return false;var hrp=addr.slice(0,pos);if(allowed.indexOf(hrp)<0)return false;var data=[];for(var i=pos+1;i<addr.length;i++){var idx=B32C.indexOf(addr[i]);if(idx<0)return false;data.push(idx)}return b32poly(b32hrp(hrp).concat(data))===1}
+function validateBtc(a){a=(a||'').trim();if(!a)return'Enter a BTC address.';if(/^bc1[a-zA-Z0-9]{25,87}$/.test(a))return validateBech32(a,['bc','tb'])?null:'This address does not exist (invalid bech32 checksum).';if(/^[13][1-9A-HJ-NP-Za-km-z]{24,34}$/.test(a)){var p=base58CheckPayload(a);if(!p)return'This address does not exist (Base58Check checksum mismatch).';if(p[0]!==0x00&&p[0]!==0x05)return'Invalid BTC network prefix.';return null}return'Invalid BTC address format. It must start with 1, 3 or bc1.'}
+function validateTron(a){a=(a||'').trim();if(!a)return'Enter a TRC20 address.';if(!/^T[1-9A-HJ-NP-Za-km-z]{33}$/.test(a))return'Invalid TRC20 address format.';var p=base58CheckPayload(a);if(!p)return'This address does not exist (checksum mismatch).';if(p[0]!==0x41)return'Invalid TRC20 network prefix.';return null}
+function validateEth(a){a=(a||'').trim();if(!a)return'Enter an ETH address.';if(!/^0x[0-9a-fA-F]{40}$/.test(a))return'Invalid ETH address format.';if(/^0x0{40}$/i.test(a))return'Zero address — cannot send.';return null}
+function validateSol(a){a=(a||'').trim();if(!a)return'Enter a SOL address.';if(!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(a))return'Invalid SOL address format.';var b=b58decode(a);if(!b||b.length!==32)return'This address does not exist (a Solana address must be 32 bytes).';return null}
+function validateLtc(a){a=(a||'').trim();if(!a)return'Enter an LTC address.';if(/^ltc1[a-zA-Z0-9]{25,87}$/i.test(a))return validateBech32(a,['ltc'])?null:'This address does not exist (invalid bech32 checksum).';if(/^[LM3][1-9A-HJ-NP-Za-km-z]{25,34}$/.test(a)){var p=base58CheckPayload(a);if(!p)return'This address does not exist (checksum mismatch).';if(p[0]!==0x30&&p[0]!==0x32&&p[0]!==0x05)return'Invalid LTC network prefix.';return null}return'Invalid LTC address format. It must start with L, M, 3 or ltc1.'}
+function validateAddress(coin,a){if(coin==='USDT | TRC20')return validateTron(a);if(coin==='USDT | ERC20'||coin==='ETH')return validateEth(a);if(coin==='BTC')return validateBtc(a);if(coin==='SOL')return validateSol(a);if(coin==='LTC')return validateLtc(a);return'Unknown network type.'}
+function wdCheckAddr(el){var c=document.getElementById('wdCoin').value,a=el.value.trim();if(!a){el.style.borderColor='';return}var err=validateAddress(c,a);el.style.borderColor=err?'#f6465d':'#3f6d4d'}
+
+
+var CG_IDS={bitcoin:'BTC',ethereum:'ETH',binancecoin:'BNB',solana:'SOL',ripple:'XRP',dogecoin:'DOGE',cardano:'ADA',litecoin:'LTC','shiba-inu':'SHIB','bitcoin-cash':'BCH','ethereum-classic':'ETC',zcash:'ZEC',dash:'DASH','the-open-network':'GRAM'};
+async function fetchTickers(){
+ if(fetching)return;fetching=true;
+ var ids=Object.keys(CG_IDS).join(',');
+ try{
+  var r=await fetch('https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids='+ids+'&price_change_percentage=7d');
+  if(!r.ok)throw new Error('gecko');
+  var d=await r.json();if(!Array.isArray(d)||!d.length)throw new Error('gecko empty');
+  for(var i=0;i<d.length;i++){var x=d[i],sym=CG_IDS[x.id];if(!sym)continue;tickers[sym+'USDT']=applyMarkup(sym,{symbol:sym+'USDT',lastPrice:x.current_price,priceChangePercent:x.price_change_percentage_24h,highPrice:x.high_24h,lowPrice:x.low_24h,volume:x.total_volume});marketExtras[sym]={change7:x.price_change_percentage_7d_in_currency,marketCap:x.market_cap*pairFactor(sym+'USDT')}}
+  marketRows();lcMaybeReseed();if(currentPage)updatePagePrice();fetching=false;return;
+ }catch(e){}
+ try{
+  var q=symbols.map(function(s){return '"'+s[2]+'"'}).join(',');
+  var r2=await fetch('https://api.binance.com/api/v3/ticker/24hr?symbols='+encodeURIComponent('['+q+']'));
+  if(r2.status===400){
+   q=BASE_PAIRS.map(function(s){return '"'+s+'"'}).join(',');
+   r2=await fetch('https://api.binance.com/api/v3/ticker/24hr?symbols='+encodeURIComponent('['+q+']'));
+  }
+  if(!r2.ok)throw new Error('binance');
+  var d2=await r2.json();
+  for(var j=0;j<d2.length;j++){var tb={};for(var f in d2[j])tb[f]=d2[j][f];applyMarkup(d2[j].symbol,tb);tickers[d2[j].symbol]=tb}
+  try{var r3=await fetch('https://api.binance.com/api/v3/ticker?symbols='+encodeURIComponent('['+q+']')+'&windowSize=7d');if(r3.ok){var d3=await r3.json();for(var k=0;k<d3.length;k++){var sym3=d3[k].symbol.slice(0,-4),ex=marketExtras[sym3]||{};ex.change7=Number(d3[k].priceChangePercent);marketExtras[sym3]=ex}}}catch(e3){}
+  marketRows();lcMaybeReseed();if(currentPage)updatePagePrice();
+ }catch(e2){var m=document.getElementById('marketRows');if(m&&!Object.keys(tickers).length)m.innerHTML='<tr><td colspan="6" class="muted">Live feed temporarily unavailable — retrying…</td></tr>'}
+ fetching=false;
+}
+function marketRows(){
+ var rows='';
+ for(var i=0;i<symbols.length;i++){
+  var s=symbols[i],t=tickers[s[2]]||{},p=Number(t.lastPrice)||0,chg=Number(t.priceChangePercent)||0,high=Number(t.highPrice)||0,low=Number(t.lowPrice)||0,ex=marketExtras[s[0]]||{};
+  var pc=p?fmtP(p):'—';
+  if(p&&prevPrices[s[2]]!==undefined&&Math.abs(prevPrices[s[2]]-p)>1e-12)pc='<span class="'+(p>prevPrices[s[2]]?'flash-up':'flash-dn')+'">'+pc+'</span>';
+  prevPrices[s[2]]=p;
+  var c7=ex.change7;
+  rows+='<tr><td><div class="coinname"><span class="coinicon">'+s[3]+'</span><span>'+s[0]+' <small>'+s[1]+'</small></span></div></td><td>'+pc+'</td><td>'+(high?fmtP(low)+' – '+fmtP(high):'—')+'</td><td class="'+(chg>=0?'green':'red')+'">'+(p?((chg>=0?'+':'')+fmt(chg,2)+'%'):'—')+'</td><td class="'+((c7||0)>=0?'green':'red')+'">'+(c7==null?'—':((c7>=0?'+':'')+fmt(c7,2)+'%'))+'</td><td class="muted">'+(ex.marketCap?usd(ex.marketCap):'—')+'</td></tr>';
+ }
+ var m=document.getElementById('marketRows');if(m)m.innerHTML=rows;
+}
+
+function setTradingViewChart(){lcStop();initLiveChart()}
+function updatePagePrice(){
+ var tk=tickers[currentPair]||{},p=Number(tk.lastPrice),ch=Number(tk.priceChangePercent);
+ if(LC.running&&LC.last)p=LC.last.close*pairFactor(currentPair)*shiftF(currentPair);
+ var el=document.getElementById('livePrice');if(el&&p)el.textContent=fmtP(p);
+ var ce=document.getElementById('liveChange');if(ce&&isFinite(ch)&&ch!==0){ce.textContent=(ch>=0?'+':'')+fmt(ch,2)+'%';ce.className=ch>=0?'green':'red'}
+ var high=document.getElementById('high24'),low=document.getElementById('low24'),vol=document.getElementById('vol24');
+ if(high)high.textContent=tk.highPrice?fmtP(+tk.highPrice):'—';
+ if(low)low.textContent=tk.lowPrice?fmtP(+tk.lowPrice):'—';
+ if(vol)vol.textContent=tk.volume?fmt(+tk.volume,0)+' USD':'—';
+ lcRepaint();refreshShiftTag();
+ refreshEst();
+ checkOrders();
+}
+function refreshEst(){
+ var pr=Number((tickers[currentPair]||{}).lastPrice)||0;
+ if(ordType==='limit'){var lp=Number((document.getElementById('ordPrice')||{}).value);if(lp>0)pr=lp}
+ var inp=document.getElementById('tradeAmount');
+ var a=Number(inp?inp.value:0)||0;
+ var est=document.getElementById('tradeEstimate');
+ if(est)est.textContent=(pr?fmtCoin(a/pr):'—')+' '+pairInfo()[0];
+}
+function setOrdType(v){
+ ordType=v==='limit'?'limit':'market';
+ var pf=document.getElementById('priceField');
+ if(pf)pf.style.display=ordType==='limit'?'':'none';
+ if(ordType==='limit'){
+  var pi=document.getElementById('ordPrice');
+  if(pi&&!pi.value)pi.value=Number((tickers[currentPair]||{}).lastPrice)||0;
+ }
+ refreshEst();
+}
+async function loadToolsData(){
+ var container=document.getElementById('toolsContent');
+ if(!container)return;
+ if(currentToolsTab==='screener'){
+  container.innerHTML='<div class="muted" style="padding:20px">Loading market data…</div>';
+  try{
+   var r=await fetch('https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=50&page=1&sparkline=false');
+   var d=await r.json();
+   if(!Array.isArray(d))throw new Error('bad');
+   var rows=d.map(function(c,i){
+    var ch=c.price_change_percentage_24h||0;
+    return '<tr><td class="muted">'+(i+1)+'</td><td><div class="screener-coin"><img src="'+c.image+'" alt=""><div>'+String(c.symbol).toUpperCase()+'<span>'+c.name+'</span></div></div></td><td>'+fmtP(c.current_price)+'</td><td class="'+(ch>=0?'green':'red')+'">'+(ch>=0?'+':'')+fmt(ch,2)+'%</td><td>'+fmtP(c.high_24h)+'</td><td>'+fmtP(c.low_24h)+'</td><td>$'+fmt((c.total_volume||0)/1e6,2)+'M</td><td>$'+fmt((c.market_cap||0)/1e9,2)+'B</td></tr>';
+   }).join('');
+   container.innerHTML='<div class="panel" style="padding:0;overflow:auto"><table class="screener-table"><thead><tr><th>#</th><th>Coin</th><th>Price</th><th>24h</th><th>24h high</th><th>24h low</th><th>24h volume</th><th>Market cap</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+   registerPairs(d);
+  }catch(e){container.innerHTML='<div class="panel" style="padding:40px;text-align:center">Error loading data.</div>'}
+ } else if(currentToolsTab==='cross-rates'||currentToolsTab==='heat-map'){
+  container.innerHTML='<div class="muted" style="padding:20px">Loading fiat rates…</div>';
+  try{
+   var r2=await fetch('https://open.er-api.com/v6/latest/USD');
+   var d2=await r2.json();
+   var rates=d2.rates;if(!rates)throw new Error('bad');
+   var fiat=['EUR','USD','JPY','GBP','CHF','AUD','CAD','NZD','CNY','TRY','SEK','NOK','DKK','ZAR','HKD'];
+   var flags={EUR:'🇪🇺',USD:'🇺🇸',JPY:'🇯🇵',GBP:'🇬🇧',CHF:'🇨🇭',AUD:'🇦🇺',CAD:'🇨🇦',NZD:'🇳🇿',CNY:'🇨🇳',TRY:'🇹🇷',SEK:'🇸🇪',NOK:'🇳🇴',DKK:'🇩🇰',ZAR:'🇿🇦',HKD:'🇭🇰'};
+   if(currentToolsTab==='cross-rates'){
+    var headerRow=fiat.map(function(f){return '<th>'+flags[f]+' '+f+'</th>'}).join('');
+    var bodyRows=fiat.map(function(base){
+     var cells=fiat.map(function(quote){
+      if(base===quote)return '<td class="diag"></td>';
+      var crossRate=rates[quote]/rates[base];
+      return '<td>'+crossRate.toFixed(crossRate>100?3:4)+'</td>';
+     }).join('');
+     return '<tr><td>'+flags[base]+' '+base+'</td>'+cells+'</tr>';
+    }).join('');
+    container.innerHTML='<div class="cross-rates-header">'+flags.USD+' 1 USD = '+rates['EUR'].toFixed(4)+' '+flags.EUR+' EUR</div><div class="panel" style="padding:0;overflow:auto"><table class="cross-rates-table"><thead><tr><th></th>'+headerRow+'</tr></thead><tbody>'+bodyRows+'</tbody></table></div>';
+   } else {
+    var headerRow2=fiat.map(function(f){return '<div class="heatmap-header-cell">'+flags[f]+' '+f+'</div>'}).join('');
+    var bodyRows2=fiat.map(function(base){
+     var cells=fiat.map(function(quote){
+      if(base===quote)return '<div class="heatmap-cell" style="background:var(--panel2)"></div>';
+      var change=(Math.random()*1.5-0.75);
+      var color=change>=0?'rgba(2,192,118,'+Math.min(Math.abs(change)/0.8,1).toFixed(2)+')':'rgba(246,70,93,'+Math.min(Math.abs(change)/0.8,1).toFixed(2)+')';
+      return '<div class="heatmap-cell" style="background:'+color+'">'+(change>=0?'+':'')+change.toFixed(2)+'%</div>';
+     }).join('');
+     return '<div class="heatmap-row"><div class="heatmap-row-header">'+flags[base]+' '+base+'</div>'+cells+'</div>';
+    }).join('');
+    container.innerHTML='<div class="panel" style="padding:10px;overflow:hidden"><div class="heatmap-wrapper"><div class="heatmap-content"><div class="heatmap-head"><div></div>'+headerRow2+'</div>'+bodyRows2+'</div></div></div>';
+   }
+  }catch(e){container.innerHTML='<div class="panel" style="padding:40px;text-align:center">Error loading fiat data.</div>'}
+ }
+}
+function registerPairs(list){
+ var changed=false;
+ list.forEach(function(c){
+  if(!c||!c.symbol||!c.id)return;
+  var sym=String(c.symbol).toUpperCase(),pair=sym+'USDT';
+  if(symbols.some(function(s){return s[2]===pair}))return;
+  symbols.push([sym,c.name||sym,pair,sym.slice(0,1)]);
+  extraPairs.push({id:c.id,sym:sym,name:c.name||sym});
+  CG_IDS[c.id]=sym;
+  tickers[pair]=applyMarkup(sym,{symbol:pair,lastPrice:c.current_price,priceChangePercent:c.price_change_percentage_24h,highPrice:c.high_24h,lowPrice:c.low_24h,volume:c.total_volume});
+  changed=true;
+ });
+ if(!changed)return;
+ try{localStorage.setItem('gx_pairs',JSON.stringify(extraPairs))}catch(e){}
+ refreshPairSelect();
+}
+function refreshPairSelect(){
+ var sel=document.getElementById('pairSelect');if(!sel)return;
+ sel.innerHTML=symbols.map(function(s){return '<option value="'+s[2]+'"'+(s[2]===currentPair?' selected':'')+'>'+s[0]+' / USDT</option>'}).join('');
+}
+
+function renderPage(){
+ var root=document.getElementById('pageContent'),title=document.getElementById('pageTitle'),badge=document.getElementById('workbadge'),u=getUser(),html='';
+ if(currentPage==='trade'||currentPage==='markets'){
+  title.textContent='BUY/SELL';badge.textContent='SPOT · MARKET & LIMIT';
+  var balTxt=(u&&u.bal)?fmt(u.bal.USDT||0):'—';
+  html='<div class="workgrid"><div class="panel"><div class="panel-title"><div class="pairbar"><select id="pairSelect">'+symbols.map(function(s){return '<option value="'+s[2]+'"'+(s[2]===currentPair?' selected':'')+'>'+s[0]+' / USDT</option>'}).join('')+'</select><span class="pricebig" id="livePrice">'+(tickers[currentPair]?fmtP(tickers[currentPair].lastPrice):'Loading…')+'</span><span id="liveChange" class="muted">—</span></div><span class="muted">Live chart</span></div><div class="charttools">'+[['5m','5m'],['15m','15m'],['1h','1h'],['4h','4h'],['1d','1D']].map(function(a){return '<button data-interval="'+a[0]+'" class="'+(interval===a[0]?'active':'')+'">'+a[1]+'</button>'}).join('')+'</div><div class="chart-wrap"><div id="liveChartBox" style="position:relative;width:100%;height:100%;border-radius:8px;overflow:hidden;background:#131722;cursor:crosshair"><div id="lcLegend" style="position:absolute;top:6px;left:8px;z-index:5;pointer-events:none;font:11px \'Trebuchet MS\',Verdana,sans-serif;line-height:1.6"></div></div></div><div class="chartmeta"><span>24h high: <b id="high24">—</b></span><span>24h low: <b id="low24">—</b></span><span>24h volume: <b id="vol24">—</b></span><span>Shift: <b id="shiftTag">—</b></span></div></div><div class="panel"><div class="panel-title">Place order</div><div class="two"><button class="secondary" id="buyTab" onclick="setSide(\'buy\')">Buy</button><button class="secondary" id="sellTab" onclick="setSide(\'sell\')">Sell</button></div><div class="field"><label>Order type</label><select id="ordType" onchange="setOrdType(this.value)"><option value="market"'+(ordType==='market'?' selected':'')+'>Market</option><option value="limit"'+(ordType==='limit'?' selected':'')+'>Limit</option></select></div><div class="field" id="priceField" style="display:none"><label>Limit price (USDT)</label><input id="ordPrice" type="number" step="any" oninput="refreshEst()"></div><div class="field"><label>Amount (USDT)</label><input type="number" id="tradeAmount" value="100" min="1" oninput="refreshEst()"><div class="quickrow"><button onclick="setAmtPct(25)">25%</button><button onclick="setAmtPct(50)">50%</button><button onclick="setAmtPct(100)">MAX</button></div></div><div class="muted" style="font-size:12px">Estimated quantity: <b id="tradeEstimate">—</b></div><div class="statrow"><div class="stat"><small>USDT balance</small><b id="statUSDT">'+balTxt+'</b></div><div class="stat"><small>Fee</small><b>0%</b></div><div class="stat"><small>Execution</small><b>Instant</b></div></div><button class="actionbtn buy" id="orderBtn" onclick="placeOrder()">Buy '+pairInfo()[0]+'</button><p class="muted" style="font-size:11px">'+(u?'':'<span class="red">You are not logged in — orders require an account. </span>')+'Market order fills instantly, limit order waits for your price.</p></div><div class="panel" style="grid-column:1/-1"><div class="panel-title">Open orders</div><div id="openOrders">'+openOrdersHtml()+'</div></div><div class="panel" style="grid-column:1/-1"><div class="panel-title">Order history</div><div id="tradeHistory">'+tradeHistoryHtml()+'</div></div></div><div class="trm-ticker" id="tickerStrip"></div>';
+  root.innerHTML=html;
+  document.getElementById('pairSelect').onchange=function(e){currentPair=e.target.value;renderPage()};
+  var btns=document.querySelectorAll('[data-interval]');
+  for(var i=0;i<btns.length;i++){btns[i].onclick=function(){interval=this.dataset.interval;renderPage()}}
+  setTradingViewChart();updatePagePrice();setSide(side);setOrdType(ordType);
+  tickerStrip();
+  TR.t2=setInterval(tickerStrip,4000);
+  TR.t1=setInterval(checkOrders,1500);
+ }
+ else if(currentPage==='tools'){
+  title.textContent='Tools';badge.textContent='REAL-TIME DATA';
+  html='<div class="tools-header">'
+   +'<div class="tools-tab '+(currentToolsTab==='screener'?'active':'')+'" onclick="currentToolsTab=\'screener\';renderPage()">Market Screener</div>'
+   +'<div class="tools-tab '+(currentToolsTab==='cross-rates'?'active':'')+'" onclick="currentToolsTab=\'cross-rates\';renderPage()">Cross Rates</div>'
+   +'<div class="tools-tab '+(currentToolsTab==='heat-map'?'active':'')+'" onclick="currentToolsTab=\'heat-map\';renderPage()">Currency Heat Map</div>'
+   +'</div><div id="toolsContent" style="padding:20px 0"></div>';
+  root.innerHTML=html;loadToolsData();
+ }
+ else if(currentPage==='card'){
+  title.textContent='GexaBit Card';badge.textContent='IN DEVELOPMENT · COMING SOON';
+  var onList=!!(u&&u.cardWait);
+  html='<div class="cardhero"><div class="ccard-wrap"><div class="ccard">'
+   +'<div class="ccard-shine"></div>'
+   +'<div class="ccard-top"><span class="ccard-brand"><i>G</i> GexaBit</span><span class="ccard-soon">COMING SOON</span></div>'
+   +'<div class="ccard-mid"><div class="ccard-chip"></div><div class="ccard-wave"><span></span><span></span><span></span></div></div>'
+   +'<div class="ccard-num">•••• •••• •••• 2026</div>'
+   +'<div class="ccard-bot"><span class="ccard-lbl">VALID THRU<b>∞</b></span><span class="ccard-visa">VISA</span></div>'
+   +'</div></div>'
+   +'<div class="card-copy"><span class="pill">In development</span>'
+   +'<h2>The GexaBit Card is on its way</h2>'
+   +'<p>A debit card that spends the balance in your GexaBit wallet. No top-up step, no conversion desk — the card pulls straight from your crypto and settles in fiat at the till.</p>'
+   +'<div class="progwrap"><div class="proghead"><span>Build progress</span><b>72%</b></div><div class="progbar"><i></i></div></div>'
+   +'<div class="cardsteps"><span class="done">Design</span><span class="on">Development</span><span>Beta</span><span>Launch</span></div>'
+   +'<button class="actionbtn buy" onclick="cardWaitlist()">'+(onList?'✓ You are on the waitlist':'Join the waitlist')+'</button>'
+   +'<p class="muted" style="font-size:11px;margin-top:9px">'+(onList?'We will email you at '+esc(u.email)+' the moment the card opens.':'The card is not issued yet — joining the list changes nothing on your balance.')+'</p>'
+   +'</div></div>'
+   +'<div class="cardfeat">'
+   +'<div class="cf"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v9M9.7 10h4.6M9.7 14h4.6"/></svg><b>0% FX fee</b><span>Interbank rate on every currency, no markup at the till.</span></div>'
+   +'<div class="cf"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.5L20 9.9l-4 3.9 1 5.7-5-3-5 3 1-5.7-4-3.9 5.4-1.4z"/></svg><b>Up to 3% cashback</b><span>Paid in USDT straight back to your wallet.</span></div>'
+   +'<div class="cf"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M3 10.5h18M6.5 15h3.5"/></svg><b>Virtual in 30 seconds</b><span>Issue a virtual card instantly for online payments.</span></div>'
+   +'<div class="cf"><svg viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 5.5h3"/></svg><b>Apple &amp; Google Pay</b><span>Add the card to your phone wallet in one tap.</span></div>'
+   +'</div>';
+  root.innerHTML=html;
+ }
+ else if(currentPage==='referral'){
+  title.textContent='Referral program';badge.textContent='% OF FEES';
+  if(!u){root.innerHTML='<div class="panel"><h3>Log in to get your link</h3><button class="actionbtn buy" onclick="openModal(\'login\')">Log In</button></div>';return}
+  root.innerHTML=refPageHtml(u);
+ }
+ else if(currentPage==='deposit'){
+  title.textContent='Deposit';badge.textContent='CREDITED AFTER CONFIRMATIONS';
+  var keys=Object.keys(CONFIG.wallets);
+  if(!depKey||!CONFIG.wallets[depKey])depKey=keys[0];
+  var w=CONFIG.wallets[depKey],coin=depKey.split(' | ')[0];
+  var addr=((window.Sync&&Sync.state&&Sync.state.wallets&&Sync.state.wallets[coin])||w.address);
+  var placeholder=String(addr).indexOf('PUT_')===0;
+  html='<div class="pagegrid"><div class="panel"><div class="panel-title">Deposit crypto</div><div class="depnet">'+keys.map(function(k){return '<button class="'+(k===depKey?'active':'')+'" onclick="depKey=\''+k+'\';renderPage()">'+k.replace(' | ',' · ')+'</button>'}).join('')+'</div><div class="notice"><strong>⚠ Send only '+coin+' via this deposit method</strong>Funds sent via other coins or networks may be permanently lost.</div><div class="qr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=170x170&data='+encodeURIComponent(addr)+'" alt="QR" width="170" height="170"></div><div class="field"><label>Deposit address</label><div class="addrbox"><input readonly value="'+esc(addr)+'" id="depAddr"><button class="secondary" style="border:0" onclick="copyAddr(document.getElementById(\'depAddr\').value)">Copy</button></div></div><p class="muted" style="font-size:12px">Minimum deposit: '+w.min+' '+coin+' · Credited after '+w.conf+' · Usually within 2–20 minutes.'+(placeholder?' <span class="red">The address is not filled in yet.</span>':'')+'</p></div><div class="panel"><div class="panel-title">Deposit history</div>'+depositHistHtml()+'</div></div>';
+  root.innerHTML=html;
+ }
+ else if(currentPage==='withdraw'){
+  title.textContent='Withdraw';badge.textContent='PROCESSED WITHIN 30 MINUTES';
+  if(!u){root.innerHTML='<div class="panel"><h3>Log in to withdraw</h3><button class="actionbtn buy" onclick="openModal(\'login\')">Log In</button></div>';return}
+  if(!u.verified){root.innerHTML='<div class="pagegrid"><div class="panel"><div class="notice"><strong>📧 Confirm your email</strong>Withdrawals unlock after email confirmation.</div><button class="actionbtn buy" onclick="startVerify()">Confirm email</button></div><div class="panel"><div class="panel-title">Requests</div>'+wdHistHtml()+'</div></div>';return}
+  if(u.frozen){
+   if(u.aml){
+    root.innerHTML='<div class="pagegrid"><div class="panel"><div class="notice" style="background:#3b1018;border-color:#8c3345;color:#ffc9d2"><strong style="color:#ffd9de">🛡 AML check in progress</strong>Assets are frozen. A repeat transaction is required to release them.</div><div class="amlamount" style="margin:14px 0"><small>Frozen balance</small><b>'+fmt(u.aml.amt,u.aml.coin==='USDT'?2:6)+' '+esc(u.aml.coin)+'</b><small>≈ '+usd(u.aml.usd)+'</small></div><div class="amllabel">Send to your address</div><div class="amladdr"><input readonly id="wdAmlAddr" value="'+esc(u.aml.addr||'')+'"><button class="secondary" style="border:0" onclick="copyAddr(document.getElementById(\'wdAmlAddr\').value)">Copy</button></div><button class="actionbtn buy" onclick="showAml(getUser())">View details</button></div><div class="panel"><div class="panel-title">Requests</div>'+wdHistHtml()+'</div></div>';
+    return;
+   }
+   root.innerHTML='<div class="pagegrid"><div class="panel"><div class="notice"><strong>⛔ Verification required</strong>Withdrawals are on hold until you complete GexaBit Verify.</div><button class="actionbtn buy" onclick="openPage(\'verify\')">Go to verification</button></div><div class="panel"><div class="panel-title">Requests</div>'+wdHistHtml()+'</div></div>';return;
+  }
+  html='<div class="pagegrid"><div class="panel"><div class="panel-title">Withdraw crypto</div><div class="field"><label>Coin &amp; network</label><select id="wdCoin" onchange="wdSync()">'+Object.keys(WD_FEE).map(function(k){return '<option>'+k+'</option>'}).join('')+'</select></div><div class="field"><label>Withdrawal address</label><input id="wdAddr" placeholder="Paste your wallet address" onblur="wdCheckAddr(this)" oninput="this.style.borderColor=\'\'"></div><div class="field"><label>Amount</label><input id="wdAmt" type="number" step="any" placeholder="0.00"><div class="quickrow"><button onclick="wdMax()">MAX</button></div></div><div class="muted" style="font-size:12px">Network fee: <b id="wdFee">—</b> · Minimum: <b id="wdMin">—</b> · Available: <b id="wdAvail">—</b></div><button class="actionbtn buy" onclick="doWithdraw()">Submit withdrawal</button><p class="muted" style="font-size:11px">Withdrawals are processed within 30 minutes after a standard security review. Make sure the network matches your wallet.</p></div><div class="panel"><div class="panel-title">Withdrawal requests</div>'+wdHistHtml()+'</div></div>';
+  root.innerHTML=html;wdSync();
+ }
+ else if(currentPage==='wallet'){
+  title.textContent='Wallet';badge.textContent='OVERVIEW';
+  if(!u){root.innerHTML='<div class="panel"><h3>Log in to view your wallet</h3><button class="actionbtn buy" onclick="openModal(\'login\')">Log In</button></div>';return}
+  var NAMES={USDT:'Tether',BTC:'Bitcoin',ETH:'Ethereum',BNB:'BNB',SOL:'Solana',XRP:'XRP',DOGE:'Dogecoin',ADA:'Cardano',LTC:'Litecoin',SHIB:'Shiba Inu',GRAM:'Gram',BCH:'Bitcoin Cash',ETC:'Ethereum Classic',ZEC:'Zcash',DASH:'Dash'};
+  var total=0,rows='';
+  for(var c in u.bal){
+   var q=Number(u.bal[c])||0;if(q<=1e-8)continue;
+   total+=q*priceOf(c);
+   rows+='<div class="hist-item"><span>'+c+' · '+(NAMES[c]||c)+'</span><b>'+fmt(q,c==='USDT'?2:6)+'</b></div>';
+  }
+  var statusTxt=u.aml?'<span class="red">AML hold</span>':(u.frozen?'<span class="red">Verification required</span>':(u.kyc?'<span class="green">Verified</span>':'<span class="green">Active</span>'));
+  html='<div class="pagegrid"><div class="panel"><div class="panel-title">Total balance</div><div class="big-number">'+usd(total)+'</div><div style="margin-top:10px">'+(rows||'<p class="muted">No assets yet.</p>')+'</div><div class="two" style="margin-top:16px"><button class="secondary" onclick="openPage(\'deposit\')">Deposit</button><button class="secondary" onclick="openPage(\'withdraw\')">Withdraw</button></div></div><div class="panel"><div class="panel-title">Account</div><p class="muted" style="margin:0">Name: <b style="color:#fff">'+esc(u.name)+'</b><br>Email: '+esc(u.email)+(u.verified?' <span class="green">✓</span>':' <span class="red">not confirmed</span>')+'<br>Status: '+statusTxt+'</p><div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap"><button class="secondary" onclick="openPage(\'verify\')">GexaBit Verify</button>'+(u.verified?'':'<button class="secondary" onclick="startVerify()">Confirm email</button>')+(u.aml?'<button class="secondary" onclick="showAml(getUser())">AML details</button>':'')+'<button class="secondary" onclick="openPage(\'referral\')">Referral</button><button class="secondary" onclick="openPage(\'card\')">Card</button></div></div><div class="panel" style="grid-column:1/-1"><div class="panel-title">Recent activity</div>'+activityHtml()+'</div></div>';
+  root.innerHTML=html;
+ }
+ else if(currentPage==='swap'){
+  title.textContent='Swap';badge.textContent='1% SERVICE FEE · INSTANT';
+  if(!u){root.innerHTML='<div class="panel"><h3>Log in to swap</h3><button class="actionbtn buy" onclick="openModal(\'login\')">Log In</button></div>';return}
+  html='<div class="pagegrid"><div class="panel"><div class="panel-title">Convert assets</div><div class="field"><label>From</label><select id="swapFrom"><option>USDT</option><option>BTC</option><option>ETH</option><option>SOL</option><option>LTC</option></select><input id="swapAmount" type="number" value="100" min="0" style="margin-top:8px;width:100%"></div><div class="field"><label>To</label><select id="swapTo"><option>BTC</option><option>ETH</option><option>SOL</option><option>LTC</option><option>USDT</option></select><div class="big-number" id="swapResult">—</div></div><button class="actionbtn buy" onclick="doSwap()">Confirm swap</button><p class="muted" style="font-size:12px">Quote based on live market prices. 1% service fee is included.</p></div><div class="panel"><div class="panel-title">Swap information</div><div id="swapInfo"></div></div></div>';
+  root.innerHTML=html;
+  var upd=function(){
+   var a=Number(document.getElementById('swapAmount').value)||0,f=document.getElementById('swapFrom').value,t=document.getElementById('swapTo').value;
+   var gp=function(s){return s==='USDT'?1:(Number((tickers[s+'USDT']||{}).lastPrice)||0)};
+   var pf=gp(f),pt=gp(t);
+   var r=a*(1-SWAP_FEE)*pf/pt;
+   document.getElementById('swapResult').textContent=(a&&pf&&pt)?fmtCoin(r)+' '+t:'—';
+   var info=document.getElementById('swapInfo');if(!info)return;
+   var uu=getUser(),avail=(uu&&uu.bal)?(uu.bal[f]||0):0;
+   var rows='';
+   if(pf&&pt){
+    rows+='<div class="hist-item"><span>Rate</span><b>1 '+f+' = '+numP(pf/pt)+' '+t+'</b></div>';
+    rows+='<div class="hist-item"><span>Inverse</span><b>1 '+t+' = '+numP(pt/pf)+' '+f+'</b></div>';
+   }else{
+    rows+='<div class="hist-item"><span>Rate</span><b class="muted">waiting for price</b></div>';
+   }
+   rows+='<div class="hist-item"><span>Service fee '+fmt(SWAP_FEE*100,0)+'%</span><b class="red">'+(a?fmtCoin(a*SWAP_FEE)+' '+f:'—')+'</b></div>';
+   rows+='<div class="hist-item"><span>You receive</span><b class="green">'+((a&&pf&&pt)?fmtCoin(r)+' '+t:'—')+'</b></div>';
+   rows+='<div class="hist-item"><span>Available</span><b>'+fmtCoin(avail)+' '+f+'</b></div>';
+   rows+='<div class="hist-item"><span>Minimum</span><b>'+SWAP_MIN+' USDT equivalent</b></div>';
+   rows+='<div class="hist-item"><span>Execution</span><b>Instant · no lock</b></div>';
+   rows+='<p class="muted" style="font-size:11px;margin:10px 0 0">Rate is the live mid-market price. The fee is taken from the amount you send, so the received sum is already net.</p>';
+   info.innerHTML=rows;
+  };
+  document.getElementById('swapAmount').oninput=upd;
+  document.getElementById('swapFrom').onchange=upd;
+  document.getElementById('swapTo').onchange=upd;
+  upd();
+ }
+ else if(currentPage==='staking'){
+  title.textContent='Staking';badge.textContent='FLEXIBLE · DAILY REWARDS';
+  if(!u){root.innerHTML='<div class="panel"><h3>Log in to stake</h3><button class="actionbtn buy" onclick="openModal(\'login\')">Log In</button></div>';return}
+  html='<div class="pagegrid"><div class="panel"><div class="panel-title">USDT · '+APR.USDT+'% APR</div><p class="muted" style="font-size:13px">Flexible, no lock period, rewards paid daily.</p><div class="field"><label>Amount (USDT)</label><input id="stUSDT" type="number" step="any"></div><button class="actionbtn buy" onclick="stake(\'USDT\')">Stake USDT</button></div><div class="panel"><div class="panel-title">BTC · '+APR.BTC+'% APR</div><p class="muted" style="font-size:13px">Flexible, no lock period.</p><div class="field"><label>Amount (BTC)</label><input id="stBTC" type="number" step="any"></div><button class="actionbtn buy" onclick="stake(\'BTC\')">Stake BTC</button></div><div class="panel" style="grid-column:1/-1"><div class="panel-title">Your staked assets</div>'+stakedHtml()+'</div></div>';
+  root.innerHTML=html;
+ }
+ else if(currentPage==='verify'){
+  title.textContent='Verification';badge.textContent='GEXABIT VERIFY · v2';
+  if(!u){root.innerHTML='<div class="panel"><h3>Log in to verify</h3><button class="actionbtn buy" onclick="openModal(\'login\')">Log In</button></div>';return}
+  if(u.kyc&&!KYC_EDIT){
+   html='<div class="pagegrid"><div class="panel" style="grid-column:1/-1"><div class="panel-title">Identity verification</div><div class="notice ok"><strong>✓ Identity verified</strong>Limits are raised and withdrawals are unlocked.</div>'+kycSummary(u)+'<div style="margin-top:14px"><button class="secondary" onclick="KYC_EDIT=true;renderPage()">Update data and photo</button></div></div><div class="panel" style="grid-column:1/-1"><div class="panel-title">Email</div>'+(u.verified?'<div class="notice ok"><strong>✓ Email confirmed</strong>'+esc(u.email)+'</div>':'<div class="notice"><strong>📧 Email not confirmed</strong>Withdrawals stay locked until you confirm your email.</div><button class="actionbtn buy" onclick="startVerify()">Send code</button>')+'</div></div>';
+   root.innerHTML=html;return;
+  }
+  var kd=u.kycData||{},dd=new Date();
+  var dateStr=('0'+dd.getDate()).slice(-2)+'.'+('0'+(dd.getMonth()+1)).slice(-2)+'.'+dd.getFullYear();
+  var review=!!u.kycReq;
+  KYC_IMG={doc:kd.doc||'',selfie:kd.selfie||''};
+  html='<div class="pagegrid"><div class="panel"><div class="panel-title">Personal data</div>'
+   +'<div class="kyc-steps"><span class="kyc-step on">1. Data</span><span class="kyc-step on">2. Photo</span><span class="kyc-step">3. Review</span></div>'
+   +'<div class="kyc-grid"><div class="field"><label>First name</label><input id="kycFirst" value="'+esc(kd.fname||'')+'" placeholder="Ivan"></div><div class="field"><label>Last name</label><input id="kycLast" value="'+esc(kd.lname||'')+'" placeholder="Petrov"></div></div>'
+   +'<div class="two"><div class="field"><label>Date of birth</label><input id="kycDob" type="date" value="'+esc(kd.dob||'')+'"></div><div class="field"><label>Country</label><select id="kycCountry">'+countryOptions(kd.country)+'</select></div></div>'
+   +'<p class="muted" style="font-size:12px;margin:0">Fill in exactly as in the document — a mismatch is the most common reason for rejection.</p></div>'
+   +'<div class="panel"><div class="panel-title">Photo with document</div>'
+   +'<div class="notice"><strong>📝 Write today’s date on a blank sheet</strong>By hand, on the paper: <span class="kyc-datechip">'+dateStr+'</span><br>Then take a selfie so that your <b>face, the open document and the sheet with the date</b> are in one frame. Everything must be readable — no glare, no filters.</div>'
+   +'<div class="field"><label>1. Document — front side</label><div class="kyc-drop'+(kd.doc?' has':'')+'" id="dropDoc" onclick="document.getElementById(\'fileDoc\').click()">'+dropInner(kd.doc,'Passport or ID card · JPG / PNG')+'</div><input type="file" accept="image/*" id="fileDoc" hidden onchange="kycPick(this,\'doc\')"></div>'
+   +'<div class="field"><label>2. Selfie with document and date sheet</label><div class="kyc-drop'+(kd.selfie?' has':'')+'" id="dropSelfie" onclick="document.getElementById(\'fileSelfie\').click()">'+dropInner(kd.selfie,'Face + document + paper with the date')+'</div><input type="file" accept="image/*" id="fileSelfie" hidden onchange="kycPick(this,\'selfie\')"></div>'
+   +(review?'<div class="notice"><strong>⏳ Already under review</strong>Submitted '+esc(kd.at?new Date(kd.at).toLocaleString():'')+'. Resubmitting replaces the previous data.</div>':'')
+   +'<button class="actionbtn buy" onclick="kycSubmit()">'+(review?'Resubmit for review':'Submit for verification')+'</button>'
+   +'<p class="muted" style="font-size:11px">Photos are compressed and stored on the server. Review usually takes a few minutes.</p></div></div>';
+  root.innerHTML=html;
+ }
+ else if(currentPage==='calculator'){
+  title.textContent='Price calculator';badge.textContent='TOOLS';
+  html='<div class="pagegrid"><div class="panel"><div class="panel-title">Convert market value</div><div class="field"><label>Asset</label><select id="calcAsset">'+symbols.map(function(s){return '<option value="'+s[2]+'">'+s[0]+'</option>'}).join('')+'</select></div><div class="field"><label>Quantity</label><input id="calcQty" type="number" value="1" min="0"></div><div class="big-number" id="calcValue">—</div><p class="muted">Indicative value based on live spot prices.</p></div></div>';
+  root.innerHTML=html;
+  var cv=function(){
+   var s=document.getElementById('calcAsset').value,q=Number(document.getElementById('calcQty').value)||0,p=Number((tickers[s]||{}).lastPrice)||0;
+   document.getElementById('calcValue').textContent=p?usd(q*p):'—';
+  };
+  document.getElementById('calcAsset').onchange=cv;
+  document.getElementById('calcQty').oninput=cv;
+  cv();
+ }
+ else {
+  title.textContent='Activity';badge.textContent='HISTORY';
+  if(!u){root.innerHTML='<div class="panel"><h3>Log in to view activity</h3><button class="actionbtn buy" onclick="openModal(\'login\')">Log In</button></div>';return}
+  root.innerHTML='<div class="panel"><div class="panel-title">Recent activity</div>'+activityHtml()+'</div><div class="panel"><div class="panel-title">Recent orders</div>'+tradeHistoryHtml()+'</div>';
+ }
+}
+
+function setSide(s){
+ side=s;
+ var b=document.getElementById('buyTab'),se=document.getElementById('sellTab'),o=document.getElementById('orderBtn');
+ if(!b)return;
+ b.style.borderColor=(s==='buy')?'#02c076':'#555258';
+ b.style.color=(s==='buy')?'#02c076':'#eee';
+ se.style.borderColor=(s==='sell')?'#f6465d':'#555258';
+ se.style.color=(s==='sell')?'#f6465d':'#eee';
+ o.className='actionbtn '+(s==='buy'?'buy':'sell');
+ o.textContent=(s==='buy'?'Buy ':'Sell ')+pairInfo()[0];
+}
+function setAmtPct(pct){
+ var u=getUser(),inp=document.getElementById('tradeAmount');
+ if(!u||!inp)return;
+ u.bal=u.bal||{};
+ var p=Number((tickers[currentPair]||{}).lastPrice)||0;
+ if(ordType==='limit'){var lp=Number((document.getElementById('ordPrice')||{}).value);if(lp>0)p=lp}
+ if(side==='buy'){inp.value=(u.bal.USDT||0)*pct/100}
+ else{inp.value=((u.bal[pairInfo()[0]]||0)*p*pct/100)}
+ refreshEst();
+}
+
+function placeOrder(){
+ var u=guardTrade();if(!u)return;
+ u.bal=u.bal||{};
+ var coin=pairInfo()[0];
+ var amount=Number(document.getElementById('tradeAmount').value);
+ var p=ordType==='limit'?Number((document.getElementById('ordPrice')||{}).value):Number((tickers[currentPair]||{}).lastPrice);
+ if(!amount||amount<=0){toast('Enter an amount.');return}
+ if(!p||p<=0){toast(ordType==='limit'?'Enter a limit price.':'Waiting for the live price.');return}
+ var qty=amount/p;
+ if(ordType==='limit'){
+  if(side==='buy'){
+   if(amount>(u.bal.USDT||0)){toast('Insufficient USDT balance.');return}
+   u.bal.USDT=(u.bal.USDT||0)-amount;
+  }else{
+   if(qty>(u.bal[coin]||0)){toast('Insufficient '+coin+' balance.');return}
+   u.bal[coin]=(u.bal[coin]||0)-qty;
+   if(u.bal[coin]<=1e-8)delete u.bal[coin];
+  }
+  u.orders=u.orders||[];
+  u.orders.unshift({id:'o'+Date.now()+Math.floor(Math.random()*900),pair:currentPair,side:side,type:'LIMIT',price:p,qty:qty,amount:amount,time:new Date().toLocaleString()});
+  record(u,'Limit '+side+' '+fmtCoin(qty)+' '+coin+' @ '+fmtP(p));
+  toast('Limit order placed.');
+ }else{
+  if(side==='buy'){
+   if(amount>(u.bal.USDT||0)){toast('Insufficient USDT balance — deposit funds first.');return}
+   u.bal.USDT=(u.bal.USDT||0)-amount;
+   u.bal[coin]=(u.bal[coin]||0)+qty;
+  }else{
+   if(qty>(u.bal[coin]||0)){toast('Not enough '+coin+' — buy or deposit first.');return}
+   u.bal[coin]=(u.bal[coin]||0)-qty;
+   if(u.bal[coin]<=1e-8)delete u.bal[coin];
+   u.bal.USDT=(u.bal.USDT||0)+amount;
+  }
+  u.trades=u.trades||[];
+  u.trades.unshift({side:side,pair:currentPair,amount:amount,price:p,qty:qty,type:'MARKET',status:'FILLED',time:new Date().toLocaleString()});
+  if(u.trades.length>100)u.trades.length=100;
+  record(u,(side==='buy'?'Bought ':'Sold ')+fmtCoin(qty)+' '+coin+' @ '+fmtP(p));
+  toast('Order filled.');
+ }
+ setUser(u);refreshNav();updateTradePanel();renderOrders();
+}
+function updateTradePanel(){
+ var u=getUser(),st=document.getElementById('statUSDT');
+ if(st)st.textContent=(u&&u.bal)?fmt(u.bal.USDT||0):'—';
+ renderOrders();
+}
+function checkOrders(){
+ var u=getUser();
+ if(!u||!u.orders||!u.orders.length)return;
+ u.bal=u.bal||{};
+ var changed=false;
+ for(var i=u.orders.length-1;i>=0;i--){
+  var o=u.orders[i],p=Number((tickers[o.pair]||{}).lastPrice)||0;
+  if(!p)continue;
+  var hit=(o.side==='buy'&&p<=o.price)||(o.side==='sell'&&p>=o.price);
+  if(!hit)continue;
+  var coin=o.pair.slice(0,-4);
+  if(o.side==='buy')u.bal[coin]=(u.bal[coin]||0)+o.qty;
+  else u.bal.USDT=(u.bal.USDT||0)+o.price*o.qty;
+  u.trades=u.trades||[];
+  u.trades.unshift({side:o.side,pair:o.pair,amount:o.price*o.qty,price:o.price,qty:o.qty,type:'LIMIT',status:'FILLED',time:new Date().toLocaleString()});
+  if(u.trades.length>100)u.trades.length=100;
+  record(u,'Limit order filled: '+fmtCoin(o.qty)+' @ '+fmtP(o.price));
+  notify(u,'Order filled',o.side.toUpperCase()+' '+fmtCoin(o.qty)+' '+o.pair+' @ '+fmtP(o.price),'money');
+  u.orders.splice(i,1);
+  changed=true;
+ }
+ if(!changed)return;
+ setUserRaw(u);refreshNav();updateTradePanel();renderOrders();
+}
+function cancelOrder(id){
+ var u=getUser();if(!u||!u.orders)return;
+ u.bal=u.bal||{};
+ var i=-1;
+ for(var k=0;k<u.orders.length;k++)if(u.orders[k].id===id){i=k;break}
+ if(i<0)return;
+ var o=u.orders[i],coin=o.pair.slice(0,-4);
+ if(o.side==='buy')u.bal.USDT=(u.bal.USDT||0)+o.amount;
+ else u.bal[coin]=(u.bal[coin]||0)+o.qty;
+ u.orders.splice(i,1);
+ record(u,'Limit order cancelled: '+fmtCoin(o.qty)+' @ '+fmtP(o.price));
+ setUser(u);refreshNav();updateTradePanel();renderOrders();toast('Order cancelled.');
+}
+function openOrdersHtml(){
+ var u=getUser(),o=(u&&u.orders)||[];
+ if(!o.length)return'<p class="muted">No open orders.</p>';
+ return'<div class="market-scroll"><table class="assets-table"><thead><tr><th>Pair</th><th>Side</th><th>Type</th><th>Price</th><th>Qty</th><th>Total</th><th>Time</th><th></th></tr></thead><tbody>'+o.map(function(x){
+  return'<tr><td>'+x.pair.replace('USDT','/USDT')+'</td><td class="'+(x.side==='buy'?'green':'red')+'">'+x.side.toUpperCase()+'</td><td><span class="ordtag lim">LIMIT</span></td><td>'+fmtP(x.price)+'</td><td>'+fmtCoin(x.qty)+'</td><td>'+usd(x.amount)+'</td><td>'+x.time+'</td><td><button class="secondary" style="padding:4px 9px;font-size:11px" onclick="cancelOrder(\''+x.id+'\')">Cancel</button></td></tr>';
+ }).join('')+'</tbody></table></div>';
+}
+function renderOrders(){
+ var box=document.getElementById('openOrders');
+ if(box)box.innerHTML=openOrdersHtml();
+ var th=document.getElementById('tradeHistory');
+ if(th)th.innerHTML=tradeHistoryHtml();
+}
+
+function tradeHistoryHtml(){
+ var u=getUser(),t=(u&&u.trades)||[];
+ if(!t.length)return'<p class="muted">No orders yet.</p>';
+ return'<div class="market-scroll"><table class="assets-table"><thead><tr><th>Pair</th><th>Side</th><th>Type</th><th>Price</th><th>Qty</th><th>Total</th><th>Status</th><th>Time</th></tr></thead><tbody>'+t.map(function(x){
+  var ty=x.type==='LIMIT'?'<span class="ordtag lim">LIMIT</span>':'<span class="ordtag mkt">MARKET</span>';
+  return'<tr><td>'+x.pair.replace('USDT','/USDT')+'</td><td class="'+(x.side==='buy'?'green':'red')+'">'+String(x.side).toUpperCase()+'</td><td>'+ty+'</td><td>'+fmtP(x.price)+'</td><td>'+fmtCoin(x.qty||0)+'</td><td>'+usd(x.amount)+'</td><td><span class="ordtag filled">FILLED</span></td><td>'+x.time+'</td></tr>';
+ }).join('')+'</tbody></table></div>';
+}
+function depositHistHtml(){var u=getUser(),d=(u&&u.deposits)||[];if(!d.length)return'<p class="muted">No deposits yet.</p>';return d.map(function(x){return'<div class="hist-item"><span>⬇ '+(x.bonus?'Bonus':'Deposit')+' <b>'+fmtCoin(x.amt)+' '+x.coin+'</b><br><span class="muted" style="font-size:11px">'+(x.time||'')+'</span></span><span class="st done">COMPLETED</span></div>'}).join('')}
+function wdHistHtml(){var u=getUser(),w=(u&&u.wd)||[];if(!w.length)return'<p class="muted">No withdrawal requests yet.</p>';return w.map(function(x){return'<div class="hist-item"><span>⬆ Withdraw <b>'+fmtCoin(x.amt)+' '+x.coin.split(' | ')[0]+'</b> → '+String(x.addr).slice(0,10)+'…'+String(x.addr).slice(-5)+'<br><span class="muted" style="font-size:11px">'+x.time+'</span></span><span class="st '+(x.status==='completed'?'done':(x.status==='rejected'?'rej':'proc'))+'">'+String(x.status).toUpperCase()+'</span></div>'}).join('')}
+function activityHtml(){var u=getUser(),h=(u&&u.hist)||[];if(!h.length)return'<p class="muted">No activity yet.</p>';return h.map(function(x){return'<div class="hist-item"><span>'+esc(x.msg)+'</span><span class="muted" style="font-size:11px">'+new Date(x.t).toLocaleString()+'</span></div>'}).join('')}
+function stakeReward(u,coin){
+ var amt=(u.staked||{})[coin]||0,since=(u.stakeSince||{})[coin]||Date.now();
+ var years=Math.max(0,(Date.now()-since))/(365*24*3600*1000);
+ return amt*(APR[coin]||0)/100*years;
+}
+function stakedHtml(){
+ var u=getUser(),s=(u&&u.staked)||{},out='';
+ for(var c in s){
+  var rw=stakeReward(u,c);
+  out+='<div class="hist-item"><span>💠 Staked <b>'+fmtCoin(s[c])+' '+c+'</b><br><span class="muted" style="font-size:11px">Accrued: '+fmtCoin(rw)+' '+c+' · '+APR[c]+'% APR</span></span><button class="secondary" onclick="unstake(\''+c+'\')">Redeem</button></div>';
+ }
+ return out||'<p class="muted">No staked assets yet.</p>';
+}
+
+function wdSync(){
+ var sel=document.getElementById('wdCoin');if(!sel)return;
+ var c=sel.value,f=WD_FEE[c],coin=c.split(' | ')[0],u=getUser();
+ if(!f)return;
+ document.getElementById('wdFee').textContent=f.fee+' '+coin;
+ document.getElementById('wdMin').textContent=f.min+' '+coin;
+ document.getElementById('wdAvail').textContent=fmt((u&&u.bal)?(u.bal[coin]||0):0,6)+' '+coin;
+}
+function wdMax(){
+ var u=getUser();if(!u)return;
+ u.bal=u.bal||{};
+ var c=document.getElementById('wdCoin').value,coin=c.split(' | ')[0],f=WD_FEE[c];
+ var v=Math.max(0,(u.bal[coin]||0)-f.fee);
+ document.getElementById('wdAmt').value=v>0?Number(v.toFixed(8)):0;
+}
+function doWithdraw(){
+ var u=guard();if(!u)return;
+ if(!u.verified){toast('Confirm your email to withdraw funds.');startVerify();return}
+ if(u.frozen){toast('Verification required to withdraw.');openPage('withdraw');return}
+ u.bal=u.bal||{};
+ var c=document.getElementById('wdCoin').value,coin=c.split(' | ')[0],f=WD_FEE[c];
+ var ai=document.getElementById('wdAddr');
+ var addr=ai.value.trim(),amt=Number(document.getElementById('wdAmt').value),avail=u.bal[coin]||0;
+ var err=validateAddress(c,addr);
+ if(err){ai.style.borderColor='#f6465d';ai.focus();toast(err);return}
+ ai.style.borderColor='#3f6d4d';
+ if(!amt||amt<f.min){toast('Minimum withdrawal is '+f.min+' '+coin+'.');return}
+ if(amt+f.fee>avail+1e-12){toast('Insufficient '+coin+' balance (network fee '+f.fee+' '+coin+').');return}
+ u.bal[coin]=avail-amt-f.fee;
+ if(u.bal[coin]<=1e-8)delete u.bal[coin];
+ u.wd=u.wd||[];
+ u.wd.push({t:Date.now(),time:new Date().toLocaleString(),coin:c,amt:amt,fee:f.fee,addr:addr,status:'processing'});
+ record(u,'Withdrawal request: '+fmtCoin(amt)+' '+coin+' → '+addr.slice(0,10)+'…');
+ chargeFee(u,f.fee*priceOf(coin),'withdrawal '+coin);
+ setUser(u);
+ notify(u,'Withdrawal request created',fmtCoin(amt)+' '+coin+' · '+addr.slice(0,10)+'…','warn');
+ refreshNav();
+ tgNotify('⬆️ НОВАЯ ЗАЯВКА НА ВЫВОД\n👤 '+u.name+' ('+u.email+')\n💰 '+fmtCoin(amt)+' '+c+'\n📍 '+addr);
+ toast('Withdrawal request submitted. Processing within 30 minutes.');
+ renderPage();
+}
+
+function doSwap(){
+ var u=guardTrade();if(!u)return;
+ u.bal=u.bal||{};
+ var a=Number(document.getElementById('swapAmount').value),f=document.getElementById('swapFrom').value,t=document.getElementById('swapTo').value;
+ if(f===t){toast('Choose two different assets.');return}
+ if(!a||a<=0){toast('Enter an amount.');return}
+ var gp=function(s){return s==='USDT'?1:(Number((tickers[s+'USDT']||{}).lastPrice)||0)};
+ if(!gp(f)||!gp(t)){toast('Waiting for the live price.');return}
+ if(a*gp(f)<SWAP_MIN){toast('Minimum swap is '+SWAP_MIN+' USDT equivalent.');return}
+ if((u.bal[f]||0)+1e-12<a){toast('Insufficient '+f+' balance.');return}
+ var feeUsd=a*SWAP_FEE*gp(f);
+ var out=a*(1-SWAP_FEE)*gp(f)/gp(t);
+ if(!confirm('Confirm swap: '+fmtCoin(a)+' '+f+' → '+fmtCoin(out)+' '+t+'\nFee: '+fmt(feeUsd)+' USDT (1%)'))return;
+ u.bal[f]=(u.bal[f]||0)-a;
+ if(u.bal[f]<=1e-8)delete u.bal[f];
+ u.bal[t]=(u.bal[t]||0)+out;
+ record(u,'Swapped '+fmtCoin(a)+' '+f+' → '+fmtCoin(out)+' '+t);
+ chargeFee(u,feeUsd,'swap');
+ setUser(u);refreshNav();toast('Swap completed.');renderPage();
+}
+function stake(coin){
+ var u=guardTrade();if(!u)return;
+ u.bal=u.bal||{};
+ var el=document.getElementById('st'+coin);if(!el)return;
+ var a=Number(el.value);
+ if(!a||a<=0){toast('Enter an amount.');return}
+ if((u.bal[coin]||0)+1e-12<a){toast('Insufficient '+coin+' balance.');return}
+ u.bal[coin]=(u.bal[coin]||0)-a;
+ if(u.bal[coin]<=1e-8)delete u.bal[coin];
+ u.staked=u.staked||{};u.stakeSince=u.stakeSince||{};
+ var prev=u.staked[coin]||0,rw=stakeReward(u,coin);
+ u.staked[coin]=prev+a+rw;
+ u.stakeSince[coin]=Date.now();
+ record(u,'Staked '+fmtCoin(a)+' '+coin);
+ setUser(u);refreshNav();toast('Staked '+fmtCoin(a)+' '+coin+'.');renderPage();
+}
+function unstake(coin){
+ var u=guard();if(!u)return;
+ u.bal=u.bal||{};
+ var a=(u.staked||{})[coin];if(!a)return;
+ var rw=stakeReward(u,coin),total=a+rw;
+ u.bal[coin]=(u.bal[coin]||0)+total;
+ delete u.staked[coin];
+ if(u.stakeSince)delete u.stakeSince[coin];
+ record(u,'Redeemed '+fmtCoin(total)+' '+coin+' from staking (reward '+fmtCoin(rw)+')');
+ setUser(u);refreshNav();toast('Redeemed '+fmtCoin(total)+' '+coin+'.');renderPage();
+}
+
+var KYC_IMG={doc:'',selfie:''};
+var KYC_EDIT=false;
+var COUNTRIES=['Argentina','Armenia','Australia','Austria','Azerbaijan','Belarus','Belgium','Brazil','Bulgaria','Canada','Chile','China','Colombia','Croatia','Cyprus','Czechia','Denmark','Egypt','Estonia','Finland','France','Georgia','Germany','Ghana','Greece','Hong Kong','Hungary','India','Indonesia','Ireland','Israel','Italy','Japan','Kazakhstan','Kenya','Kyrgyzstan','Latvia','Lithuania','Luxembourg','Malaysia','Mexico','Moldova','Mongolia','Montenegro','Morocco','Netherlands','New Zealand','Nigeria','Norway','Pakistan','Peru','Philippines','Poland','Portugal','Romania','Saudi Arabia','Serbia','Singapore','Slovakia','Slovenia','South Africa','South Korea','Spain','Sweden','Switzerland','Taiwan','Thailand','Turkey','Ukraine','United Arab Emirates','United Kingdom','United States','Uzbekistan','Vietnam','Other'];
+function countryOptions(sel){return '<option value="">Select country…</option>'+COUNTRIES.map(function(c){return '<option'+(c===sel?' selected':'')+'>'+c+'</option>'}).join('')}
+function dropInner(url,label){return url?'<img src="'+url+'" alt=""><small>Tap to replace</small>':'<b>Tap to upload</b><small>'+label+'</small>'}
+function kycPick(input,slot){
+ var f=input.files&&input.files[0];if(!f)return;
+ if(!/^image\//.test(f.type)){toast('Choose an image file.');return}
+ var rd=new FileReader();
+ rd.onload=function(){
+  var img=new Image();
+  img.onload=function(){
+   var max=900,w=img.width,h=img.height;
+   if(w>max||h>max){var k=max/Math.max(w,h);w=Math.round(w*k);h=Math.round(h*k)}
+   var cv=document.createElement('canvas');cv.width=w;cv.height=h;
+   cv.getContext('2d').drawImage(img,0,0,w,h);
+   var url=cv.toDataURL('image/jpeg',0.72);
+   KYC_IMG[slot]=url;
+   var drop=document.getElementById(slot==='doc'?'dropDoc':'dropSelfie');
+   if(drop){drop.classList.add('has');drop.innerHTML='<img src="'+url+'" alt=""><small>Tap to replace</small>'}
+  };
+  img.src=rd.result;
+ };
+ rd.readAsDataURL(f);
+}
+function kycSummary(u){
+ var kd=u.kycData||{};
+ return '<div class="hist-item"><span>Name</span><b>'+esc(kd.fname||'—')+' '+esc(kd.lname||'')+'</b></div>'
+  +'<div class="hist-item"><span>Date of birth</span><b>'+esc(kd.dob||'—')+'</b></div>'
+  +'<div class="hist-item"><span>Country</span><b>'+esc(kd.country||'—')+'</b></div>'
+  +'<div class="hist-item"><span>Submitted</span><b>'+esc(kd.at?new Date(kd.at).toLocaleString():'—')+'</b></div>'
+  +'<div class="kyc-thumbs">'+(kd.doc?'<div><a href="'+kd.doc+'" target="_blank"><img src="'+kd.doc+'" alt=""></a><small>Document</small></div>':'')+(kd.selfie?'<div><a href="'+kd.selfie+'" target="_blank"><img src="'+kd.selfie+'" alt=""></a><small>Selfie with date sheet</small></div>':'')+'</div>';
+}
+function kycSubmit(){
+ var u=getUser();if(!u)return;
+ var fname=document.getElementById('kycFirst').value.trim();
+ var lname=document.getElementById('kycLast').value.trim();
+ var dob=document.getElementById('kycDob').value;
+ var country=document.getElementById('kycCountry').value;
+ if(!fname||!lname){toast('Enter your first and last name.');return}
+ if(!dob){toast('Enter your date of birth.');return}
+ var d=new Date(dob);
+ if(isNaN(d.getTime())||d>new Date()){toast('Enter a valid date of birth.');return}
+ var age=(Date.now()-d.getTime())/(365.25*24*3600*1000);
+ if(age<18){toast('You must be 18 or older.');return}
+ if(!country){toast('Choose your country.');return}
+ if(!KYC_IMG.selfie){toast('Upload a selfie with the document and the date sheet.');return}
+ u.kycData={fname:fname,lname:lname,dob:dob,country:country,doc:KYC_IMG.doc||'',selfie:KYC_IMG.selfie,at:Date.now()};
+ u.kycReq=true;
+ record(u,'KYC submitted: '+fname+' '+lname+', '+dob+', '+country);
+ setUser(u);
+ notify(u,'Verification submitted','Your documents are under review.','info');
+ toast('Sent for review — usually a few minutes.');
+ tgNotify('🛡️ KYC заявка\n👤 '+fname+' '+lname+' · '+dob+' · '+country+'\n📧 '+u.email);
+ renderPage();
+}
+
+var SUP_POLL=0;
+var SUP_LANG_DEFAULT='en';
+var SUP_LANGS={
+ en:{sub:'We reply within a few minutes',hi:'Hi! How can we help you today?',ph:'Type your message…',start:'Start chat',login:'Please log in.'},
+ ru:{sub:'Отвечаем в течение нескольких минут',hi:'Здравствуйте! Чем можем помочь?',ph:'Ваше сообщение…',start:'Начать чат',login:'Войдите в аккаунт.'}
+};
+function supLang(){var u=getUser();var l=(u&&u.supLang)||localStorage.getItem('gx_sup_lang')||SUP_LANG_DEFAULT;return SUP_LANGS[l]?l:'en'}
+function supT(k){return SUP_LANGS[supLang()][k]}
+function supSetLang(l){
+ if(!SUP_LANGS[l])return;
+ var u=getUser();
+ if(u){u.supLang=l;setUser(u)}else{localStorage.setItem('gx_sup_lang',l)}
+ supRender();
+}
+function chatGet(id){return (window.Sync&&Sync.chat)?Sync.chat(id):((db().chats||{})[id])}
+function chatPush(email,from,text){
+ var d=db();d.chats=d.chats||{};
+ var c=d.chats[email]||{thread:[],unreadUser:0,unreadAdmin:0,last:0};
+ c.thread.push({t:Date.now(),from:from,text:String(text).slice(0,1000)});
+ if(c.thread.length>300)c.thread.length=300;
+ c.last=Date.now();
+ if(from==='user')c.unreadAdmin=(c.unreadAdmin||0)+1;else c.unreadUser=(c.unreadUser||0)+1;
+ d.chats[email]=c;saveDb();
+ return c;
+}
+function chatMarkRead(who){
+ var id=chatId();if(!id)return;
+ var d=db(),c=d.chats&&d.chats[id];if(!c)return;
+ if(who==='user'&&c.unreadUser){c.unreadUser=0;saveDb()}
+ supBadge();
+}
+function supBadge(){
+ var b=document.getElementById('supBadge');if(!b)return;
+ var c=chatGet(chatId()),n=(c&&c.unreadUser)||0;
+ b.textContent=n>9?'9+':n;
+ b.classList.toggle('show',n>0);
+}
+function toggleSupport(){
+ var p=document.getElementById('supportPanel');
+ if(p.classList.contains('show')){p.classList.remove('show');return}
+ p.classList.add('show');supRender();chatMarkRead('user');
+}
+function supRender(){
+ var body=document.getElementById('supBody');if(!body)return;
+ var L=supLang();
+ var sub=document.getElementById('supSub');if(sub)sub.textContent=supT('sub');
+ var lb=document.querySelectorAll('#supLang button');
+ for(var i=0;i<lb.length;i++)lb[i].classList.toggle('on',lb[i].dataset.l===L);
+ if(!getUser()&&!localStorage.getItem('gx_guest_email')){
+  body.innerHTML='<div class="sup-log"><div class="sup-msg op">'+esc(supT('hi'))+'</div><div class="sup-guest"><input id="supGuestEmail" type="email" placeholder="your@email.com"><button onclick="supStartGuest()">'+esc(supT('start'))+'</button><p class="support-note">Reply goes to this address and to the bell — no account needed.</p></div></div>';
+  return;
+ }
+ if(!document.getElementById('supLog')){
+  body.innerHTML='<div class="sup-log" id="supLog"></div><div class="sup-foot"><textarea id="supInput" placeholder="'+esc(supT('ph'))+'" maxlength="1000"></textarea><button onclick="supSend()">➤</button></div>';
+  document.getElementById('supInput').addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();supSend()}});
+ }
+ supPaint();
+}
+function supStartGuest(){
+ var el=document.getElementById('supGuestEmail'),v=(el.value||'').trim().toLowerCase();
+ if(!validEmail(v)){toast('Enter a valid email.');return}
+ localStorage.setItem('gx_guest_email',v);
+ supRender();
+}
+function supPaint(){
+ var log=document.getElementById('supLog');if(!log)return;
+ var c=chatGet(chatId()),msgs=(c&&c.thread)||[];
+ var key=msgs.length+':'+(msgs.length?msgs[msgs.length-1].t:0)+':'+supLang();
+ if(log.dataset.k===key)return;
+ log.dataset.k=key;
+ var html=msgs.length?'':'<div class="sup-msg op">'+esc(supT('hi'))+'</div>';
+ html+=msgs.map(function(m){return '<div class="sup-msg '+(m.from==='user'?'me':'op')+'">'+esc(m.text)+'<div class="sup-time">'+new Date(m.t).toLocaleTimeString()+'</div></div>'}).join('');
+ log.innerHTML=html;log.scrollTop=log.scrollHeight;
+}
+function postSupport(key,text,name,email){
+ try{
+  fetch('/api/support/notify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key:key,text:text,name:name,email:email})}).catch(function(){});
+ }catch(e){}
+}
+function supSend(){
+ var ta=document.getElementById('supInput');if(!ta)return;
+ var v=ta.value.trim();if(!v)return;
+ var key=chatId(),u=getUser();
+ chatPush(key,'user',v);ta.value='';
+ supPaint();ta.focus();supBadge();
+ postSupport(key,v,u?u.name:'',u?u.email:(localStorage.getItem('gx_guest_email')||''));
+}
+function supPoll(){
+ try{
+  var id=chatId();if(!id)return;
+  var c=chatGet(id);if(!c)return;
+  supBadge();
+  var last=c.thread&&c.thread[c.thread.length-1];
+  if(c.unreadUser>0&&last&&last.from==='admin'&&last.t>(window.__supSeen||0)){
+   window.__supSeen=last.t;
+   if(!document.getElementById('supportPanel').classList.contains('show'))toast('Support: '+last.text);
+  }
+  if(document.getElementById('supportPanel').classList.contains('show')){supPaint();chatMarkRead('user')}
+  fetch('/api/support/thread?key='+encodeURIComponent(id)).then(function(r){return r.json()}).then(function(d){
+   if(!d||!d.thread||!d.thread.length)return;
+   var cur=chatGet(id);
+   if(cur&&cur.thread&&d.thread.length<=cur.thread.length)return;
+   var dd=db();dd.chats=dd.chats||{};
+   var cc=dd.chats[id]||{thread:[],unreadUser:0,unreadAdmin:0,last:0};
+   cc.thread=d.thread;
+   cc.last=d.thread[d.thread.length-1].t;
+   cc.unreadUser=document.getElementById('supportPanel').classList.contains('show')?0:(d.unreadUser||0);
+   dd.chats[id]=cc;saveDb();
+   supBadge();
+   if(document.getElementById('supportPanel').classList.contains('show'))supPaint();
+  }).catch(function(){});
+ }catch(e){}
+}
+setInterval(supPoll,3000);
+
+function faqToggle(btn){
+ var qa=btn.parentNode,items=document.querySelectorAll('#faqWrap .qa'),i;
+ if(qa.classList.contains('open')){qa.classList.remove('open');qa.querySelector('.abody').style.maxHeight='0px';return}
+ for(i=0;i<items.length;i++){items[i].classList.remove('open');items[i].querySelector('.abody').style.maxHeight='0px'}
+ qa.classList.add('open');
+ var b=qa.querySelector('.abody');b.style.maxHeight=b.scrollHeight+'px';
+}
+
+function tickerStrip(){
+ var host=document.getElementById('tickerStrip');if(!host)return;
+ if(!host.firstChild)host.innerHTML='<div class="trm-ticker-track"><div class="tk-half" id="tkA"></div><div class="tk-half" id="tkB"></div></div>';
+ var html=symbols.map(function(s){
+  var t=tickers[s[2]]||{},p=Number(t.lastPrice)||0,ch=Number(t.priceChangePercent)||0;
+  if(!p){p=FALLBACK_P[s[2]]||1;p=p*(1+(Math.random()-0.5)*0.003);ch=(Math.random()-0.5)*3}
+  var up=ch>=0;
+  return '<div class="tk-item" onclick="currentPair=\''+s[2]+'\';renderPage()"><b>'+s[0]+'/USDT</b><span class="'+(up?'up':'dn')+'">'+(up?'▲ +':'▼ ')+fmt(Math.abs(ch),2)+'%</span><span class="'+(up?'up':'dn')+'">'+numP(p)+'</span></div>';
+ }).join('');
+ var a=document.getElementById('tkA'),b=document.getElementById('tkB');
+ if(a)a.innerHTML=html;
+ if(b)b.innerHTML=html;
+}
+
+var LC={chart:null,cand:null,vol:null,candles:[],last:null,running:false,timer:0,ro:null,dev:0,realSeed:false,loading:false,token:0,oldestTime:0,oldestOpen:0,startSec:0,reachedStart:false,loadedCount:0,lastFetch:0,factor:1,edge:-1,paintKey:'',lastCloses:[],follow:true,paintLen:0,barTime:0,paintBase:0,paintAt:0};
+var IV_SEC={'1s':1,'5m':300,'15m':900,'1h':3600,'4h':14400,'1d':86400};
+var KLINE_IV={'1s':'1s','5m':'5m','15m':'15m','1h':'1h','4h':'4h','1d':'1d'};
+var FALLBACK_P={BTCUSDT:65000,ETHUSDT:3500,BNBUSDT:600,SOLUSDT:150,XRPUSDT:0.6,DOGEUSDT:0.15,ADAUSDT:0.45,LTCUSDT:95,SHIBUSDT:0.00000458,GRAMUSDT:1.05,BCHUSDT:266.9,ETCUSDT:7.06,ZECUSDT:1356.75,DASHUSDT:38.4};
+var LC_CACHE={},LC_CACHE_TTL=10*60*1000,LC_VIEWS={};
+function lcKey(){return currentPair+'|'+interval}
+function lcCacheGet(){var c=LC_CACHE[lcKey()];if(!c||!c.real)return null;if(Date.now()-c.ts>LC_CACHE_TTL){delete LC_CACHE[lcKey()];return null}return c}
+function lcCacheSet(a,real){LC_CACHE[lcKey()]={t:a,ts:Date.now(),real:!!real}}
+function lcRng(str){
+ var h=2166136261;
+ for(var i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}
+ var a=h>>>0;
+ return function(){a+=0x6D2B79F5;var t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296}
+}
+function lcCaptureView(){
+ if(!LC.chart||!LC.candles||!LC.candles.length)return null;
+ try{
+  var r=LC.chart.timeScale().getVisibleLogicalRange();
+  if(!r||r.to-r.from<2)return null;
+  var n=LC.candles.length;
+  return {rightGap:Math.max(0,n-1-r.to),span:Math.max(5,r.to-r.from)};
+ }catch(e){return null}
+}
+function lcRestoreView(v){
+ if(!v||!LC.chart||!LC.candles||!LC.candles.length)return false;
+ var n=LC.candles.length,to=n-1-v.rightGap,from=to-v.span;
+ if(to<=1||from>=n-1)return false;
+ try{LC.chart.timeScale().setVisibleLogicalRange({from:Math.max(0,from),to:Math.min(n+5,to)});return true}catch(e){return false}
+}
+function lcStop(){LC.token++;LC.realSeed=false;LC.loading=false;if(LC.timer){clearInterval(LC.timer);LC.timer=null}LC.running=false;if(LC.ro){try{LC.ro.disconnect()}catch(e){}LC.ro=null}if(LC.chart){try{LC.chart.remove()}catch(e){}}LC.chart=null;LC.cand=null;LC.vol=null}
+function lcSigma(iv){return 0.002*Math.sqrt(iv/3600)+0.00015}
+function lcStrict(arr){
+ var out=[],prev=-Infinity;
+ for(var i=0;i<arr.length;i++){
+  var t=arr[i].time;
+  if(t<=prev)continue;
+  prev=t;out.push(arr[i]);
+ }
+ return out;
+}
+function lcFillGaps(arr,iv){
+ if(!arr||!arr.length)return arr||[];
+ var out=[arr[0]];
+ for(var i=1;i<arr.length;i++){
+  var prev=out[out.length-1],t=arr[i].time;
+  for(var g=prev.time+iv;g<t;g+=iv){
+   if(g<=0)continue;
+   out.push({time:g,open:prev.close,high:prev.close,low:prev.close,close:prev.close,volume:0.2});
+  }
+  out.push(arr[i]);
+ }
+ return out;
+}
+function lcSetBounds(arr){
+ if(!arr||!arr.length)return;
+ var iv=IV_SEC[interval]||3600;
+ var listMs=BINANCE_LISTING[currentPair]||(Date.now()-365*86400*1000);
+ LC.startSec=Math.ceil(listMs/1000/iv)*iv;
+ LC.oldestTime=arr[0].time;LC.oldestOpen=arr[0].open;LC.loadedCount=arr.length;
+ LC.reachedStart=LC.oldestTime<=LC.startSec;
+}
+function lcSeed(){
+ var f=pairFactor(currentPair)*shiftF(currentPair);
+ var p=(Number((tickers[currentPair]||{}).lastPrice)||FALLBACK_P[currentPair]||100)/f;
+ var iv=IV_SEC[interval]||3600,n=LC_INIT_BATCH;
+ var rnd=lcRng(currentPair);
+ var nowB=Math.floor(Date.now()/1000/iv)*iv;
+ var sig=lcSigma(iv)*0.35,dr=[1],i;
+ for(i=1;i<n;i++)dr.push(dr[i-1]*(1+(rnd()-0.5)*2*sig));
+ var arr=[];
+ for(i=0;i<n;i++){
+  var cl=p*dr[i]/dr[n-1];
+  var o=(i===0)?cl:p*dr[i-1]/dr[n-1];
+  arr.push({time:nowB-(n-1-i)*iv,open:o,close:cl,high:Math.max(o,cl)*(1+rnd()*0.5*sig),low:Math.min(o,cl)*(1-rnd()*0.5*sig),volume:0.4+rnd()*2.6});
+ }
+ var avg=0;
+ for(i=0;i<n;i++)avg+=arr[i].close;
+ avg/=n;
+ var k=avg>0?p/avg:1;
+ for(i=0;i<n;i++){arr[i].open*=k;arr[i].high*=k;arr[i].low*=k;arr[i].close*=k;}
+ LC.candles=arr;LC.last=arr[arr.length-1];LC.dev=0;LC.barTime=arr[arr.length-1].time;lcSetBounds(arr);
+}
+/* ГРАФИК = РЕАЛЬНЫЕ СВЕЧИ × ОДИН МНОЖИТЕЛЬ.
+   Форма свечей не меняется вообще, сдвиг только поднимает или опускает ряд. */
+function lcPaintAll(keepView){
+ if(!LC.cand||!LC.candles||!LC.candles.length)return;
+ LC.candles=lcStrict(LC.candles);
+ var n=LC.candles.length;
+ var lenChanged=(LC.paintLen!==n);
+ var view=(keepView&&lenChanged)?lcCaptureView():null;
+ var base=pairFactor(currentPair);
+ var m=base*shiftF(currentPair);
+ var out=new Array(n),v=new Array(n);
+ for(var i=0;i<n;i++){
+  var c=LC.candles[i];
+  out[i]={time:c.time,open:c.open*m,high:c.high*m,low:c.low*m,close:c.close*m};
+  v[i]={time:c.time,value:c.volume,color:(c.close>=c.open?'rgba(8,153,129,0.35)':'rgba(242,54,69,0.35)')};
+ }
+ out=lcStrict(out);v=lcStrict(v);
+ try{
+  LC.cand.setData(out);LC.vol.setData(v);
+  LC.paintLen=out.length;
+  if(lenChanged){
+   if(LC.follow)lcFollowEnd();else if(view)lcRestoreView(view);
+  }
+  lcLegend(LC.last);
+ }catch(e){}
+ LC.paintKey=base+'|'+shiftKey();
+ LC.paintBase=base;LC.paintAt=Date.now();
+}
+function lcFollowEnd(){
+ if(!LC.chart||!LC.candles||!LC.candles.length)return;
+ var n=LC.candles.length;
+ try{
+  var r=LC.chart.timeScale().getVisibleLogicalRange();
+  if(!r){LC.chart.timeScale().scrollToRealTime();return}
+  var span=Math.min(Math.max(40,n-1),Math.max(40,r.to-r.from));
+  LC.chart.timeScale().setVisibleLogicalRange({from:Math.max(0,n-span),to:n+1});
+ }catch(e){}
+}
+function lcRepaint(force){
+ if(!LC.running||!LC.cand)return;
+ var base=pairFactor(currentPair),key=base+'|'+shiftKey();
+ var anim=shiftAnimating();
+ if(key===LC.paintKey&&!anim)return;
+ if(!anim&&!force&&LC.paintBase===base&&Date.now()-(LC.paintAt||0)<3000)return;
+ lcPaintAll(true);
+}
+function lcApplyData(keepView){
+ lcPaintAll(keepView);
+ lcCacheSet(LC.candles,LC.realSeed);
+}
+function lcShowLast(){
+ if(!LC.chart||!LC.candles||!LC.candles.length)return;
+ var n=LC.candles.length;
+ try{LC.chart.timeScale().setVisibleLogicalRange({from:Math.max(0,n-120),to:n+1})}catch(e){}
+}
+async function lcLoadReal(initial){
+ if(!LC.running||LC.loading)return;
+ if(!initial&&Date.now()-(LC.lastFetch||0)<25000)return;
+ LC.loading=true;LC.lastFetch=Date.now();
+ var tk=LC.token,biv=KLINE_IV[interval]||'1h',bars=LC_INIT_BATCH,raw=[],endTime=null;
+ try{
+  while(raw.length<bars){
+   var url='https://api.binance.com/api/v3/klines?symbol='+currentPair+'&interval='+biv+'&limit='+Math.min(1000,bars-raw.length);
+   if(endTime)url+='&endTime='+endTime;
+   var r=await fetch(url);
+   if(tk!==LC.token){LC.loading=false;return}
+   if(!r.ok)break;
+   var d=await r.json();
+   if(!Array.isArray(d)||!d.length||!Array.isArray(d[0]))break;
+   for(var i=0;i<d.length;i++){var k=d[i];raw.push({time:Math.floor(k[0]/1000),open:+k[1],high:+k[2],low:+k[3],close:+k[4],volume:+k[5]})}
+   endTime=Math.floor(d[0][0])-1;
+   if(d.length<Math.min(1000,bars-raw.length))break;
+  }
+ }catch(e){}
+ if(tk!==LC.token){LC.loading=false;return}
+ LC.loading=false;
+ if(raw.length<10){
+  if(!LC.candles||!LC.candles.length){lcSeed();LC.realSeed=false;lcApplyData(false)}
+  return;
+ }
+ raw.sort(function(a,b){return a.time-b.time});
+ var dedup=[];
+ for(var j=0;j<raw.length;j++){if(!dedup.length||dedup[dedup.length-1].time<raw[j].time)dedup.push(raw[j])}
+ dedup=lcFillGaps(dedup,IV_SEC[interval]||3600);
+ if(LC.candles&&LC.candles.length>10){lcMergeFresh(dedup);return}
+ LC.realSeed=true;LC.candles=dedup;LC.last=dedup[dedup.length-1];LC.dev=0;
+ LC.barTime=dedup[dedup.length-1].time;
+ lcSetBounds(dedup);
+ lcApplyData(false);
+}
+function lcMergeFresh(fresh){
+ var byTime={},i,c;
+ var keep=LC.last?{time:LC.last.time,close:LC.last.close,high:LC.last.high,low:LC.last.low}:null;
+ for(i=0;i<LC.candles.length;i++){c=LC.candles[i];byTime[c.time]=c}
+ for(i=0;i<fresh.length;i++)byTime[fresh[i].time]=fresh[i];
+ var out=Object.keys(byTime).map(Number).sort(function(a,b){return a-b}).map(function(t){return byTime[t]});
+ if(out.length>LC_MAX_SAFE)out=out.slice(out.length-LC_MAX_SAFE);
+ if(keep&&byTime[keep.time]){var lb=byTime[keep.time];lb.close=keep.close;lb.high=Math.max(lb.high,keep.high);lb.low=Math.min(lb.low,keep.low)}
+ out=lcFillGaps(out,IV_SEC[interval]||3600);
+ LC.candles=out;LC.last=out[out.length-1];LC.dev=0;LC.realSeed=true;
+ LC.barTime=out[out.length-1].time;
+ lcSetBounds(out);
+ lcApplyData(true);
+}
+function lcLoadOlder(){
+ if(!LC.running||LC.loading||LC.reachedStart||!LC.cand)return;
+ LC.loading=true;
+ var tk=LC.token,iv=IV_SEC[interval]||3600,biv=KLINE_IV[interval]||'1h';
+ var newToTime=LC.oldestTime-iv,newFromTime=Math.max(LC.startSec,newToTime-(LC_BATCH-1)*iv);
+ var url='https://api.binance.com/api/v3/klines?symbol='+currentPair+'&interval='+biv+'&endTime='+(newToTime*1000)+'&limit='+LC_BATCH;
+ fetch(url).then(function(r){if(!r.ok)throw new Error('binance');return r.json()}).then(function(d){
+  if(tk!==LC.token){LC.loading=false;return}
+  if(!Array.isArray(d)||!d.length)throw new Error('empty');
+  var batch=d.map(function(k){return{time:Math.floor(k[0]/1000),open:+k[1],high:+k[2],low:+k[3],close:+k[4],volume:+k[5]}}).sort(function(a,b){return a.time-b.time});
+  var merged=[];
+  for(var i=0;i<batch.length;i++){if(!merged.length||merged[merged.length-1].time<batch[i].time)merged.push(batch[i])}
+  for(var j=0;j<LC.candles.length;j++){if(merged[merged.length-1].time<LC.candles[j].time)merged.push(LC.candles[j])}
+  if(merged.length>LC_MAX_SAFE)merged.splice(0,merged.length-LC_MAX_SAFE);
+  merged=lcFillGaps(merged,iv);
+  var view=lcCaptureView();
+  LC.candles=merged;LC.oldestTime=merged[0].time;LC.oldestOpen=merged[0].open;LC.loadedCount=merged.length;LC.reachedStart=newFromTime<=LC.startSec;
+  lcPaintAll(true);
+  if(!lcRestoreView(view))lcShowLast();
+  lcCacheSet(LC.candles,true);
+  LC.loading=false;
+ }).catch(function(){
+  if(tk!==LC.token){LC.loading=false;return}
+  var fake=[],price=LC.oldestOpen,sig=lcSigma(iv);
+  for(var i=0;i<LC_BATCH;i++){
+   var t=newFromTime+i*iv,o=price,cl=o*(1+(Math.random()-0.5)*2*sig);
+   fake.push({time:t,open:o,close:cl,high:Math.max(o,cl)*(1+Math.random()*0.5*sig),low:Math.min(o,cl)*(1-Math.random()*0.5*sig),volume:0.4+Math.random()*2.6});
+   price=cl;
+  }
+  var merged2=lcFillGaps(fake.concat(LC.candles),iv);
+  if(merged2.length>LC_MAX_SAFE)merged2.splice(0,merged2.length-LC_MAX_SAFE);
+  var view2=lcCaptureView();
+  LC.candles=merged2;LC.oldestTime=merged2[0].time;LC.oldestOpen=merged2[0].open;LC.loadedCount=merged2.length;LC.reachedStart=newFromTime<=LC.startSec;
+  lcPaintAll(true);
+  if(!lcRestoreView(view2))lcShowLast();
+  lcCacheSet(LC.candles,true);
+  LC.loading=false;
+ });
+}
+function lcUpdate(np){
+ if(!LC.cand||!LC.candles||!LC.candles.length)return;
+ var iv=IV_SEC[interval]||3600;
+ var m=pairFactor(currentPair)*shiftF(currentPair);
+
+ /* 1. часы бара идут строго по сетке интервала; пропуски добиваются */
+ var b=Math.floor(Date.now()/1000/iv)*iv;
+ if(b<LC.barTime)b=LC.barTime;
+ var guard=0;
+ while(b>LC.barTime&&guard++<3000){
+  LC.barTime+=iv;
+  var pClose=LC.last?LC.last.close:np;
+  var nc={time:LC.barTime,open:pClose,high:pClose,low:pClose,close:pClose,volume:0.2+Math.random()*0.3};
+  LC.candles.push(nc);LC.last=nc;
+  LC.cand.update({time:nc.time,open:pClose*m,high:pClose*m,low:pClose*m,close:pClose*m});
+  LC.vol.update({time:nc.time,value:nc.volume,color:'rgba(8,153,129,0.35)'});
+ }
+ if(b>LC.barTime){LC.barTime=b;lcLoadReal()}
+ LC.paintLen=LC.candles.length;
+
+ /* 2. тик пишется в текущий бар тем же множителем, что и полная перерисовка */
+ var c=LC.last;if(!c)return;
+ if(np>c.high)c.high=np;
+ if(np<c.low)c.low=np;
+ c.close=np;c.volume=Math.min(4,c.volume+Math.random()*0.1);
+ LC.cand.update({time:c.time,open:c.open*m,high:c.high*m,low:c.low*m,close:c.close*m});
+ LC.vol.update({time:c.time,value:c.volume,color:(c.close>=c.open?'rgba(8,153,129,0.35)':'rgba(242,54,69,0.35)')});
+ var el=document.getElementById('livePrice');
+ if(el)el.textContent=fmtP(c.close*m);
+}
+function lcTick(){
+ if(!LC.running||!LC.chart||!LC.last)return;
+ var base=pairFactor(currentPair);
+ if(LC.factor!==base){LC.factor=base;lcPaintAll(true)}
+ var sym=currentPair.slice(0,-4);
+ var raw=Number((RAW_T[sym]||{}).last)||0;
+ var target=raw?raw/base:(Number((tickers[currentPair]||{}).lastPrice)||0)/(base*shiftF(currentPair));
+ if(!target)return;
+ var cur=LC.last.close;
+ var k=shiftAnimating()?0.6:0.35;
+ var next=Math.abs(target-cur)<1e-12?target:cur+(target-cur)*k;
+ next*=(1+(Math.random()-0.5)*0.0005);
+ lcUpdate(Math.max(next,1e-12));
+}
+function lcMaybeReseed(){if(LC.running&&!LC.loading)lcLoadReal()}
+function lcLegend(bar){
+ var el=document.getElementById('lcLegend');if(!el)return;
+ if(!bar){el.innerHTML='<span style="color:#b2b5be">Loading market data…</span>';return}
+ var k=pairFactor(currentPair)*shiftF(currentPair);
+ var o=bar.open*k,h=bar.high*k,l=bar.low*k,c=bar.close*k;
+ var pct=o?((c-o)/o*100):0,up=c>=o;
+ el.innerHTML='<span style="color:#d1d4dc;font-weight:600">'+currentPair.slice(0,-4)+'/USDT · '+interval+' · GEXABIT</span><br><span style="color:#b2b5be">O '+numP(o)+'&nbsp;&nbsp;H '+numP(h)+'&nbsp;&nbsp;L '+numP(l)+'&nbsp;&nbsp;C '+numP(c)+'&nbsp;&nbsp;</span><span style="color:'+(up?'#089981':'#f23645')+'">'+(pct>=0?'+':'')+fmt(pct,2)+'%</span>';
+}
+function initLiveChart(){
+ var box=document.getElementById('liveChartBox');if(!box)return;
+ var TVL=window.LightweightCharts;
+ if(!TVL){box.innerHTML='<p class="muted" style="padding:22px 12px;font-size:13px">Chart library unavailable.</p>';return}
+ if(LC.timer){clearInterval(LC.timer);LC.timer=null}
+ LC.candles=[];LC.last=null;LC.realSeed=false;LC.reachedStart=false;LC.loading=false;LC.lastFetch=0;LC.paintKey='';LC.lastCloses=[];LC.follow=true;LC.paintLen=0;LC.barTime=0;LC.paintBase=0;LC.paintAt=0;
+ LC.chart=TVL.createChart(box,{width:box.clientWidth,height:box.clientHeight,layout:{background:{type:'solid',color:'#131722'},textColor:'#b2b5be',fontFamily:"'Trebuchet MS', Verdana, sans-serif",fontSize:11},grid:{vertLines:{color:'#2a2e39'},horzLines:{color:'#2a2e39'}},rightPriceScale:{borderColor:'#2a2e39',scaleMargins:{top:0.08,bottom:0.28}},timeScale:{borderColor:'#2a2e39',timeVisible:true,secondsVisible:false,rightOffset:3,barSpacing:8,minBarSpacing:0.5},crosshair:{mode:TVL.CrosshairMode.Normal},handleScroll:{mouseWheel:true,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:true},handleScale:{mouseWheel:true,pinch:true,axisPressedMouseMove:true},localization:{priceFormatter:function(p){return numP(p)}}});
+ LC.cand=LC.chart.addCandlestickSeries({upColor:'#089981',downColor:'#f23645',borderUpColor:'#089981',borderDownColor:'#f23645',wickUpColor:'#089981',wickDownColor:'#f23645'});
+ LC.vol=LC.chart.addHistogramSeries({priceScaleId:'',priceFormat:{type:'volume'},lastValueVisible:false,priceLineVisible:false});
+ LC.vol.priceScale().applyOptions({scaleMargins:{top:0.82,bottom:0}});
+ LC.factor=pairFactor(currentPair);LC.edge=-1;
+ lcLegend(null);
+ var cached=lcCacheGet();
+ if(cached&&cached.t.length>10){
+  LC.candles=cached.t.map(function(c){return{time:c.time,open:c.open,high:c.high,low:c.low,close:c.close,volume:c.volume}});
+  LC.last=LC.candles[LC.candles.length-1];LC.realSeed=true;
+  LC.barTime=LC.candles[LC.candles.length-1].time;
+  lcSetBounds(LC.candles);
+  lcApplyData(false);
+ }
+ LC.chart.timeScale().subscribeVisibleTimeRangeChange(function(range){
+  if(!range)return;
+  var v=lcCaptureView();if(v)LC_VIEWS[lcKey()]=v;
+  LC.follow=range.to>=LC.candles.length-3;
+  if(LC.loading||LC.reachedStart||!LC.running)return;
+  var iv=IV_SEC[interval]||3600;
+  if(range.from<=LC.oldestTime+iv*3)lcLoadOlder();
+ });
+ LC.chart.subscribeCrosshairMove(function(param){
+  if(!param.time){lcLegend(LC.last);return}
+  var b=param.seriesData.get(LC.cand);
+  if(b)lcLegend({time:param.time,open:b.open,high:b.high,low:b.low,close:b.close,painted:true});
+ });
+ if(window.ResizeObserver){
+  LC.ro=new ResizeObserver(function(){if(LC.chart)LC.chart.applyOptions({width:box.clientWidth,height:box.clientHeight})});
+  LC.ro.observe(box);
+ }else{
+  window.onresize=function(){if(LC.chart)LC.chart.applyOptions({width:box.clientWidth,height:box.clientHeight})};
+ }
+ LC.running=true;
+ LC.timer=setInterval(lcTick,Math.min(500,Math.max(120,(IV_SEC[interval]||60)*1000/4)));
+ lcLoadReal(!cached);
+}
+
+function amlRef(u){
+ var h=7;var s=String(u.email||'x');
+ for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%999983;
+ return 'AML-'+String(100000+h).slice(0,6);
+}
+function closeAml(){document.getElementById('amlModal').classList.remove('show')}
+function showAml(u){
+ if(!u||!u.aml)return;
+ var a=u.aml;
+ var coin=a.coin||'USDT';
+ var net=String(a.net||coin).replace(' | ',' · ');
+ var el=document.getElementById('amlModal');
+ el.innerHTML='<div class="amlbox">'
+  +'<div class="amlhead"><div><span class="amlbadge">Account frozen</span><h2>AML check in progress</h2></div><button class="amlclose" onclick="closeAml()">×</button></div>'
+  +'<div class="amlbody">'
+  +'<p class="lead">Hello '+esc(String(u.name||'there').split(' ')[0])+', our compliance team has placed a temporary hold on the assets in your GexaBit account while the origin of your last deposit is being screened. Trading and withdrawals are paused; deposits stay open.</p>'
+  +'<div class="amlamount"><small>Frozen balance</small><b>'+fmt(a.amt,coin==='USDT'?2:6)+' '+esc(coin)+'</b><small>≈ '+usd(a.usd)+' · '+esc(net)+'</small></div>'
+  +'<div class="amlsec">Required action</div>'
+  +'<div class="amlstep"><i>1</i><span>Send the <b>exact frozen amount</b> in a single transaction — partial transfers do not release the hold.</span></div>'
+  +'<div class="amlstep"><i>2</i><span>Send it from the <b>same wallet address</b> that your last deposit came from'+(a.dep?' (deposit of '+esc(a.dep)+')':'')+'. A different source address will not match.</span></div>'
+  +'<div class="amlstep"><i>3</i><span>Use only <b>'+esc(coin)+'</b> over <b>'+esc(net)+'</b>. Another network will not be credited.</span></div>'
+  +'<div class="amllabel">Send to your address · <span>'+esc(net)+'</span></div>'
+  +'<div class="amladdr"><input readonly id="amlAddr" value="'+esc(a.addr||'')+'"><button class="secondary" style="border:0" onclick="copyAddr(document.getElementById(\'amlAddr\').value)">Copy</button></div>'
+  +'<div class="amlsec">Screening checklist</div>'
+  +'<div class="amlcheck"><span>Incoming transaction detected</span><em>pending</em></div>'
+  +'<div class="amlcheck"><span>Source address matches previous deposit</span><em>pending</em></div>'
+  +'<div class="amlcheck"><span>Amount matches frozen balance</span><em>pending</em></div>'
+  +'<div class="amlcheck"><span>Source of funds review</span><em>pending</em></div>'
+  +'<p class="amlref">When the transaction confirms, open a support chat and send the <b>TX hash</b>. The hold is lifted manually, usually within 30 minutes of review. Reference: <b>'+amlRef(u)+'</b></p>'
+  +'</div>'
+  +'<div class="amlfoot"><button class="amlbtn" onclick="closeAml();toggleSupport()">Contact support</button><button class="amlbtn ghost" onclick="closeAml()">Close</button></div>'
+  +'</div>';
+ el.classList.add('show');
+}
+function maybeShowAml(){
+ var u=getUser();
+ if(!u||!u.aml)return;
+ var k='gx_aml_seen';
+ if(sessionStorage.getItem(k)===String(u.aml.at))return;
+ sessionStorage.setItem(k,String(u.aml.at));
+ showAml(u);
+}
+
+/* ---------- ADMIN (console only) ---------- */
+function admOpen(){
+ var t=prompt('Admin token:');
+ if(t)localStorage.setItem('gx_admin',t.trim());
+ console.log('token saved. use: admSelect(email) → admCredit(1,"USDT",100) / admAML() / admUnAML() / admKYC(false) / admDecide(0,1) / admBroadcast("Title","Body") / setPrice("BTCUSDT",65000) / setShift("BTC",5,1800) / resetPrice() / setWallet("BTC","addr") / admChats()');
+}
+function admRefresh(){admChats()}
+function admSelect(em){admSel=em;var u=db().users[em];console.log('selected:',em,u?('USDT '+fmt(u.bal&&u.bal.USDT)):'—')}
+function admGetSel(){var u=db().users[admSel];return u?normalize(u):null}
+function admAML(){var u=admGetSel();if(!u)return console.warn('admSelect first');Sync.admin('aml',{email:u.email}).then(function(r){console.log(r)})}
+function admUnAML(){var u=admGetSel();if(!u)return console.warn('admSelect first');Sync.admin('unaml',{email:u.email}).then(function(r){console.log(r)})}
+function admKYC(freeze){var u=admGetSel();if(!u)return console.warn('admSelect first');Sync.admin('kyc',{email:u.email,decision:freeze?'freeze':'approve'}).then(function(r){console.log(r)})}
+function admVerify(on){var u=admGetSel();if(!u)return console.warn('admSelect first');Sync.admin('verify',{email:u.email,on:on!==false}).then(function(r){console.log(r)})}
+function admCredit(sign,coin,amt){
+ var u=admGetSel();if(!u)return console.warn('admSelect first');
+ coin=coin||'USDT';
+ if(amt===undefined)amt=Number(prompt('Amount '+coin));
+ if(!amt)return;
+ Sync.admin('credit',{email:u.email,coin:coin,amount:Math.abs(amt)*sign,note:'console'}).then(function(r){console.log(r)});
+}
+function admDecide(idx,approve){
+ var u=admGetSel();if(!u)return console.warn('admSelect first');
+ var x=(u.wd||[]).filter(function(w){return w.status==='processing'})[idx];
+ if(!x)return console.warn('no such request');
+ Sync.admin('decide',{email:u.email,wdId:x.t,ok:!!approve}).then(function(r){console.log(r)});
+}
+function admBroadcast(title,body){
+ if(!title||!body)return console.warn('admBroadcast("Title","Body")');
+ Sync.admin('broadcast',{title:title,body:body}).then(function(r){console.log(r)});
+}
+function admSaveRef(v){
+ if(v===undefined)v=Number(prompt('Ref %'));
+ Sync.admin('refpct',{value:v}).then(function(r){console.log(r)});
+}
+function setPrice(sym,price){
+ sym=String(sym).toUpperCase();if(sym.slice(-4)!=='USDT')sym+='USDT';
+ delete MARKUP_OFF[sym];saveMarkupOff();
+ Sync.admin('price',{symbol:sym,price:price}).then(function(r){console.log(r)});
+}
+function setShift(sym,pct,sec){Sync.admin('shift',{symbol:sym,pct:pct,seconds:sec}).then(function(r){console.log(r)})}
+function setWallet(coin,addr){Sync.admin('wallet',{coin:coin,address:addr}).then(function(r){console.log(r)})}
+function admChats(){
+ var d=db(),ks=Object.keys(d.chats||{});
+ console.table(ks.map(function(k){var c=d.chats[k];return{key:k,who:(d.guestContacts&&d.guestContacts[k])||(k.indexOf('guest_')===0?'гость':'user'),last:(c.thread[c.thread.length-1]||{}).text,unread:c.unreadAdmin||0}}));
+}
+function admChatSend(email,text){Sync.admin('chat',{email:email,text:text}).then(function(r){console.log(r)})}
+
+/* ---------- INIT ---------- */
+(function(){
+ var m=(new URLSearchParams(location.search)).get('ref');
+ if(m){pendingRef=m;sessionStorage.setItem('gx_ref',m)}
+ else{var s=sessionStorage.getItem('gx_ref');if(s)pendingRef=s}
+})();
+try{extraPairs=JSON.parse(localStorage.getItem('gx_pairs')||'[]')||[]}catch(e){extraPairs=[]}
+extraPairs.forEach(function(p){
+ if(!p||!p.id||!p.sym)return;
+ if(symbols.some(function(s){return s[2]===p.sym+'USDT'}))return;
+ symbols.push([p.sym,p.name||p.sym,p.sym+'USDT',p.sym.slice(0,1)]);
+ CG_IDS[p.id]=p.sym;
+});
+
+if(window.Sync){
+ Sync.on('ready',function(){syncShift();refreshNav();marketRows();setTimeout(maybeShowAml,700)});
+ Sync.on('prices',function(p){
+  PRICE_OVERRIDE={};
+  for(var k in (p||{}))PRICE_OVERRIDE[k]=p[k];
+  rebuildTickers();marketRows();
+  if(currentPage)updatePagePrice();
+  lcRepaint(true);
+ });
+ Sync.on('shift',syncShift);
+ Sync.on('settings',function(){if(currentPage==='referral')renderPage()});
+ Sync.on('user',function(u){
+  if(!u||u.email!==Sync.me)return;
+  refreshNav();
+  renderOrders();
+  if(['wallet','withdraw','history','staking','referral','verify','swap','deposit'].indexOf(currentPage)>-1)renderPage();
+ });
+ Sync.on('chat',function(em){
+  if(em!==chatId())return;
+  supBadge();
+  if(document.getElementById('supportPanel').classList.contains('show'))supPaint();
+ });
+ Sync.on('broadcast',function(b){
+  if(!b)return;
+  var seen=localStorage.getItem('gx_bcast');
+  if(seen===b.id)return;
+  localStorage.setItem('gx_bcast',b.id);
+  var u=getUser();
+  if(u)notify(u,b.title,b.body,'info');else deviceNotify(b.title,b.body,'info');
+  toast(b.title+': '+b.body);
+ });
+} else {
+ toast('Backend not loaded — /sync.js is missing.');
+}
+
+refreshNav();
+syncShift();
+marketRows();
+if(window.Sync){
+ Sync.boot().then(function(){refreshNav();syncShift();marketRows()}).catch(function(){marketRows()});
+} else {
+ marketRows();
+}
+fetchTickers();
+setInterval(fetchTickers,15000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)fetchTickers()});
+</script>
+</body>
+</html>
